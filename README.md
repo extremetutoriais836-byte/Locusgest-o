@@ -85,7 +85,7 @@ Tudo está em `index.html`. Os pontos que mais mudam:
 | Feed do painel do hero | `var FEED=[...]` |
 | Instagram (Locus e CEO) | seção `<section id="lideranca">`, links `.ig` |
 | Vídeo do CEO | atributo `data-yt` em `<div class="vwrap">` |
-| Número de lojas | busque por `+160` e `160 lojas` |
+| Número de lojas | busque por `+180` e `180 lojas` |
 | Dashboard do hero | bloco `.fat` e `.conta` na seção do topo |
 | Botão flutuante | `<a class="fab">` antes do `<dialog>` |
 | Perguntas frequentes | seção `<section id="faq">` |
@@ -274,7 +274,7 @@ A página segue esta narrativa, do resultado à decisão:
 
 1. **Hero** — dashboard de faturamento
 2. **Clientes em destaque** — as lojas que mais faturam
-3. **Carrossel** — as 160 lojas da base
+3. **Carrossel** — as 180 lojas da base
 4. **Liderança** — CEO, vídeo, depoimento e time de CS
 5. **Equipe** — quem opera
 6. **A gestão na prática** e **o método** — o que é a gestão Locus
