@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Locus for Business — Consultoria de estruturação para PMEs</title>
-<meta name="description" content="Estrutura que vira resultado. Estruturação comercial, growth, processos, KPIs, CS e marketing estratégico para pequenas e médias empresas.">
-<meta name="theme-color" content="#15151A">
+<title>Locus for Business — Consultoria para organizar vendas, processos e indicadores</title>
+<meta name="description" content="Consultoria para pequenas e médias empresas que precisam organizar vendas, processos e indicadores. Uma unidade da Locus Company.">
+<meta name="theme-color" content="#16161A">
 <meta name="robots" content="index,follow">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
@@ -15,8 +15,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Locus Company">
-<meta property="og:title" content="Locus for Business — Consultoria de estruturação para PMEs">
-<meta property="og:description" content="Estrutura que vira resultado. Estruturação comercial, growth, processos, KPIs, CS e marketing estratégico para pequenas e médias empresas.">
+<meta property="og:title" content="Locus for Business — Consultoria para organizar vendas, processos e indicadores">
+<meta property="og:description" content="Consultoria para pequenas e médias empresas que precisam organizar vendas, processos e indicadores. Uma unidade da Locus Company.">
 <meta property="og:url" content="https://www.locuscompany.com.br/locus-for-business">
 <meta property="og:image" content="https://www.locuscompany.com.br/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -707,116 +707,65 @@ a.pessoa:hover .ver-ig,a.pessoa:focus-visible .ver-ig{opacity:1;transform:none}
 
 </style>
 <style>
-@font-face{font-family:'Instrument Serif';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-latin-400-italic.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format('woff2')}
-/* Brand Book Locus for Business v1.0 — paleta e tipografia */
-.lfb{--preto:#15151A;--grafite:#1E1E25;--linho:#F6F4EF;--ouro:#C9A961;--champ:#E7D3A3;--bronze:#7A5E28;--nevoa:#B9B7B1;--fio:#33333D;
-  --serif:'Instrument Serif',Georgia,serif;--texto:'Inter',system-ui,sans-serif;background:var(--preto);color:var(--linho)}
-body.lfb{background:#15151A}
-.lfb main{font-family:var(--texto);font-weight:400}
-.lf-w{max-width:1120px;margin:0 auto;padding:0 22px;position:relative}
-.lf-eb{display:inline-flex;align-items:center;gap:10px;font-family:'Poppins',sans-serif;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro);margin-bottom:18px}
-.lf-eb::before{content:'';width:22px;height:1.5px;background:var(--ouro)}
-.lf-h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5vw,54px);line-height:1.08;color:var(--linho);letter-spacing:-.01em;max-width:780px}
-.lf-h2 em{font-style:italic;color:var(--champ)}
-.lfb h1,.lfb h2,.lfb .lf-h1,.lfb .lf-h2{background:none;-webkit-text-fill-color:currentColor}
-.lfb h1 em,.lfb h2 em{-webkit-text-fill-color:currentColor}
-.lf-p{font-size:17px;line-height:1.7;color:var(--nevoa);max-width:660px;margin-top:16px}
-.lf-sec{padding:96px 0;border-top:1px solid var(--fio);position:relative;overflow:hidden}
-/* abertura */
-.lf-hero{padding:104px 0 96px;position:relative;overflow:hidden}
-.lf-hero .lf-laco{position:absolute;right:-260px;top:40px;width:880px;opacity:.12;pointer-events:none}
-.lf-assin{display:flex;width:max-content;flex-direction:column;align-items:stretch;margin-bottom:40px}
-.lf-assin img{height:66px;width:auto;display:block}
-.lf-assin span{font-family:'Poppins',sans-serif;font-weight:300;font-size:21px;letter-spacing:.57em;color:var(--ouro);text-align:justify;text-align-last:justify;margin-top:8px;margin-right:-.57em;line-height:1}
-.lf-h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,8vw,96px);line-height:1.02;letter-spacing:-.015em;color:var(--linho);max-width:900px}
-.lf-h1 em{font-style:italic;color:var(--ouro)}
-.lf-lead{font-size:clamp(17px,2vw,19px);line-height:1.7;color:var(--nevoa);max-width:640px;margin-top:24px}
-.lf-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
-.lf-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:12px;font-family:'Poppins',sans-serif;font-size:15px;font-weight:600;text-decoration:none;transition:transform .18s,box-shadow .18s,background .18s}
-.lf-btn-o{background:var(--ouro);color:#15151A}
-.lf-btn-o:hover{background:var(--champ);transform:translateY(-2px);box-shadow:0 10px 28px rgba(201,169,97,.28)}
-.lf-btn-g{border:1px solid var(--fio);color:var(--linho)}
-.lf-btn-g:hover{border-color:var(--ouro);color:var(--champ)}
-.lf-cont{display:flex;align-items:center;gap:10px;margin-top:44px;font-size:14px;color:var(--nevoa)}
-.lf-cont b{font-family:var(--serif);font-weight:400;font-size:34px;color:var(--ouro);line-height:1}
-/* manifesto */
-.lf-man{font-family:var(--serif);font-size:clamp(28px,4vw,44px);line-height:1.2;color:var(--linho);max-width:900px}
-.lf-man em{font-style:italic;color:var(--champ)}
-.lf-man-p{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px;max-width:900px}
-.lf-man-p p{font-size:16.5px;line-height:1.75;color:var(--nevoa)}
-.lf-man-p p b{color:var(--linho);font-weight:500}
-/* público */
-.lf-pub{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--fio);border:1px solid var(--fio);border-radius:16px;overflow:hidden;margin-top:44px}
-.lf-pub div{background:var(--preto);padding:28px 24px}
-.lf-pub b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(32px,3.4vw,44px);line-height:1.05;color:var(--ouro)}
-.lf-pub span{display:block;font-size:14px;color:var(--nevoa);margin-top:10px;line-height:1.5}
-.lf-nota{font-size:14px;color:var(--nevoa);margin-top:16px}
-/* frentes */
-.lf-frentes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
-.lf-fr{background:var(--grafite);border:1px solid var(--fio);border-radius:16px;padding:28px 26px}
-.lf-fr .n{display:block;font-family:'Poppins',sans-serif;font-weight:200;font-size:30px;color:var(--champ);padding-bottom:12px;border-bottom:1.5px solid var(--ouro);margin-bottom:18px;line-height:1}
-.lf-fr h3{font-family:'Poppins',sans-serif;font-size:17px;font-weight:600;color:var(--linho);margin-bottom:8px}
-.lf-fr p{font-size:15px;line-height:1.65;color:var(--nevoa)}
-/* ciclo */
-.lf-ciclo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px}
-.lf-laco2{background:var(--grafite);border:1px solid var(--fio);border-radius:16px;padding:30px 28px}
-.lf-laco2 h3{font-family:'Poppins',sans-serif;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro);margin-bottom:20px}
-.lf-laco2 ol{list-style:none;display:grid;gap:18px}
-.lf-laco2 li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
-.lf-laco2 li i{font-style:normal;font-family:'Poppins',sans-serif;font-weight:200;font-size:24px;color:var(--champ);line-height:1.2}
-.lf-laco2 li b{display:block;font-family:'Poppins',sans-serif;font-weight:600;font-size:16px;color:var(--linho)}
-.lf-laco2 li span{display:block;font-size:15px;color:var(--nevoa);line-height:1.6;margin-top:2px}
-.lf-ponto{display:flex;align-items:center;gap:18px;margin-top:22px;padding:22px 26px;border:1px solid rgba(201,169,97,.35);border-radius:16px;background:rgba(201,169,97,.06)}
-.lf-ponto svg{width:86px;flex-shrink:0}
-.lf-ponto p{font-family:var(--serif);font-size:24px;line-height:1.3;color:var(--linho)}
-.lf-ponto p em{color:var(--champ)}
-/* valores */
-.lf-val{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:44px}
-.lf-val div{border-top:1.5px solid var(--ouro);padding-top:16px}
-.lf-val i{font-style:normal;font-family:'Poppins',sans-serif;font-weight:200;font-size:22px;color:var(--champ)}
-.lf-val b{display:block;font-family:'Poppins',sans-serif;font-weight:600;font-size:15.5px;color:var(--linho);margin:8px 0 6px}
-.lf-val span{font-size:14.5px;line-height:1.6;color:var(--nevoa)}
-/* portfólio */
-.lf-port{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-.lf-cli{background:var(--grafite);border:1px solid var(--fio);border-radius:16px;padding:26px 24px}
-.lf-cli .s{font-family:'Poppins',sans-serif;font-size:11.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ouro)}
-.lf-cli b{display:block;font-family:var(--serif);font-weight:400;font-size:38px;line-height:1;color:var(--linho);margin:14px 0 10px}
-.lf-cli p{font-size:15px;color:var(--nevoa);line-height:1.6}
-.lf-cli .cli-sub{font-family:'Poppins',sans-serif;font-size:12.5px;letter-spacing:.12em;text-transform:lowercase;color:var(--champ);margin:-4px 0 10px}
-/* fechamento */
-.lf-fim{padding:110px 0;text-align:center;border-top:1px solid var(--fio);position:relative;overflow:hidden}
-.lf-fim .lf-laco{position:absolute;left:-220px;bottom:-140px;width:720px;opacity:.1;pointer-events:none}
-.lf-fim .lf-h2{margin:0 auto}
-.lf-fim .lf-p{margin:16px auto 0}
-.lf-fim .lf-ctas{justify-content:center}
-.lf-mae{margin-top:28px;font-size:14px;color:var(--nevoa)}
-.lf-mae a{color:var(--champ)}
-/* cabeçalho: assinatura horizontal (Brand Book, p. 18) */
+.ar-hero{padding:88px 0 80px;position:relative;overflow:hidden}
+.ar-hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.ar-hero h1{font-size:clamp(34px,5vw,54px);font-weight:700;line-height:1.1;letter-spacing:-.02em;color:#fff}
+.ar-lead{font-size:clamp(16px,2vw,18px);line-height:1.7;color:#B9BCC7;max-width:600px;margin-top:20px}
+.ar-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.ar-sec{padding:88px 0;border-top:1px solid #2a2a33}
+.ar-sec h2{max-width:760px}
+.ar-p{font-size:17px;line-height:1.75;color:#C9CBD4;max-width:680px;margin-top:14px}
+@media(max-width:900px){.ar-hero .wrap{grid-template-columns:1fr;gap:32px}}
+@media(max-width:720px){.ar-hero{padding:56px 0 56px}.ar-sec{padding:64px 0}.ar-ctas .btn{width:100%}}
+
+body.lfb .eyebrow{color:#C9A961}
+body.lfb .eyebrow::before{background:#C9A961}
+.btn-ouro{background:#C9A961;color:#15151A}
+.btn-ouro:hover{background:#D8BD80}
+.lf-quem{background:#1E1E25;border:1px solid #2a2a33;border-top:2px solid #C9A961;border-radius:18px;padding:26px 26px 22px}
+.lf-quem h2{font-size:13px!important;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9A961!important}
+.lf-quem ul{list-style:none;margin-top:14px;display:grid;gap:14px}
+.lf-quem li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline;padding-bottom:14px;border-bottom:1px solid #2a2a33}
+.lf-quem li:last-child{border-bottom:0;padding-bottom:0}
+.lf-quem li b{font-size:19px;font-weight:700;color:#fff;white-space:nowrap}
+.lf-quem li span{font-size:14.5px;color:#A6A9B6}
+.lf-quem p{font-size:13.5px;color:#A6A9B6;margin-top:14px;line-height:1.55}
+.lf-ent{list-style:none;margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.lf-ent li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:22px 0;border-top:1px solid #2a2a33}
+.lf-ent li i{font-style:normal;font-size:14px;font-weight:600;color:#C9A961;padding-top:3px}
+.lf-ent li b{display:block;font-size:17px;font-weight:600;color:#fff}
+.lf-ent li span{display:block;font-size:15.5px;line-height:1.65;color:#B9BCC7;margin-top:4px}
+.lf-passos{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
+.lf-fase h3{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9A961;padding-bottom:12px;border-bottom:1px solid rgba(201,169,97,.45)}
+.lf-fase ol{list-style:none;display:grid;gap:18px;margin-top:18px}
+.lf-fase li{display:grid;grid-template-columns:36px 1fr;gap:10px}
+.lf-fase li i{font-style:normal;font-family:var(--mono);font-size:13px;color:#E7D3A3;padding-top:3px}
+.lf-fase li b{display:block;font-size:16.5px;font-weight:600;color:#fff}
+.lf-fase li span{display:block;font-size:15px;line-height:1.6;color:#B9BCC7;margin-top:2px}
+.lf-nota{font-size:15px;color:#C9CBD4;margin-top:26px;padding-left:14px;border-left:2px solid #C9A961;max-width:640px}
+.lf-caso{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;margin-top:36px;align-items:start}
+.lf-caso .tag{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9A961}
+.lf-caso .nome{font-size:34px;font-weight:700;color:#fff;margin-top:10px;letter-spacing:-.01em}
+.lf-caso .nome small{display:block;font-size:14px;font-weight:400;color:#A6A9B6;letter-spacing:0;margin-top:4px}
+.lf-caso ol{list-style:none;display:grid;gap:0}
+.lf-caso li{padding:18px 0;border-top:1px solid #2a2a33;display:grid;grid-template-columns:36px 1fr;gap:10px}
+.lf-caso li i{font-style:normal;font-family:var(--mono);font-size:13px;color:#E7D3A3;padding-top:3px}
+.lf-caso li b{display:block;font-size:16.5px;font-weight:600;color:#fff}
+.lf-caso li span{display:block;font-size:15px;color:#B9BCC7;margin-top:2px}
+.lf-val{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.lf-val span{font-size:14px;color:#E7D3A3;border:1px solid rgba(201,169,97,.35);border-radius:999px;padding:8px 14px}
+.lf-fim{padding:88px 0;border-top:1px solid #2a2a33;text-align:center}
+.lf-fim h2{margin:0 auto;max-width:640px}
+.lf-fim .ar-p{margin:14px auto 0}
+.lf-fim .ar-ctas{justify-content:center}
+.lf-mae{margin-top:22px;font-size:14px;color:#A6A9B6}
+.lf-mae a{color:#E7D3A3}
 .lf-hlogo{display:inline-flex;align-items:center;gap:12px;text-decoration:none;line-height:0;padding:8px 0}
 .lf-hlogo img{height:28px;width:auto}
 .lf-hlogo i{width:1px;height:24px;background:rgba(201,169,97,.6)}
-.lf-hlogo span{font-family:'Poppins',sans-serif;font-weight:300;font-size:13px;letter-spacing:.32em;color:#C9A961;line-height:1}
-html body.lfb .h-blog{color:#E7D3A3;background:rgba(201,169,97,.1);border-color:rgba(201,169,97,.3)}
-html body.lfb .h-blog:hover{background:rgba(201,169,97,.18);border-color:#C9A961;color:#F6F4EF}
-html body.lfb .h-cta:hover{border-color:#C9A961;color:#E7D3A3}
-html body.lfb header{background:rgba(21,21,26,.86)}
-.lfb :focus-visible{outline-color:#E7D3A3}
-@media(max-width:960px){.lf-frentes,.lf-port{grid-template-columns:1fr 1fr}.lf-val{grid-template-columns:1fr 1fr}.lf-pub{grid-template-columns:1fr 1fr}}
-@media(max-width:720px){
- .lf-sec{padding:72px 0}.lf-hero{padding:72px 0 72px}
- .lf-hero .lf-laco{width:520px;right:-400px;top:-110px;opacity:.09}
- .lf-pub b{font-size:30px}
- .lf-assin img{height:48px}.lf-assin span{font-size:15px}
- .lf-man-p,.lf-ciclo,.lf-frentes,.lf-port{grid-template-columns:1fr}
- .lf-val{grid-template-columns:1fr}
- .lf-ponto{flex-direction:column;align-items:flex-start}
- .lf-ctas .lf-btn{width:100%}
- .lf-hlogo span,.lf-hlogo i{display:none}
- .lf-hlogo img{height:25px}
-}
+.lf-hlogo span{font-weight:300;font-size:13px;letter-spacing:.32em;color:#C9A961;line-height:1}
+@media(max-width:900px){.lf-ent,.lf-passos,.lf-caso{grid-template-columns:1fr}}
+@media(max-width:720px){.lf-hlogo span,.lf-hlogo i{display:none}.lf-hlogo img{height:25px}}
 </style>
 <style>
 /* ── sistema visual unificado (dez/2026) ── */
@@ -868,10 +817,10 @@ html body .lnav{display:flex;align-items:center;gap:8px}
 .lnav-chev{width:12px;height:12px;transition:transform .2s}
 .lnav-sol[open] .lnav-chev{transform:rotate(180deg)}
 .lnav-pop{position:absolute;right:0;top:calc(100% + 10px);width:330px;padding:10px;border-radius:16px;z-index:60;
-  background:#1B1B21;border:1px solid #2e2e3a;box-shadow:0 18px 50px rgba(0,0,0,.5);display:grid;gap:4px}
+  background:#1B1B21;border:1px solid #2e2e3a;box-shadow:0 12px 32px rgba(0,0,0,.35);display:grid;gap:4px}
 .lnav-tit{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9A9DAC;padding:6px 10px 4px}
 .lnav-it{display:block;padding:11px 12px 11px 30px;border-radius:12px;text-decoration:none;position:relative;transition:background .18s}
-.lnav-it::before{content:'';position:absolute;left:13px;top:17px;width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.lnav-it::before{content:'';position:absolute;left:13px;top:17px;width:8px;height:8px;border-radius:50%;background:var(--c)}
 .lnav-it b{display:block;font-size:14px;font-weight:600;color:#fff}
 .lnav-it span{display:block;font-size:12.5px;color:#9A9DAC;margin-top:2px;line-height:1.4}
 .lnav-it:hover{background:rgba(255,255,255,.05)}
@@ -902,6 +851,32 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
 .outras span{display:block;font-size:14px;color:#9A9DAC;margin-top:6px;line-height:1.55}
 .outras i{display:inline-block;font-style:normal;font-size:13.5px;font-weight:600;color:color-mix(in srgb,var(--c) 70%,#fff);margin-top:14px}
 @media(max-width:720px){.outras-g{grid-template-columns:1fr}.outras{padding:60px 0}}
+
+/* ── base compartilhada (v4): mais respiro, menos brilho ── */
+:root{--cinza:#A6A9B6;--line:#2a2a33}
+html{-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px}
+h2{background:none!important;-webkit-text-fill-color:currentColor!important;color:#F3F4F8!important}
+section h2{font-size:clamp(28px,3.6vw,40px)}
+.sub,.lead,.lm-lead{color:#B9BCC7!important;font-weight:400!important;line-height:1.7}
+.eyebrow{letter-spacing:.14em}
+.eyebrow::before{box-shadow:none!important}
+.btn-primary{box-shadow:none!important}
+.btn-primary:hover{box-shadow:0 6px 18px rgba(60,76,176,.3)!important}
+.btn-zap:hover{box-shadow:none!important}
+.btn:hover{transform:translateY(-1px)}
+.orb,.cta-final .mark{display:none!important}
+.cta-final{background:#1E1E25!important;border-color:#2a2a33!important}
+.cta-final::before,.cta-final::after{display:none!important}
+header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.pessoa,.cliente,.serv,.faq-item,.area,.lm-sv,.lm-case,.lf-fr,.lf-cli{box-shadow:none!important}
+.lnav .h-cta{border-color:#3a3a46}
+@media(max-width:720px){section{padding:64px 0}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1!important;transform:none!important}
+}
 </style>
 </head>
 <body class="lfb">
@@ -914,91 +889,71 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
           <p class="lnav-tit">Soluções da Locus</p>
           <a class="lnav-it" href="/" style="--c:#5B6FE0"><b>Locus Gestão</b><span>Gestão de delivery no iFood e no 99Food</span></a>
           <a class="lnav-it" href="/locus-marketing" style="--c:#8295FF"><b>Locus Marketing</b><span>Marketing gastronômico: foto, vídeo, redes e tráfego</span></a>
-          <a class="lnav-it" href="/locus-for-business" style="--c:#C9A961" aria-current="page"><b>Locus for Business</b><span>Consultoria de estruturação para PMEs</span></a>
-          <a class="lnav-it lnav-blog-m" href="/guia-dasn-mei" style="--c:#9A9DAC"><b>Blog</b><span>Guias práticos para quem empreende</span></a>
+          <a class="lnav-it" href="/locus-for-business" style="--c:#C9A961" aria-current="page"><b>Locus for Business</b><span>Consultoria para organizar vendas, processos e indicadores</span></a>
+          <a class="lnav-it lnav-blog-m" href="/conteudos" style="--c:#A6A9B6"><b>Conteúdos</b><span>Guias práticos para quem empreende</span></a>
         </div>
       </details>
-      <a class="h-blog lnav-blog" href="/guia-dasn-mei">Blog</a>
-      <a class="h-cta" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20Locus%20for%20Business." target="_blank" rel="noopener"><span class="cta-l">Falar com a equipe</span><span class="cta-s" aria-hidden="true">Contato</span></a>
+      <a class="h-blog lnav-blog" href="/conteudos">Conteúdos</a>
+      <a class="h-cta" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa%20com%20a%20Locus%20for%20Business." target="_blank" rel="noopener"><span class="cta-l">Falar com a equipe</span><span class="cta-s" aria-hidden="true">Contato</span></a>
     </nav>
   </div>
 </header>
 <main id="conteudo">
 
-<section class="lf-hero">
-  <svg class="lf-laco" viewBox="0 0 400 200" fill="none" aria-hidden="true"><circle cx="100" cy="100" r="87.5" stroke="#C9A961" stroke-width="25"/><circle cx="300" cy="100" r="87.5" stroke="#C9A961" stroke-width="25"/></svg>
-  <div class="lf-w">
-    <div class="lf-assin" role="img" aria-label="Locus for Business">
-      <img src="/img/lfb-wordmark.webp" alt="" width="358" height="96">
-      <span aria-hidden="true">for business</span>
+<section class="ar-hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Locus for Business</span>
+      <h1>Consultoria para empresas que precisam organizar vendas, processos e indicadores.</h1>
+      <p class="ar-lead">O mesmo jeito de trabalhar que a Locus usa há três anos em mais de 450 operações de delivery: diagnóstico com dado, processo escrito, execução junto do time e leitura semanal dos números.</p>
+      <div class="ar-ctas">
+        <a class="btn btn-ouro" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa%20com%20a%20Locus%20for%20Business." target="_blank" rel="noopener">Falar sobre minha empresa</a>
+        <a class="btn btn-ghost" href="#projeto">Como funciona um projeto</a>
+      </div>
     </div>
-    <span class="lf-eb">Consultoria para pequenas e médias empresas</span>
-    <h1 class="lf-h1">Estrutura que vira <em>resultado.</em></h1>
-    <p class="lf-lead">A Locus nasceu para restaurantes. Em três anos, foram mais de 450 operações geridas no iFood e no 99Food com um método próprio: diagnosticar com dado, estruturar com processo, executar junto do cliente e medir semana a semana. A Locus for Business leva esse método para fora do delivery.</p>
-    <div class="lf-ctas">
-      <a class="lf-btn lf-btn-o" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20Locus%20for%20Business%20sobre%20a%20estrutura%C3%A7%C3%A3o%20da%20minha%20empresa." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3.2-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3Z"/></svg> Falar com a Locus for Business</a>
-      <a class="lf-btn lf-btn-g" href="#frentes">Ver as seis frentes</a>
-    </div>
+    <aside class="lf-quem" aria-labelledby="quem-t">
+      <h2 id="quem-t">Para quem é</h2>
+      <ul>
+        <li><b>5 a 80</b><span>colaboradores</span></li>
+        <li><b>R$ 50 mil a 1 mi</b><span>de faturamento por mês</span></li>
+        <li><b>1 a 3</b><span>pessoas no comercial</span></li>
+        <li><b>Sem rotina</b><span>de leitura dos indicadores toda semana</span></li>
+      </ul>
+      <p>Empresas que já têm faturamento, time e demanda, mas ainda crescem dependendo do dono. Não atendemos quem está começando do zero nem grandes corporações.</p>
+    </aside>
   </div>
 </section>
 
-<section class="lf-sec">
-  <div class="lf-w">
-    <span class="lf-eb">Posicionamento</span>
-    <p class="lf-man">A maior parte das pequenas empresas não quebra por falta de esforço. Quebra por <em>falta de estrutura.</em></p>
-    <div class="lf-man-p">
-      <p>Vende sem funil. Atende sem jornada. Decide sem indicador. <b>Cresce no susto e encolhe no susto.</b></p>
-      <p>A Locus for Business troca o improviso por sistema: um funil que se repete, um processo que não depende do dono, um painel que mostra onde está a margem e um ciclo que não para de melhorar. <b>Primeiro a estrutura. A escala vem depois.</b></p>
-    </div>
+<section class="ar-sec" id="entregas">
+  <div class="wrap">
+    <span class="eyebrow">O que a consultoria entrega</span>
+    <h2>Estrutura que continua rodando depois que a consultoria sai</h2>
+    <ul class="lf-ent">
+      <li><i>01</i><div><b>Comercial com processo</b><span>Funil, script, cadência, CRM e metas que sobrevivem à saída de um vendedor.</span></div></li>
+      <li><i>02</i><div><b>Indicadores na mesa</b><span>Árvore de indicadores, painel e um ritual de leitura toda semana.</span></div></li>
+      <li><i>03</i><div><b>Processos sem gargalo</b><span>Mapeamento, procedimentos escritos e automação dos pontos que custam margem.</span></div></li>
+      <li><i>04</i><div><b>Crescimento com critério</b><span>Canais de aquisição, CAC e LTV, testes com hipótese e critério de corte.</span></div></li>
+      <li><i>05</i><div><b>Cliente que fica</b><span>Jornada, retenção, churn e NPS tratados como receita, não como suporte.</span></div></li>
+      <li><i>06</i><div><b>Mensagem antes da mídia</b><span>Posicionamento, oferta e mensagem definidos antes de qualquer verba em anúncio.</span></div></li>
+    </ul>
   </div>
 </section>
 
-<section class="lf-sec">
-  <div class="lf-w">
-    <span class="lf-eb">Para quem</span>
-    <h2 class="lf-h2">Para quem já provou que o negócio funciona e precisa que ele <em>funcione sem improviso.</em></h2>
-    <p class="lf-p">Donos de pequenas e médias empresas que já têm faturamento, time e demanda, mas ainda não têm sistema: o crescimento depende de o dono estar presente.</p>
-    <div class="lf-pub">
-      <div><b>5–80</b><span>colaboradores</span></div>
-      <div><b>R$ 50 mil – 1 mi</b><span>de faturamento por mês</span></div>
-      <div><b>1 a 3</b><span>pessoas no comercial</span></div>
-      <div><b>0</b><span>indicadores acompanhados toda semana</span></div>
-    </div>
-    <p class="lf-nota">O retrato típico de quem chega até nós. Não atendemos quem está começando do zero nem grandes corporações.</p>
-  </div>
-</section>
-
-<section class="lf-sec" id="frentes">
-  <div class="lf-w">
-    <span class="lf-eb">Frentes de atuação</span>
-    <h2 class="lf-h2">Seis frentes, <em>um método.</em></h2>
-    <div class="lf-frentes">
-      <article class="lf-fr"><span class="n">01</span><h3>Estruturação Comercial</h3><p>Funil, script, cadência, CRM e metas que sobrevivem à saída de um vendedor.</p></article>
-      <article class="lf-fr"><span class="n">02</span><h3>Growth</h3><p>Canais de aquisição, LTV e CAC, testes com hipótese e critério de corte.</p></article>
-      <article class="lf-fr"><span class="n">03</span><h3>Otimização de Processos</h3><p>Mapeamento, SOPs, automação e remoção dos gargalos que custam margem.</p></article>
-      <article class="lf-fr"><span class="n">04</span><h3>Análise e Melhoria de KPIs</h3><p>Árvore de indicadores, painéis e rituais de leitura semanal.</p></article>
-      <article class="lf-fr"><span class="n">05</span><h3>Estruturação e Otimização de CS</h3><p>Jornada, retenção, churn e NPS tratados como receita, não como suporte.</p></article>
-      <article class="lf-fr"><span class="n">06</span><h3>Marketing Estratégico</h3><p>Posicionamento, oferta e mensagem antes de qualquer verba em mídia.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="lf-sec">
-  <div class="lf-w">
-    <span class="lf-eb">O Ciclo Locus</span>
-    <h2 class="lf-h2">O símbolo <em>é o método.</em></h2>
-    <p class="lf-p">Os dois laços do símbolo são as duas metades do trabalho: primeiro a estrutura, depois a escala.</p>
-    <div class="lf-ciclo">
-      <div class="lf-laco2">
-        <h3>Laço 1 · Estrutura</h3>
+<section class="ar-sec" id="projeto">
+  <div class="wrap">
+    <span class="eyebrow">Como funciona um projeto</span>
+    <h2>Primeiro a estrutura, depois a escala</h2>
+    <div class="lf-passos">
+      <div class="lf-fase">
+        <h3>Estrutura</h3>
         <ol>
           <li><i>01</i><div><b>Diagnóstico</b><span>Dados, entrevistas e leitura da operação real.</span></div></li>
           <li><i>02</i><div><b>Desenho</b><span>Funil, processo, jornada e árvore de indicadores.</span></div></li>
-          <li><i>03</i><div><b>Implantação</b><span>Treino, ferramentas e rotina rodando com o time.</span></div></li>
+          <li><i>03</i><div><b>Implantação</b><span>Treino, ferramentas e rotina rodando com o seu time.</span></div></li>
         </ol>
       </div>
-      <div class="lf-laco2">
-        <h3>Laço 2 · Escala</h3>
+      <div class="lf-fase">
+        <h3>Escala</h3>
         <ol>
           <li><i>04</i><div><b>Mensuração</b><span>Painel vivo e ritual semanal de leitura.</span></div></li>
           <li><i>05</i><div><b>Otimização</b><span>Ajuste do que o número mostrou, não do que se achou.</span></div></li>
@@ -1006,45 +961,47 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
         </ol>
       </div>
     </div>
-    <div class="lf-ponto">
-      <svg class="" viewBox="0 0 400 200" fill="none" aria-hidden="true"><circle cx="100" cy="100" r="87.5" stroke="#C9A961" stroke-width="25"/><circle cx="300" cy="100" r="87.5" stroke="#C9A961" stroke-width="25"/></svg>
-      <p>O cruzamento é o <em>ponto Locus:</em> onde a estrutura vira escala.</p>
+    <p class="lf-nota">Você sabe o que vai acontecer, quando e por quê. Não entregamos relatório e saímos: ficamos até a rotina rodar.</p>
+  </div>
+</section>
+
+<section class="ar-sec" id="exemplo">
+  <div class="wrap">
+    <span class="eyebrow">Exemplo real</span>
+    <h2>Estruturação comercial na prática</h2>
+    <div class="lf-caso">
+      <div>
+        <span class="tag">Tecnologia e segurança da informação</span>
+        <div class="nome">CIT<small>Citsec</small></div>
+        <p class="ar-p">Projeto de estruturação comercial, do diagnóstico do que já existe até um comercial que funciona sem depender de improviso.</p>
+      </div>
+      <ol>
+        <li><i>01</i><div><b>Raio-X Comercial</b><span>Leitura de contatos, propostas, vendas e do CRM atual.</span></div></li>
+        <li><i>02</i><div><b>Operação Piloto</b><span>O novo processo rodando em pequena escala, com acompanhamento de perto.</span></div></li>
+        <li><i>03</i><div><b>Estruturação e Escala</b><span>O que funcionou no piloto vira rotina do time.</span></div></li>
+      </ol>
     </div>
   </div>
 </section>
 
-<section class="lf-sec">
-  <div class="lf-w">
-    <span class="lf-eb">Valores</span>
-    <h2 class="lf-h2">Como a gente <em>trabalha.</em></h2>
+<section class="ar-sec">
+  <div class="wrap">
+    <span class="eyebrow">Como a gente trabalha</span>
+    <h2>Método acima de achismo</h2>
+    <p class="ar-p">O símbolo da Locus são dois laços que se cruzam: o primeiro é a estrutura, o segundo é a escala. O ponto em que eles se encontram é onde a estrutura vira crescimento, e o ciclo não fecha: otimizar vira rotina.</p>
     <div class="lf-val">
-      <div><i>01</i><b>Método acima de achismo</b><span>Toda recomendação nasce de um diagnóstico, não de uma intuição.</span></div>
-      <div><i>02</i><b>Número antes de opinião</b><span>Se não dá para medir, não entra no plano.</span></div>
-      <div><i>03</i><b>Execução junto, não de fora</b><span>Não entregamos relatório e saímos. Ficamos até rodar.</span></div>
-      <div><i>04</i><b>Clareza radical</b><span>O cliente entende o que vai acontecer, quando e por quê.</span></div>
-      <div><i>05</i><b>O ciclo não fecha</b><span>Otimizar não é fase final. É rotina.</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="lf-sec" id="portfolio">
-  <div class="lf-w">
-    <span class="lf-eb">Portfólio</span>
-    <h2 class="lf-h2">Empresas que já <em>estruturam com a gente.</em></h2>
-    <div class="lf-port">
-      <article class="lf-cli"><span class="s">Tecnologia e segurança da informação</span><b>CIT</b><p class="cli-sub">Citsec</p><p>Estruturação comercial: diagnóstico do comercial, operação piloto e estruturação para escala.</p></article>
+      <span>Método acima de achismo</span><span>Número antes de opinião</span><span>Execução junto, não de fora</span><span>Clareza radical</span><span>O ciclo não fecha</span>
     </div>
   </div>
 </section>
 
 <section class="lf-fim">
-  <svg class="lf-laco" viewBox="0 0 400 200" fill="none" aria-hidden="true"><circle cx="100" cy="100" r="87.5" stroke="#C9A961" stroke-width="25"/><circle cx="300" cy="100" r="87.5" stroke="#C9A961" stroke-width="25"/></svg>
-  <div class="lf-w">
-    <span class="lf-eb">Próximo passo</span>
-    <h2 class="lf-h2">Primeiro a estrutura. <em>A escala vem depois.</em></h2>
-    <p class="lf-p">Conte como está a sua operação hoje. A conversa começa pelo diagnóstico.</p>
-    <div class="lf-ctas">
-      <a class="lf-btn lf-btn-o" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20com%20a%20Locus%20for%20Business%20sobre%20a%20estrutura%C3%A7%C3%A3o%20da%20minha%20empresa." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3.2-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3Z"/></svg> Falar com a Locus for Business</a>
+  <div class="wrap">
+    <span class="eyebrow">Próximo passo</span>
+    <h2>Conte como está a sua empresa hoje</h2>
+    <p class="ar-p">A conversa começa pelo diagnóstico: o que já funciona, onde está o gargalo e o que medir primeiro.</p>
+    <div class="ar-ctas">
+      <a class="btn btn-ouro" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa%20com%20a%20Locus%20for%20Business." target="_blank" rel="noopener">Falar sobre minha empresa</a>
     </div>
     <p class="lf-mae">A Locus for Business é uma unidade da <a href="/">Locus Company</a>.</p>
   </div>
