@@ -847,6 +847,17 @@ figcaption b{color:var(--d-texto);font-weight:600}
   word-break:break-all;display:block}
 .g-aviso{margin-top:24px;font-size:13.5px;line-height:1.65;color:var(--d-fraco);font-weight:400}
 
+.g-grupo{margin-top:44px;padding:24px 24px;background:#EEF8F2;border:1px solid #BFE3CF;border-radius:16px;
+  display:flex;align-items:center;justify-content:space-between;gap:18px 26px;flex-wrap:wrap}
+.g-grupo>div{flex:1 1 280px}
+.gg-t{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1F7A50;margin-bottom:6px}
+.gg-h{font-size:19px;font-weight:700;color:var(--d-tinta);line-height:1.3;margin:0 0 6px}
+.gg-p{font-size:16px;color:var(--d-texto);line-height:1.6;margin:0}
+.gg-b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 24px;border-radius:12px;
+  background:#1F7A50;color:#fff;font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s}
+.gg-b:hover{background:#17623F}
+@media(max-width:640px){.gg-b{width:100%}}
+@media print{.g-grupo{display:none}}
 .g-volta{display:inline-flex;align-items:center;gap:8px;margin-top:32px;font-size:14px;
   font-weight:600;color:var(--d-tinta);text-decoration:none;padding:13px 21px;background:var(--d-card);
   border:1px solid var(--d-linha);border-radius:999px;transition:all .2s}
@@ -1141,6 +1152,15 @@ footer .fmono{font-family:var(--mono);font-size:11px;color:var(--d-fraco);margin
     </section>
 
     <a class="g-cta" href="https://www.gov.br/pt-br/servicos/declarar-receita-bruta-anual-para-o-mei" target="_blank" rel="noopener noreferrer"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg><span>Abrir o portal oficial da DASN-SIMEI</span></a><span class="g-cta-n">Abre em gov.br, no site do governo federal</span>
+
+    <aside class="g-grupo">
+      <div>
+        <div class="gg-t">Grupo gratuito da Locus</div>
+        <p class="gg-h">Quer mais dicas como esta?</p>
+        <p class="gg-p">No nosso grupo do WhatsApp tem dica prática de gestão de delivery toda semana e live com a equipe às terças. A entrada é gratuita.</p>
+      </div>
+      <a class="gg-b" href="https://chat.whatsapp.com/HVZNFi0trPQHaBvhSHTAfq" target="_blank" rel="noopener">Entrar no grupo</a>
+    </aside>
 
     <a class="g-volta" href="/">&larr;&nbsp; Voltar para o site da Locus</a>
   </div></div>
