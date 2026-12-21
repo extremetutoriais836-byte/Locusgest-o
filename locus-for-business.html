@@ -806,40 +806,28 @@ html body footer .flinks .div{color:#2e2e3a}
 @media(max-width:600px){html body header .logo img{height:25px}}
 @media(max-width:380px){html body .h-nav{gap:6px}html body .h-blog{padding:10px 11px;font-size:12.5px}html body .h-cta{padding:10px 12px;font-size:12.5px}html body header .logo img{height:22px}}
 
-/* ── menu de navegação (Soluções · Blog · CTA) ── */
-html body .lnav{display:flex;align-items:center;gap:8px}
-.lnav-sol{position:relative}
-.lnav-sol>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:#F3F4F8;
-  padding:9px 14px 9px 16px;border-radius:999px;border:1px solid transparent;transition:all .2s;user-select:none}
-.lnav-sol>summary::-webkit-details-marker{display:none}
-.lnav-sol>summary:hover,.lnav-sol[open]>summary{background:rgba(255,255,255,.06);border-color:#2e2e3a}
-.lnav-sol.lnav-ativo>summary{color:#9FB0FF}
-.lnav-chev{width:12px;height:12px;transition:transform .2s}
-.lnav-sol[open] .lnav-chev{transform:rotate(180deg)}
-.lnav-pop{position:absolute;right:0;top:calc(100% + 10px);width:330px;padding:10px;border-radius:16px;z-index:60;
-  background:#1B1B21;border:1px solid #2e2e3a;box-shadow:0 12px 32px rgba(0,0,0,.35);display:grid;gap:4px}
-.lnav-tit{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9A9DAC;padding:6px 10px 4px}
-.lnav-it{display:block;padding:11px 12px 11px 30px;border-radius:12px;text-decoration:none;position:relative;transition:background .18s}
-.lnav-it::before{content:'';position:absolute;left:13px;top:17px;width:8px;height:8px;border-radius:50%;background:var(--c)}
-.lnav-it b{display:block;font-size:14px;font-weight:600;color:#fff}
-.lnav-it span{display:block;font-size:12.5px;color:#9A9DAC;margin-top:2px;line-height:1.4}
-.lnav-it:hover{background:rgba(255,255,255,.05)}
-.lnav-it[aria-current="page"]{background:rgba(255,255,255,.06)}
-.lnav-it[aria-current="page"] b::after{content:'você está aqui';margin-left:8px;font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
-.lnav-blog-m{display:none}
-.lnav-ham{display:none;width:20px;height:20px}
+/* ── cabeçalho: 4 links sempre visíveis + ação principal ── */
+html body .lnav{display:flex;align-items:center;gap:22px}
+.lnav-links{list-style:none;display:flex;align-items:center;gap:4px;margin:0;padding:0}
+.lnav-l{display:inline-block;white-space:nowrap;font-size:14px;font-weight:500;color:#C9CBD4;text-decoration:none;padding:9px 12px;border-radius:999px;position:relative;transition:color .18s,background .18s}
+.lnav-l:hover{color:#fff;background:rgba(255,255,255,.05)}
+.lnav-l[aria-current="page"]{color:#fff;font-weight:600}
+.lnav-l[aria-current="page"]::after{content:'';position:absolute;left:12px;right:12px;bottom:3px;height:2px;border-radius:2px;background:var(--c)}
 .cta-s{display:none}
-html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);border-color:rgba(130,149,255,.55);color:#fff}
-@media(max-width:600px){
-  .lnav-blog{display:none}
-  .lnav-blog-m{display:block;border-top:1px solid #2e2e3a;border-radius:0 0 12px 12px;margin-top:4px}
-  .lnav-sol{position:static}
-  .lnav-pop{position:fixed;left:12px;right:12px;top:72px;width:auto}
-  .lnav-sol>summary{padding:0;width:42px;height:42px;justify-content:center;border-color:#2e2e3a}
-  .lnav-txt,.lnav-chev{display:none}
-  .lnav-ham{display:block}
+html body .lnav .h-cta{white-space:nowrap}
+@media(max-width:1000px){.lnav-l{padding:9px 9px}html body .lnav{gap:12px}}
+@media(max-width:840px){
+  html body header{padding:12px 0 6px}
+  html body header .wrap{flex-wrap:wrap;row-gap:8px}
+  html body .lnav{display:contents}
+  html body .lnav .h-cta{order:2;margin-left:auto}
+  .lnav-links{order:3;width:100%;justify-content:flex-start;gap:6px;border-top:1px solid rgba(255,255,255,.06);padding-top:4px}
+  .lnav-l{font-size:13.5px;padding:9px 8px 10px}
+  .lnav-l[aria-current="page"]::after{left:8px;right:8px;bottom:2px}
+  section[id],#inicio{scroll-margin-top:128px}
 }
-@media(max-width:380px){.lnav-sol>summary{width:40px;height:40px}.lnav-pop{top:66px}.cta-l{display:none}.cta-s{display:inline}}
+@media(max-width:480px){.lnav-links{justify-content:space-between;gap:0}}
+@media(max-width:380px){.lnav-l{font-size:12.5px;padding:9px 4px 10px}.lnav-l[aria-current="page"]::after{left:4px;right:4px}.cta-l{display:none}.cta-s{display:inline}}
 /* ── outras soluções (rodapé das páginas de área) ── */
 .outras{padding:80px 0;border-top:1px solid #2e2e3a}
 .outras .wrap,.outras .lf-w{max-width:1120px;margin:0 auto;padding:0 22px}
@@ -883,17 +871,12 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 <header><div class="wrap">
     <a class="lf-hlogo" href="/locus-for-business" aria-label="Locus for Business"><img src="/img/lfb-wordmark.webp" alt="" width="358" height="96"><i></i><span>for business</span></a>
     <nav class="h-nav lnav" aria-label="Navegação principal">
-      <details class="lnav-sol lnav-ativo">
-        <summary aria-label="Soluções e menu"><span class="lnav-txt">Soluções</span><svg class="lnav-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="lnav-ham" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></summary>
-        <div class="lnav-pop">
-          <p class="lnav-tit">Soluções da Locus</p>
-          <a class="lnav-it" href="/" style="--c:#5B6FE0"><b>Locus Gestão</b><span>Gestão de delivery no iFood e no 99Food</span></a>
-          <a class="lnav-it" href="/locus-marketing" style="--c:#8295FF"><b>Locus Marketing</b><span>Marketing gastronômico: foto, vídeo, redes e tráfego</span></a>
-          <a class="lnav-it" href="/locus-for-business" style="--c:#C9A961" aria-current="page"><b>Locus for Business</b><span>Consultoria para organizar vendas, processos e indicadores</span></a>
-          <a class="lnav-it lnav-blog-m" href="/conteudos" style="--c:#A6A9B6"><b>Conteúdos</b><span>Guias práticos para quem empreende</span></a>
-        </div>
-      </details>
-      <a class="h-blog lnav-blog" href="/conteudos">Conteúdos</a>
+      <ul class="lnav-links">
+        <li><a class="lnav-l" href="/" style="--c:#7D90F2">Gestão</a></li>
+        <li><a class="lnav-l" href="/locus-marketing" style="--c:#9FB0FF">Marketing</a></li>
+        <li><a class="lnav-l" href="/locus-for-business" style="--c:#C9A961" aria-current="page">For Business</a></li>
+        <li><a class="lnav-l" href="/conteudos" style="--c:#C9CBD4">Blog</a></li>
+      </ul>
       <a class="h-cta" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa%20com%20a%20Locus%20for%20Business." target="_blank" rel="noopener"><span class="cta-l">Falar com a equipe</span><span class="cta-s" aria-hidden="true">Contato</span></a>
     </nav>
   </div>
@@ -1030,14 +1013,5 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
     </div>
   </div>
 </footer>
-<script>
-(function(){
-  var d=document.querySelectorAll('.lnav-sol');
-  function fechar(ex){d.forEach(function(x){if(x!==ex)x.removeAttribute('open')})}
-  document.addEventListener('click',function(e){d.forEach(function(x){if(!x.contains(e.target))x.removeAttribute('open')})});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'){d.forEach(function(x){if(x.open){x.removeAttribute('open');var s=x.querySelector('summary');if(s)s.focus()}})}});
-  d.forEach(function(x){x.addEventListener('toggle',function(){if(x.open)fechar(x)})});
-})();
-</script>
 </body>
 </html>
