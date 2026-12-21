@@ -964,10 +964,10 @@ html body .lnav{display:flex;align-items:center;gap:8px}
 .lnav-chev{width:12px;height:12px;transition:transform .2s}
 .lnav-sol[open] .lnav-chev{transform:rotate(180deg)}
 .lnav-pop{position:absolute;right:0;top:calc(100% + 10px);width:330px;padding:10px;border-radius:16px;z-index:60;
-  background:#1B1B21;border:1px solid #2e2e3a;box-shadow:0 18px 50px rgba(0,0,0,.5);display:grid;gap:4px}
+  background:#1B1B21;border:1px solid #2e2e3a;box-shadow:0 12px 32px rgba(0,0,0,.35);display:grid;gap:4px}
 .lnav-tit{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9A9DAC;padding:6px 10px 4px}
 .lnav-it{display:block;padding:11px 12px 11px 30px;border-radius:12px;text-decoration:none;position:relative;transition:background .18s}
-.lnav-it::before{content:'';position:absolute;left:13px;top:17px;width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.lnav-it::before{content:'';position:absolute;left:13px;top:17px;width:8px;height:8px;border-radius:50%;background:var(--c)}
 .lnav-it b{display:block;font-size:14px;font-weight:600;color:#fff}
 .lnav-it span{display:block;font-size:12.5px;color:#9A9DAC;margin-top:2px;line-height:1.4}
 .lnav-it:hover{background:rgba(255,255,255,.05)}
@@ -998,6 +998,32 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
 .outras span{display:block;font-size:14px;color:#9A9DAC;margin-top:6px;line-height:1.55}
 .outras i{display:inline-block;font-style:normal;font-size:13.5px;font-weight:600;color:color-mix(in srgb,var(--c) 70%,#fff);margin-top:14px}
 @media(max-width:720px){.outras-g{grid-template-columns:1fr}.outras{padding:60px 0}}
+
+/* ── base compartilhada (v4): mais respiro, menos brilho ── */
+:root{--cinza:#A6A9B6;--line:#2a2a33}
+html{-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px}
+h2{background:none!important;-webkit-text-fill-color:currentColor!important;color:#F3F4F8!important}
+section h2{font-size:clamp(28px,3.6vw,40px)}
+.sub,.lead,.lm-lead{color:#B9BCC7!important;font-weight:400!important;line-height:1.7}
+.eyebrow{letter-spacing:.14em}
+.eyebrow::before{box-shadow:none!important}
+.btn-primary{box-shadow:none!important}
+.btn-primary:hover{box-shadow:0 6px 18px rgba(60,76,176,.3)!important}
+.btn-zap:hover{box-shadow:none!important}
+.btn:hover{transform:translateY(-1px)}
+.orb,.cta-final .mark{display:none!important}
+.cta-final{background:#1E1E25!important;border-color:#2a2a33!important}
+.cta-final::before,.cta-final::after{display:none!important}
+header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.pessoa,.cliente,.serv,.faq-item,.area,.lm-sv,.lm-case,.lf-fr,.lf-cli{box-shadow:none!important}
+.lnav .h-cta{border-color:#3a3a46}
+@media(max-width:720px){section{padding:64px 0}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1!important;transform:none!important}
+}
 </style>
 </head>
 <body>
@@ -1014,12 +1040,12 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
           <p class="lnav-tit">Soluções da Locus</p>
           <a class="lnav-it" href="/" style="--c:#5B6FE0"><b>Locus Gestão</b><span>Gestão de delivery no iFood e no 99Food</span></a>
           <a class="lnav-it" href="/locus-marketing" style="--c:#8295FF"><b>Locus Marketing</b><span>Marketing gastronômico: foto, vídeo, redes e tráfego</span></a>
-          <a class="lnav-it" href="/locus-for-business" style="--c:#C9A961"><b>Locus for Business</b><span>Consultoria de estruturação para PMEs</span></a>
-          <a class="lnav-it lnav-blog-m" href="/guia-dasn-mei" style="--c:#9A9DAC" aria-current="page"><b>Blog</b><span>Guias práticos para quem empreende</span></a>
+          <a class="lnav-it" href="/locus-for-business" style="--c:#C9A961"><b>Locus for Business</b><span>Consultoria para organizar vendas, processos e indicadores</span></a>
+          <a class="lnav-it lnav-blog-m" href="/conteudos" style="--c:#A6A9B6" aria-current="page"><b>Conteúdos</b><span>Guias práticos para quem empreende</span></a>
         </div>
       </details>
-      <a class="h-blog lnav-blog" href="/guia-dasn-mei" aria-current="page">Blog</a>
-      <a class="h-cta" href="/#simular"><span class="cta-l">Simular gestão</span><span class="cta-s" aria-hidden="true">Simular gestão</span></a>
+      <a class="h-blog lnav-blog" href="/conteudos" aria-current="page">Conteúdos</a>
+      <a class="h-cta" href="/#simular"><span class="cta-l">Simular investimento</span><span class="cta-s" aria-hidden="true">Simular</span></a>
     </nav>
   </div>
 </header>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Locus — Performance & Gestão de Delivery · iFood e 99Food</title>
+<title>Locus — Gestão de delivery no iFood e no 99Food</title>
 <meta name="description" content="Destrave o faturamento do seu delivery. Equipe completa dentro da sua operação no iFood e 99Food. +180 lojas gerenciadas, plano de ação em 48h.">
 <meta name="theme-color" content="#16161A">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -684,6 +684,43 @@ a.pessoa:hover .ver-ig,a.pessoa:focus-visible .ver-ig{opacity:1;transform:none}
 
 .fareas a{color:inherit;text-decoration:none;padding:6px 2px;display:inline-block}
 .fareas a:hover{color:var(--blue-claro)}
+
+/* ── home v4: caso real, simulador mais claro ── */
+.hero .lead b{color:#F3F4F8;font-weight:600}
+.caso-card{display:block;text-decoration:none;background:#1E1E25;border:1px solid #2a2a33;border-radius:20px;padding:30px 28px;color:inherit;transition:border-color .2s}
+.caso-card:hover{border-color:rgba(130,149,255,.5)}
+.caso-card>span{display:block}
+.cc-tag{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9FB0FF}
+.cc-nome{font-size:22px;font-weight:700;color:#fff;margin-top:14px}
+.cc-nome small{display:block;font-size:13.5px;font-weight:400;color:#A6A9B6;margin-top:2px}
+.cc-num{font-size:clamp(44px,5vw,58px);font-weight:700;color:#fff;letter-spacing:-.02em;line-height:1;margin-top:24px}
+.cc-num small{display:block;font-size:14px;font-weight:400;color:#A6A9B6;letter-spacing:0;margin-top:8px}
+.cc-lin{font-size:15px;color:#C9CBD4;margin-top:18px;padding-top:16px;border-top:1px solid #2a2a33}
+.cc-lin b{color:#F0B43C;font-family:var(--mono)}
+.cc-cta{font-size:14.5px;font-weight:600;color:#9FB0FF;margin-top:20px}
+.caso{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start;margin-top:36px}
+.caso-txt p{font-size:17px;line-height:1.75;color:#C9CBD4;max-width:600px}
+.caso-txt p+p{margin-top:14px}
+.caso-txt p b{color:#fff;font-weight:600}
+.caso-num{list-style:none;display:flex;gap:36px;margin-top:26px}
+.caso-num b{display:block;font-size:34px;font-weight:700;color:#fff;letter-spacing:-.02em}
+.caso-num span{font-size:14px;color:#A6A9B6}
+.caso .depo{margin-top:0}
+.sim-regra{font-size:14.5px;line-height:1.6;color:#C9CBD4;background:rgba(91,111,224,.08);border:1px solid rgba(130,149,255,.22);border-radius:12px;padding:12px 14px;margin:4px 0 18px}
+.sim-regra span{display:block}
+.sim-regra b{color:#fff}
+.mesmo-nome{display:flex;align-items:center;gap:8px;font-size:14px;color:#C9CBD4;margin:4px 0 10px;cursor:pointer}
+.mesmo-nome input{width:18px;height:18px;accent-color:#5B6FE0}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tr-i{background:rgba(255,255,255,.03);border:1px solid #2a2a33;border-radius:12px;padding:12px 12px 14px}
+.tr-i .k{display:block;font-size:12px;line-height:1.35;color:#A6A9B6;min-height:32px}
+.tr-i .v{display:block;font-family:var(--mono);font-size:16px;font-weight:700;color:#fff;margin-top:6px;word-break:break-word}
+.tr-i.tr-dest{border-color:rgba(240,180,60,.4);background:rgba(240,180,60,.06)}
+.tr-i.tr-dest .v{color:#F0B43C}
+.trio-sub{font-size:13px;color:#A6A9B6;margin:10px 0 14px}
+#btn-whats span{white-space:normal;text-align:center}
+@media(max-width:860px){.caso{grid-template-columns:1fr}}
+@media(max-width:420px){.trio{grid-template-columns:1fr}.tr-i{display:flex;justify-content:space-between;align-items:center;gap:10px}.tr-i .k{min-height:0;flex:1 1 auto}.tr-i .v{margin-top:0;white-space:nowrap;word-break:normal;flex:0 0 auto}}
 </style>
 <style>
 /* ── menu de navegação (Soluções · Blog · CTA) ── */
@@ -697,10 +734,10 @@ html body .lnav{display:flex;align-items:center;gap:8px}
 .lnav-chev{width:12px;height:12px;transition:transform .2s}
 .lnav-sol[open] .lnav-chev{transform:rotate(180deg)}
 .lnav-pop{position:absolute;right:0;top:calc(100% + 10px);width:330px;padding:10px;border-radius:16px;z-index:60;
-  background:#1B1B21;border:1px solid #2e2e3a;box-shadow:0 18px 50px rgba(0,0,0,.5);display:grid;gap:4px}
+  background:#1B1B21;border:1px solid #2e2e3a;box-shadow:0 12px 32px rgba(0,0,0,.35);display:grid;gap:4px}
 .lnav-tit{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9A9DAC;padding:6px 10px 4px}
 .lnav-it{display:block;padding:11px 12px 11px 30px;border-radius:12px;text-decoration:none;position:relative;transition:background .18s}
-.lnav-it::before{content:'';position:absolute;left:13px;top:17px;width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.lnav-it::before{content:'';position:absolute;left:13px;top:17px;width:8px;height:8px;border-radius:50%;background:var(--c)}
 .lnav-it b{display:block;font-size:14px;font-weight:600;color:#fff}
 .lnav-it span{display:block;font-size:12.5px;color:#9A9DAC;margin-top:2px;line-height:1.4}
 .lnav-it:hover{background:rgba(255,255,255,.05)}
@@ -731,16 +768,35 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
 .outras span{display:block;font-size:14px;color:#9A9DAC;margin-top:6px;line-height:1.55}
 .outras i{display:inline-block;font-style:normal;font-size:13.5px;font-weight:600;color:color-mix(in srgb,var(--c) 70%,#fff);margin-top:14px}
 @media(max-width:720px){.outras-g{grid-template-columns:1fr}.outras{padding:60px 0}}
+
+/* ── base compartilhada (v4): mais respiro, menos brilho ── */
+:root{--cinza:#A6A9B6;--line:#2a2a33}
+html{-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px}
+h2{background:none!important;-webkit-text-fill-color:currentColor!important;color:#F3F4F8!important}
+section h2{font-size:clamp(28px,3.6vw,40px)}
+.sub,.lead,.lm-lead{color:#B9BCC7!important;font-weight:400!important;line-height:1.7}
+.eyebrow{letter-spacing:.14em}
+.eyebrow::before{box-shadow:none!important}
+.btn-primary{box-shadow:none!important}
+.btn-primary:hover{box-shadow:0 6px 18px rgba(60,76,176,.3)!important}
+.btn-zap:hover{box-shadow:none!important}
+.btn:hover{transform:translateY(-1px)}
+.orb,.cta-final .mark{display:none!important}
+.cta-final{background:#1E1E25!important;border-color:#2a2a33!important}
+.cta-final::before,.cta-final::after{display:none!important}
+header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.pessoa,.cliente,.serv,.faq-item,.area,.lm-sv,.lm-case,.lf-fr,.lf-cli{box-shadow:none!important}
+.lnav .h-cta{border-color:#3a3a46}
+@media(max-width:720px){section{padding:64px 0}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1!important;transform:none!important}
+}
 </style>
 </head>
 <body>
-
-<div class="tick">
-  <a href="https://chat.whatsapp.com/HVZNFi0trPQHaBvhSHTAfq" target="_blank" rel="noopener" aria-label="Entrar no grupo do WhatsApp da Locus">
-    <div class="tick-track" aria-hidden="true"><span class="tick-item"><span class="dot"></span><b>LIVE TODA TERÇA-FEIRA</b> · dicas de gestão de delivery no nosso grupo <span class="arrow">→</span></span><span class="tick-item"><span class="dot"></span><b>LIVE TODA TERÇA-FEIRA</b> · dicas de gestão de delivery no nosso grupo <span class="arrow">→</span></span><span class="tick-item"><span class="dot"></span><b>LIVE TODA TERÇA-FEIRA</b> · dicas de gestão de delivery no nosso grupo <span class="arrow">→</span></span><span class="tick-item"><span class="dot"></span><b>LIVE TODA TERÇA-FEIRA</b> · dicas de gestão de delivery no nosso grupo <span class="arrow">→</span></span><span class="tick-item"><span class="dot"></span><b>LIVE TODA TERÇA-FEIRA</b> · dicas de gestão de delivery no nosso grupo <span class="arrow">→</span></span><span class="tick-item"><span class="dot"></span><b>LIVE TODA TERÇA-FEIRA</b> · dicas de gestão de delivery no nosso grupo <span class="arrow">→</span></span><span class="tick-item"><span class="dot"></span><b>LIVE TODA TERÇA-FEIRA</b> · dicas de gestão de delivery no nosso grupo <span class="arrow">→</span></span><span class="tick-item"><span class="dot"></span><b>LIVE TODA TERÇA-FEIRA</b> · dicas de gestão de delivery no nosso grupo <span class="arrow">→</span></span></div>
-    <span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Live toda terça-feira. Entre no grupo do WhatsApp.</span>
-  </a>
-</div>
 
 <header>
   <div class="wrap">
@@ -752,12 +808,12 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
           <p class="lnav-tit">Soluções da Locus</p>
           <a class="lnav-it" href="/" style="--c:#5B6FE0" aria-current="page"><b>Locus Gestão</b><span>Gestão de delivery no iFood e no 99Food</span></a>
           <a class="lnav-it" href="/locus-marketing" style="--c:#8295FF"><b>Locus Marketing</b><span>Marketing gastronômico: foto, vídeo, redes e tráfego</span></a>
-          <a class="lnav-it" href="/locus-for-business" style="--c:#C9A961"><b>Locus for Business</b><span>Consultoria de estruturação para PMEs</span></a>
-          <a class="lnav-it lnav-blog-m" href="/guia-dasn-mei" style="--c:#9A9DAC"><b>Blog</b><span>Guias práticos para quem empreende</span></a>
+          <a class="lnav-it" href="/locus-for-business" style="--c:#C9A961"><b>Locus for Business</b><span>Consultoria para organizar vendas, processos e indicadores</span></a>
+          <a class="lnav-it lnav-blog-m" href="/conteudos" style="--c:#A6A9B6"><b>Conteúdos</b><span>Guias práticos para quem empreende</span></a>
         </div>
       </details>
-      <a class="h-blog lnav-blog" href="/guia-dasn-mei">Blog</a>
-      <a class="h-cta" href="#simular"><span class="cta-l">Simular gestão</span><span class="cta-s" aria-hidden="true">Simular gestão</span></a>
+      <a class="h-blog lnav-blog" href="/conteudos">Conteúdos</a>
+      <a class="h-cta" href="#simular"><span class="cta-l">Simular investimento</span><span class="cta-s" aria-hidden="true">Simular</span></a>
     </nav>
   </div>
 </header>
@@ -766,11 +822,12 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
   <img class="orb" src="/img/3dbaf0f019.webp" alt="" aria-hidden="true" decoding="async">
   <div class="wrap">
     <div>
-      <h1 class="rv">Destrave o <span class="gx">faturamento</span> do seu delivery</h1>
-      <p class="lead rv d1">Não é um curso nem uma dica solta: é uma <b>equipe completa operando dentro da sua loja</b> no iFood e 99Food — campanhas, cardápio, ranqueamento e plantão de urgências, toda semana.</p>
+      <span class="eyebrow rv">Locus Gestão · gestão de delivery</span>
+      <h1 class="rv">Uma equipe para cuidar do seu delivery no <span class="gx">iFood e no 99Food</span></h1>
+      <p class="lead rv d1">A Locus ajusta seu cardápio, roda campanhas e acompanha seus números toda semana. <b>Você cuida da loja; a gente cuida do painel.</b></p>
       <div class="cta-row rv d2">
-        <a class="btn btn-primary" href="#simular">Simular minha gestão</a>
-        <a class="btn btn-ghost" href="#pratica">Ver como funciona</a>
+        <a class="btn btn-primary" href="#simular">Simular investimento</a>
+        <a class="btn btn-ghost" href="#pratica">Ver o que a Locus faz</a>
       </div>
       <div class="badges rv d3">
         <span class="badge"><b data-count="180" data-prefix="+">+180</b> lojas gerenciadas</span>
@@ -779,36 +836,73 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
       </div>
     </div>
     <div class="rv d2">
-      <div class="painel" id="painel" aria-label="Simulação do painel de gestão Locus">
-        <div class="ph">
-          <span class="t"><img src="/img/3dbaf0f019.webp" alt="" aria-hidden="true" decoding="async">Resultados da gestão Locus</span>
-          <span class="live"><span class="pulse"></span>gestão ativa</span>
-        </div>
-        <div class="pb">
-          <div class="fat">
-            <div class="fat-l"><span class="pulse-dot"></span>Faturamento gerado · últimos 12 meses</div>
-            <div class="fat-v">R$ <span id="c-fat">0</span></div>
-            <div class="fat-sub">somando as 180 lojas sob gestão Locus</div>
-          </div>
-          <div class="kpis">
-            <div class="kpi"><div class="kv"><span id="c-pedidos">0</span></div><div class="kl">pedidos em 12 meses</div></div>
-            <div class="kpi"><div class="kv">R$ <span id="c-ticket">0</span></div><div class="kl">ticket médio</div></div>
-          </div>
-          <div class="rec-badge">🏆 recorde de um cliente: <span>850 pedidos em um único dia</span></div>
-          <div class="chart" aria-hidden="true">
-            <div class="bar" style="height:34%;animation-delay:.05s"></div>
-            <div class="bar" style="height:42%;animation-delay:.12s"></div>
-            <div class="bar" style="height:39%;animation-delay:.19s"></div>
-            <div class="bar" style="height:55%;animation-delay:.26s"></div>
-            <div class="bar" style="height:63%;animation-delay:.33s"></div>
-            <div class="bar" style="height:72%;animation-delay:.4s"></div>
-            <div class="bar" style="height:86%;animation-delay:.47s"></div>
-            <div class="bar" style="height:100%;animation-delay:.54s"></div>
-          </div>
-          <div class="chart-l"><span>evolução média das lojas</span><span>8 semanas</span></div>
-          <div class="feed" id="feed" aria-live="off"></div>
-        </div>
+      <a class="caso-card" href="#caso" aria-label="Ver o caso do Casal do Açaí">
+        <span class="cc-tag">Caso real · cliente da gestão Locus</span>
+        <span class="cc-nome">Casal do Açaí <small>São Paulo · SP</small></span>
+        <span class="cc-num">+2.700<small>pedidos por mês no iFood</small></span>
+        <span class="cc-lin"><b>850</b> pedidos no dia recorde</span>
+        <span class="cc-cta">Ouvir o depoimento do Igor →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="pratica">
+  <div class="wrap">
+    <span class="eyebrow rv">O que é a gestão Locus</span>
+    <h2 class="rv d1">O que a gestão Locus faz dentro da sua loja</h2>
+    <p class="sub rv d2">Você continua dono da operação e da cozinha. A gente assume o painel — e trabalha nele todos os dias.</p>
+    <p class="alerta rv d2">Enquanto o cardápio está mal montado e as campanhas paradas, o pedido não deixa de existir: ele vai para o concorrente que está a dois cliques de distância, na mesma tela.</p>
+    <div class="praticas">
+      <article class="pratica rv"><div class="ic">🖥️</div><h3>Operação dentro do painel</h3><p>Gestor com acesso à sua loja, executando direto na plataforma — sem depender de você aprender nada.</p></article>
+      <article class="pratica rv d1"><div class="ic">📣</div><h3>Campanhas e cupons</h3><p>Criação e ajuste semanal de campanhas, ofertas de entrada e cupons estratégicos pra atrair e converter.</p></article>
+      <article class="pratica rv d2"><div class="ic">📋</div><h3>Engenharia de cardápio</h3><p>Categorias em funil, combos estratégicos, produto isca, descrições e imagens que vendem.</p></article>
+      <article class="pratica rv d3"><div class="ic">📈</div><h3>Ranqueamento e visibilidade</h3><p>Otimização contínua pra sua loja aparecer mais na plataforma e na frente dos concorrentes.</p></article>
+      <article class="pratica rv d4"><div class="ic">🚨</div><h3>Plantão de urgências</h3><p>Problema na operação, bloqueio, pedido travado? A equipe resolve com você em tempo real.</p></article>
+      <article class="pratica rv d5"><div class="ic">💬</div><h3>Contato ativo, 1 a 1</h3><p>Conversa direta com seu gestor e acompanhamento semanal dos números — você sabe o que está acontecendo.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="caso">
+  <div class="wrap">
+    <span class="eyebrow rv">Caso real</span>
+    <h2 class="rv d1">Casal do Açaí: a loja vende, a Locus cuida do painel</h2>
+    <div class="caso rv d2">
+      <div class="caso-txt">
+        <p>O Casal do Açaí, de São Paulo, é cliente da gestão Locus no iFood. Hoje a loja passa de <b>2.700 pedidos por mês</b> e já bateu <b>850 pedidos em um único dia</b>.</p>
+        <p>Enquanto o Igor cuida da produção e do atendimento, a equipe da Locus ajusta o cardápio, roda as campanhas e acompanha os números da loja toda semana.</p>
+        <ul class="caso-num">
+          <li><b>+2.700</b><span>pedidos por mês no iFood</span></li>
+          <li><b>850</b><span>pedidos no dia recorde</span></li>
+        </ul>
       </div>
+    <div class="depo rv">
+      <div class="depo-av" role="img" aria-label="Logo Casal do Açaí"></div>
+      <div>
+        <div class="depo-h">
+          <span class="nm">Igor · Casal do Açaí</span>
+          <span class="st">São Paulo · SP &nbsp;·&nbsp; +2.700 pedidos/mês</span>
+        </div>
+        <p class="depo-q">Ouça o depoimento do Igor sobre o trabalho da Locus na loja dele.</p>
+        <div class="player">
+          <button class="pbtn" id="pbtn" type="button" aria-label="Reproduzir depoimento">
+            <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+          </button>
+          <div class="pbar" id="pbar" role="slider" tabindex="0" aria-label="Posição do áudio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="pfill" id="pfill"></div>
+          </div>
+          <span class="ptime" id="ptime">0:00 / 1:47</span>
+        </div>
+        <audio id="aud-igor" preload="metadata">
+          <source src="depoimento-igor.m4a" type="audio/mp4">
+          <source src="depoimento-igor.ogg" type="audio/ogg">
+        </audio>
+      </div>
+    </div>
     </div>
   </div>
 </section>
@@ -816,7 +910,7 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
 <section id="clientes">
   <div class="wrap">
     <span class="eyebrow rv">Prova social</span>
-    <h2 class="rv d1">As lojas que mais faturam com a Locus</h2>
+    <h2 class="rv d1">Outras lojas que crescem com a Locus</h2>
     <p class="sub rv d2">Clique em qualquer loja para conferir o Instagram dela — todas são clientes reais, com resultado real.</p>
     <div class="clientes">
       <a class="cliente rv" href="https://www.instagram.com/casaldoacaideliveryy/" target="_blank" rel="noopener" aria-label="Ver o Instagram de Casal do Açaí (@casaldoacaideliveryy)">
@@ -862,47 +956,260 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
       </a>
     </div>
 
-    <div class="depo rv">
-      <div class="depo-av" role="img" aria-label="Logo Casal do Açaí"></div>
-      <div>
-        <div class="depo-h">
-          <span class="nm">Igor · Casal do Açaí</span>
-          <span class="st">São Paulo · SP &nbsp;·&nbsp; +2.700 pedidos/mês</span>
+  </div>
+</section>
+
+<section id="passos">
+  <div class="wrap">
+    <span class="eyebrow rv">Como começamos</span>
+    <h2 class="rv d1">Próximos passos</h2>
+    <div class="passos">
+      <div class="passo rv">
+        <div class="num">1</div>
+        <div>
+          <h3>Consultoria estratégica</h3>
+          <p>Analisamos sua loja e entregamos um plano de ação completo em até 48 horas. É daqui que sai o desenho da operação.</p>
+          <span class="chip">plano de ação em até 48h</span>
         </div>
-        <p class="depo-q">Ouça o depoimento do Igor sobre o trabalho da Locus na loja dele.</p>
-        <div class="player">
-          <button class="pbtn" id="pbtn" type="button" aria-label="Reproduzir depoimento">
-            <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-            <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
-          </button>
-          <div class="pbar" id="pbar" role="slider" tabindex="0" aria-label="Posição do áudio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
-            <div class="pfill" id="pfill"></div>
-          </div>
-          <span class="ptime" id="ptime">0:00 / 1:47</span>
+      </div>
+      <div class="passo rv d1">
+        <div class="num">2</div>
+        <div>
+          <h3>Assinatura do contrato + entrada</h3>
+          <p>Um contrato só, com consultoria, implementação e gestão dentro. Assinatura digital e <b>50% de entrada</b>, que dão início à operação.</p>
+          <span class="chip">50% de entrada</span>
         </div>
-        <audio id="aud-igor" preload="metadata">
-          <source src="depoimento-igor.m4a" type="audio/mp4">
-          <source src="depoimento-igor.ogg" type="audio/ogg">
-        </audio>
+      </div>
+      <div class="passo rv d2">
+        <div class="num">3</div>
+        <div>
+          <h3>Implementação da operação</h3>
+          <p>Destravamos a loja e colocamos o plano de pé. O saldo do contrato é diluído nas semanas, sempre com vencimento nas quartas-feiras.</p>
+          <span class="chip az">vencimentos às quartas</span>
+        </div>
+      </div>
+      <div class="passo rv d3">
+        <div class="num">4</div>
+        <div>
+          <h3>Início da gestão ativa</h3>
+          <p>Equipe completa dentro da sua operação: campanhas, cardápio, ranqueamento e acompanhamento semanal.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="todos-clientes">
+<section id="metodo">
   <div class="wrap">
-    <span class="eyebrow rv">Confiam no nosso trabalho</span>
-    <h2 class="rv d1">180 lojas, de Norte a Sul do Brasil</h2>
-    <p class="sub rv d2">Açaiterias, hamburguerias, pizzarias, marmitarias, confeitarias e docerias — todas operando com a gestão Locus no iFood e no 99Food.</p>
+    <span class="eyebrow rv">O método Locus</span>
+    <h2 class="rv d1">Três fases, um objetivo: loja vendendo mais</h2>
+    <div class="fases">
+      <article class="fase rv" style="--fc:var(--blue-claro)">
+        <span class="tag">FASE 1</span>
+        <h3>Alinhamento</h3>
+        <p>Diagnóstico completo e correção do que trava suas vendas hoje.</p>
+        <ul>
+          <li>Auditoria de cardápio e precificação</li>
+          <li>Análise de área de entrega e taxas</li>
+          <li>Correção de nota e operação</li>
+        </ul>
+      </article>
+      <article class="fase rv d1" style="--fc:var(--dourado)">
+        <span class="tag">FASE 2</span>
+        <h3>Alavancagem</h3>
+        <p>Campanhas, promoções e ranqueamento pra aparecer e converter.</p>
+        <ul>
+          <li>Campanhas e cupons estratégicos</li>
+          <li>Otimização de ranqueamento</li>
+          <li>Gestão semanal de performance</li>
+        </ul>
+      </article>
+      <article class="fase rv d2" style="--fc:var(--verde)">
+        <span class="tag">FASE 3</span>
+        <h3>Blindagem</h3>
+        <p>Consolidação dos resultados e proteção da margem no longo prazo.</p>
+        <ul>
+          <li>Controle de CMV e margem</li>
+          <li>Fidelização e recompra</li>
+          <li>Rotina de gestão contínua</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="ciclo rv">
+      <div class="ciclo-h">
+        <h3>Como funciona um ciclo de 4 semanas</h3>
+        <span class="cm">toque em cada semana pra ver as entregas</span>
+      </div>
+      <div class="semanas" role="tablist" aria-label="Semanas do ciclo">
+        <button class="sem-btn on" role="tab" aria-selected="true" data-sem="0"><span class="sn">SEMANA 1</span><span class="st">Estruturar</span></button>
+        <button class="sem-btn" role="tab" aria-selected="false" data-sem="1"><span class="sn">SEMANA 2</span><span class="st">Visibilidade</span></button>
+        <button class="sem-btn" role="tab" aria-selected="false" data-sem="2"><span class="sn">SEMANA 3</span><span class="st">Volume</span></button>
+        <button class="sem-btn" role="tab" aria-selected="false" data-sem="3"><span class="sn">SEMANA 4</span><span class="st">Consolidar</span></button>
+      </div>
+      <div class="sem-body" id="sem-body" role="tabpanel"></div>
+    </div>
   </div>
-  <div class="marq rv d3" aria-label="Clientes Locus, parte 1">
-    <div class="mtrack" style="--dur:150s"><span class="cchip" style="--i-col:0;--i-row:0"><i></i><b>121 Delivery de Pizzas e Lanches</b><em>Camaragibe · PE</em></span><span class="cchip" style="--i-col:1;--i-row:0"><i></i><b>Açaí Alti Delivery</b><em>Itapecerica da Serra · SP</em></span><span class="cchip" style="--i-col:2;--i-row:0"><i></i><b>Açaí Bom Demais</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:3;--i-row:0"><i></i><b>Açaí & Coxita Boturussu</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:4;--i-row:0"><i></i><b>Açaí da Daí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:5;--i-row:0"><i></i><b>Açaí da Família</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:6;--i-row:0"><i></i><b>Açaí Da Gab's</b><em>Guarulhos · SP</em></span><span class="cchip" style="--i-col:7;--i-row:0"><i></i><b>Açaí da Nati</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:8;--i-row:0"><i></i><b>Açaí da Nati · Pirituba</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:9;--i-row:0"><i></i><b>Açaí do Bento</b><em>Salvador · BA</em></span><span class="cchip" style="--i-col:10;--i-row:0"><i></i><b>Açaí do Chefe</b><em>Imperatriz · MA</em></span><span class="cchip" style="--i-col:11;--i-row:0"><i></i><b>Açaí do Chefe · Anhanguera</b><em>Imperatriz · MA</em></span><span class="cchip" style="--i-col:12;--i-row:0"><i></i><b>Açaí do Lulu</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:13;--i-row:0"><i></i><b>Açaí DoNorte</b><em>Colombo · PR</em></span><span class="cchip" style="--i-col:0;--i-row:1"><i></i><b>Açaí dos Irmãos</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:1;--i-row:1"><i></i><b>Açaí Express</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:2;--i-row:1"><i></i><b>Açaí Fast Fruit</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:3;--i-row:1"><i></i><b>Açaígo</b><em>Aparecida de Goiânia · GO</em></span><span class="cchip" style="--i-col:4;--i-row:1"><i></i><b>Açaí Gostinho Que Encanta</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:5;--i-row:1"><i></i><b>Açaí Hum Paju</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:6;--i-row:1"><i></i><b>Açaí Manolo</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:7;--i-row:1"><i></i><b>Açaí Milgrau</b><em>Itaguaí · RJ</em></span><span class="cchip" style="--i-col:8;--i-row:1"><i></i><b>Açaí Mil Sabores</b><em>Salvador · BA</em></span><span class="cchip" style="--i-col:9;--i-row:1"><i></i><b>Açaí Ponto Certo</b><em>Caeté · MG</em></span><span class="cchip" style="--i-col:10;--i-row:1"><i></i><b>Açaí Que Delícia</b><em>São Gonçalo · RJ</em></span><span class="cchip" style="--i-col:11;--i-row:1"><i></i><b>Açaí Roots</b><em>Colombo · PR</em></span><span class="cchip" style="--i-col:12;--i-row:1"><i></i><b>Açaí Sabor do Norte</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:13;--i-row:1"><i></i><b>Açaí Select · BH Prime</b><em>Belo Horizonte · MG</em></span><span class="cchip" style="--i-col:0;--i-row:2"><i></i><b>Açaí Space</b><em>Goiânia · GO</em></span><span class="cchip" style="--i-col:1;--i-row:2"><i></i><b>Açaí StarTop</b><em>Itaguaí · RJ</em></span><span class="cchip" style="--i-col:2;--i-row:2"><i></i><b>Açaí & Strogonoff da Su</b><em>Brasília · DF</em></span><span class="cchip" style="--i-col:3;--i-row:2"><i></i><b>Açaí Supremo</b><em>Itaquaquecetuba · SP</em></span><span class="cchip" style="--i-col:4;--i-row:2"><i></i><b>Açaiteria 5 Estrelas Fast</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:5;--i-row:2"><i></i><b>Açaiteria Boca Roxa</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:6;--i-row:2"><i></i><b>Açaíteria KUF Açaí</b><em>Recife · PE</em></span><span class="cchip" style="--i-col:7;--i-row:2"><i></i><b>Açaiteria Raiz</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:8;--i-row:2"><i></i><b>Açaiteria Sabor da Norte</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:9;--i-row:2"><i></i><b>Açaíteria Sabor de Mãe</b><em>Nova Iguaçu · RJ</em></span><span class="cchip" style="--i-col:10;--i-row:2"><i></i><b>Açaíteria Zero Grau</b><em>Nova Iguaçu · RJ</em></span><span class="cchip" style="--i-col:11;--i-row:2"><i></i><b>Açaí Tropicallyente 3</b><em>Caicó · RN</em></span><span class="cchip" style="--i-col:12;--i-row:2"><i></i><b>Açaí Varanda</b><em>Campinas · SP</em></span><span class="cchip" style="--i-col:13;--i-row:2"><i></i><b>Açaívibe</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:0;--i-row:3"><i></i><b>Açaizero Premium</b><em>Castanhal · PA</em></span><span class="cchip" style="--i-col:1;--i-row:3"><i></i><b>Amora Açaí</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:2;--i-row:3"><i></i><b>Atacadão de Sorvetes · Caminho Novo</b><em>Palhoça · SC</em></span><span class="cchip" style="--i-col:3;--i-row:3"><i></i><b>Atacadão de Sorvetes · Forquilhas</b><em>São José · SC</em></span><span class="cchip" style="--i-col:4;--i-row:3"><i></i><b>Atacadão de Sorvetes · Nova Palhoça</b><em>Palhoça · SC</em></span><span class="cchip" style="--i-col:5;--i-row:3"><i></i><b>Atacadão de Sorvetes · Real Parque</b><em>São José · SC</em></span><span class="cchip" style="--i-col:6;--i-row:3"><i></i><b>Babbo Parmegiana</b><em>São Bernardo do Campo · SP</em></span><span class="cchip" style="--i-col:7;--i-row:3"><i></i><b>Baixinhas Gourmet</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:8;--i-row:3"><i></i><b>Bella Trufas</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:9;--i-row:3"><i></i><b>Bubble Açaí</b><em>Brasília · DF</em></span><span class="cchip" style="--i-col:10;--i-row:3"><i></i><b>Bubble Açaí · Gama</b><em>Brasília · DF</em></span><span class="cchip" style="--i-col:11;--i-row:3"><i></i><b>Bunka Poke</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:12;--i-row:3"><i></i><b>Burger HumPaju</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:13;--i-row:3"><i></i><b>Burger Massa</b><em>Marechal Deodoro · AL</em></span><span class="cchip" style="--i-col:0;--i-row:4"><i></i><b>Burguer Prime</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:1;--i-row:4"><i></i><b>Buucreams</b><em>Paulista · PE</em></span><span class="cchip" style="--i-col:2;--i-row:4"><i></i><b>By.milly Açaiteria</b><em>Aparecida de Goiânia · GO</em></span><span class="cchip" style="--i-col:3;--i-row:4"><i></i><b>Casa do Açaí · BH Prime</b><em>Belo Horizonte · MG</em></span><span class="cchip" style="--i-col:4;--i-row:4"><i></i><b>Casa do Rei</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:5;--i-row:4"><i></i><b>Casal do Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:6;--i-row:4"><i></i><b>Castroné Açaílover's</b><em>Guarulhos · SP</em></span><span class="cchip" style="--i-col:7;--i-row:4"><i></i><b>Churrastinho</b><em>Salvador · BA</em></span><span class="cchip" style="--i-col:8;--i-row:4"><i></i><b>Chuva de Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:9;--i-row:4"><i></i><b>Cl Smash House</b><em>Fortaleza · CE</em></span><span class="cchip" style="--i-col:10;--i-row:4"><i></i><b>Club do Açaí</b><em>Itaquaquecetuba · SP</em></span><span class="cchip" style="--i-col:11;--i-row:4"><i></i><b>Cometa Açaí</b><em>Goiânia · GO</em></span><span class="cchip" style="--i-col:12;--i-row:4"><i></i><b>Confeitaria Delícias da Ka</b><em>Curitiba · PR</em></span><span class="cchip" style="--i-col:13;--i-row:4"><i></i><b>Confeitaria Sonhodoce</b><em>Cotia · SP</em></span><span class="cchip" style="--i-col:0;--i-row:0"><i></i><b>121 Delivery de Pizzas e Lanches</b><em>Camaragibe · PE</em></span><span class="cchip" style="--i-col:1;--i-row:0"><i></i><b>Açaí Alti Delivery</b><em>Itapecerica da Serra · SP</em></span><span class="cchip" style="--i-col:2;--i-row:0"><i></i><b>Açaí Bom Demais</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:3;--i-row:0"><i></i><b>Açaí & Coxita Boturussu</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:4;--i-row:0"><i></i><b>Açaí da Daí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:5;--i-row:0"><i></i><b>Açaí da Família</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:6;--i-row:0"><i></i><b>Açaí Da Gab's</b><em>Guarulhos · SP</em></span><span class="cchip" style="--i-col:7;--i-row:0"><i></i><b>Açaí da Nati</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:8;--i-row:0"><i></i><b>Açaí da Nati · Pirituba</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:9;--i-row:0"><i></i><b>Açaí do Bento</b><em>Salvador · BA</em></span><span class="cchip" style="--i-col:10;--i-row:0"><i></i><b>Açaí do Chefe</b><em>Imperatriz · MA</em></span><span class="cchip" style="--i-col:11;--i-row:0"><i></i><b>Açaí do Chefe · Anhanguera</b><em>Imperatriz · MA</em></span><span class="cchip" style="--i-col:12;--i-row:0"><i></i><b>Açaí do Lulu</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:13;--i-row:0"><i></i><b>Açaí DoNorte</b><em>Colombo · PR</em></span><span class="cchip" style="--i-col:0;--i-row:1"><i></i><b>Açaí dos Irmãos</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:1;--i-row:1"><i></i><b>Açaí Express</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:2;--i-row:1"><i></i><b>Açaí Fast Fruit</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:3;--i-row:1"><i></i><b>Açaígo</b><em>Aparecida de Goiânia · GO</em></span><span class="cchip" style="--i-col:4;--i-row:1"><i></i><b>Açaí Gostinho Que Encanta</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:5;--i-row:1"><i></i><b>Açaí Hum Paju</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:6;--i-row:1"><i></i><b>Açaí Manolo</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:7;--i-row:1"><i></i><b>Açaí Milgrau</b><em>Itaguaí · RJ</em></span><span class="cchip" style="--i-col:8;--i-row:1"><i></i><b>Açaí Mil Sabores</b><em>Salvador · BA</em></span><span class="cchip" style="--i-col:9;--i-row:1"><i></i><b>Açaí Ponto Certo</b><em>Caeté · MG</em></span><span class="cchip" style="--i-col:10;--i-row:1"><i></i><b>Açaí Que Delícia</b><em>São Gonçalo · RJ</em></span><span class="cchip" style="--i-col:11;--i-row:1"><i></i><b>Açaí Roots</b><em>Colombo · PR</em></span><span class="cchip" style="--i-col:12;--i-row:1"><i></i><b>Açaí Sabor do Norte</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:13;--i-row:1"><i></i><b>Açaí Select · BH Prime</b><em>Belo Horizonte · MG</em></span><span class="cchip" style="--i-col:0;--i-row:2"><i></i><b>Açaí Space</b><em>Goiânia · GO</em></span><span class="cchip" style="--i-col:1;--i-row:2"><i></i><b>Açaí StarTop</b><em>Itaguaí · RJ</em></span><span class="cchip" style="--i-col:2;--i-row:2"><i></i><b>Açaí & Strogonoff da Su</b><em>Brasília · DF</em></span><span class="cchip" style="--i-col:3;--i-row:2"><i></i><b>Açaí Supremo</b><em>Itaquaquecetuba · SP</em></span><span class="cchip" style="--i-col:4;--i-row:2"><i></i><b>Açaiteria 5 Estrelas Fast</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:5;--i-row:2"><i></i><b>Açaiteria Boca Roxa</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:6;--i-row:2"><i></i><b>Açaíteria KUF Açaí</b><em>Recife · PE</em></span><span class="cchip" style="--i-col:7;--i-row:2"><i></i><b>Açaiteria Raiz</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:8;--i-row:2"><i></i><b>Açaiteria Sabor da Norte</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:9;--i-row:2"><i></i><b>Açaíteria Sabor de Mãe</b><em>Nova Iguaçu · RJ</em></span><span class="cchip" style="--i-col:10;--i-row:2"><i></i><b>Açaíteria Zero Grau</b><em>Nova Iguaçu · RJ</em></span><span class="cchip" style="--i-col:11;--i-row:2"><i></i><b>Açaí Tropicallyente 3</b><em>Caicó · RN</em></span><span class="cchip" style="--i-col:12;--i-row:2"><i></i><b>Açaí Varanda</b><em>Campinas · SP</em></span><span class="cchip" style="--i-col:13;--i-row:2"><i></i><b>Açaívibe</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:0;--i-row:3"><i></i><b>Açaizero Premium</b><em>Castanhal · PA</em></span><span class="cchip" style="--i-col:1;--i-row:3"><i></i><b>Amora Açaí</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:2;--i-row:3"><i></i><b>Atacadão de Sorvetes · Caminho Novo</b><em>Palhoça · SC</em></span><span class="cchip" style="--i-col:3;--i-row:3"><i></i><b>Atacadão de Sorvetes · Forquilhas</b><em>São José · SC</em></span><span class="cchip" style="--i-col:4;--i-row:3"><i></i><b>Atacadão de Sorvetes · Nova Palhoça</b><em>Palhoça · SC</em></span><span class="cchip" style="--i-col:5;--i-row:3"><i></i><b>Atacadão de Sorvetes · Real Parque</b><em>São José · SC</em></span><span class="cchip" style="--i-col:6;--i-row:3"><i></i><b>Babbo Parmegiana</b><em>São Bernardo do Campo · SP</em></span><span class="cchip" style="--i-col:7;--i-row:3"><i></i><b>Baixinhas Gourmet</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:8;--i-row:3"><i></i><b>Bella Trufas</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:9;--i-row:3"><i></i><b>Bubble Açaí</b><em>Brasília · DF</em></span><span class="cchip" style="--i-col:10;--i-row:3"><i></i><b>Bubble Açaí · Gama</b><em>Brasília · DF</em></span><span class="cchip" style="--i-col:11;--i-row:3"><i></i><b>Bunka Poke</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:12;--i-row:3"><i></i><b>Burger HumPaju</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:13;--i-row:3"><i></i><b>Burger Massa</b><em>Marechal Deodoro · AL</em></span><span class="cchip" style="--i-col:0;--i-row:4"><i></i><b>Burguer Prime</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:1;--i-row:4"><i></i><b>Buucreams</b><em>Paulista · PE</em></span><span class="cchip" style="--i-col:2;--i-row:4"><i></i><b>By.milly Açaiteria</b><em>Aparecida de Goiânia · GO</em></span><span class="cchip" style="--i-col:3;--i-row:4"><i></i><b>Casa do Açaí · BH Prime</b><em>Belo Horizonte · MG</em></span><span class="cchip" style="--i-col:4;--i-row:4"><i></i><b>Casa do Rei</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:5;--i-row:4"><i></i><b>Casal do Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:6;--i-row:4"><i></i><b>Castroné Açaílover's</b><em>Guarulhos · SP</em></span><span class="cchip" style="--i-col:7;--i-row:4"><i></i><b>Churrastinho</b><em>Salvador · BA</em></span><span class="cchip" style="--i-col:8;--i-row:4"><i></i><b>Chuva de Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:9;--i-row:4"><i></i><b>Cl Smash House</b><em>Fortaleza · CE</em></span><span class="cchip" style="--i-col:10;--i-row:4"><i></i><b>Club do Açaí</b><em>Itaquaquecetuba · SP</em></span><span class="cchip" style="--i-col:11;--i-row:4"><i></i><b>Cometa Açaí</b><em>Goiânia · GO</em></span><span class="cchip" style="--i-col:12;--i-row:4"><i></i><b>Confeitaria Delícias da Ka</b><em>Curitiba · PR</em></span><span class="cchip" style="--i-col:13;--i-row:4"><i></i><b>Confeitaria Sonhodoce</b><em>Cotia · SP</em></span></div>
-  </div>
-  <div class="marq rev rv d3" aria-label="Clientes Locus, parte 2">
-    <div class="mtrack" style="--dur:165s"><span class="cchip" style="--i-col:0;--i-row:5"><i></i><b>Danutela Balas Caramelizadas</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:1;--i-row:5"><i></i><b>Del Cielo Açaí 2</b><em>Campinas · SP</em></span><span class="cchip" style="--i-col:2;--i-row:5"><i></i><b>Delícia de Açaí</b><em>Boituva · SP</em></span><span class="cchip" style="--i-col:3;--i-row:5"><i></i><b>Delícias da Nina</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:4;--i-row:5"><i></i><b>Delícias de Açaí</b><em>Várzea Paulista · SP</em></span><span class="cchip" style="--i-col:5;--i-row:5"><i></i><b>D'ghust Burger</b><em>Trindade · GO</em></span><span class="cchip" style="--i-col:6;--i-row:5"><i></i><b>Doces e Salgados da Dany</b><em>Juazeiro do Norte · CE</em></span><span class="cchip" style="--i-col:7;--i-row:5"><i></i><b>Docinhos da Juju</b><em>Suzano · SP</em></span><span class="cchip" style="--i-col:8;--i-row:5"><i></i><b>Espetinhos Pajuçara</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:9;--i-row:5"><i></i><b>Fábrica de Tapioca</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:10;--i-row:5"><i></i><b>Family Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:11;--i-row:5"><i></i><b>Family Burguer</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:12;--i-row:5"><i></i><b>Fast Pizzaria</b><em>Ipatinga · MG</em></span><span class="cchip" style="--i-col:13;--i-row:5"><i></i><b>Galeteria Brasão · Murilópolis</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:0;--i-row:6"><i></i><b>Hellen Açaí e Salgados</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:1;--i-row:6"><i></i><b>Ipastel</b><em>Ipatinga · MG</em></span><span class="cchip" style="--i-col:2;--i-row:6"><i></i><b>Jv Big Açaiteria</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:3;--i-row:6"><i></i><b>La Casa de Salgados</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:4;--i-row:6"><i></i><b>Lanches Oliveira</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:5;--i-row:6"><i></i><b>Lima Lanches</b><em>Itaquaquecetuba · SP</em></span><span class="cchip" style="--i-col:6;--i-row:6"><i></i><b>Lins Açaiteria</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:7;--i-row:6"><i></i><b>Lka Burgue's</b><em>Suzano · SP</em></span><span class="cchip" style="--i-col:8;--i-row:6"><i></i><b>LK Açaí Doces e Sobremesas</b><em>Suzano · SP</em></span><span class="cchip" style="--i-col:9;--i-row:6"><i></i><b>L & K Salgaderia</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:10;--i-row:6"><i></i><b>Luvin Sorvetes e Açaí</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:11;--i-row:6"><i></i><b>Marmitaria Sabor Mineiro</b><em>Mesquita · RJ</em></span><span class="cchip" style="--i-col:12;--i-row:6"><i></i><b>Md Açaiteria</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:13;--i-row:6"><i></i><b>MD Açaiteria · Açaí e Salgados</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:0;--i-row:7"><i></i><b>Mimada's Lanches</b><em>Camaragibe · PE</em></span><span class="cchip" style="--i-col:1;--i-row:7"><i></i><b>Ml Bolos e Doces</b><em>São José do Rio Preto · SP</em></span><span class="cchip" style="--i-col:2;--i-row:7"><i></i><b>Mouras Massas e Lanches</b><em>Itanhaém · SP</em></span><span class="cchip" style="--i-col:3;--i-row:7"><i></i><b>Mr Açaiteria</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:4;--i-row:7"><i></i><b>Mr Shake Pajuçara</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:5;--i-row:7"><i></i><b>Need Burger</b><em>Fortaleza · CE</em></span><span class="cchip" style="--i-col:6;--i-row:7"><i></i><b>Nega Doces Gourmet</b><em>Diadema · SP</em></span><span class="cchip" style="--i-col:7;--i-row:7"><i></i><b>Neve Açaí</b><em>Mauá · SP</em></span><span class="cchip" style="--i-col:8;--i-row:7"><i></i><b>Pasta & Riso</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:9;--i-row:7"><i></i><b>Pastelaria Combo Perfeito</b><em>Itaguaí · RJ</em></span><span class="cchip" style="--i-col:10;--i-row:7"><i></i><b>Pastelaria e Lanchonete Ebenézer</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:11;--i-row:7"><i></i><b>Pato Burguer</b><em>Anápolis · GO</em></span><span class="cchip" style="--i-col:12;--i-row:7"><i></i><b>Petiscando</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:13;--i-row:7"><i></i><b>Pizzaria do Babbo</b><em>São Bernardo do Campo · SP</em></span><span class="cchip" style="--i-col:0;--i-row:8"><i></i><b>Pizzaria Don Lefer</b><em>Votuporanga · SP</em></span><span class="cchip" style="--i-col:1;--i-row:8"><i></i><b>Pizzaria Netuno</b><em>Camaragibe · PE</em></span><span class="cchip" style="--i-col:2;--i-row:8"><i></i><b>Point do Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:3;--i-row:8"><i></i><b>Point do Açaí · Loja 2</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:4;--i-row:8"><i></i><b>Point Tropical Açaí Mix</b><em>Marechal Deodoro · AL</em></span><span class="cchip" style="--i-col:5;--i-row:8"><i></i><b>Ponto do Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:6;--i-row:8"><i></i><b>Ponto do Açaí Fast</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:7;--i-row:8"><i></i><b>Power Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:8;--i-row:8"><i></i><b>Puro Açaí</b><em>Mauá · SP</em></span><span class="cchip" style="--i-col:9;--i-row:8"><i></i><b>Rayol Bistrô Terra & Mar</b><em>Imperatriz · MA</em></span><span class="cchip" style="--i-col:10;--i-row:8"><i></i><b>Recanto do Parmegiano</b><em>Marechal Deodoro · AL</em></span><span class="cchip" style="--i-col:11;--i-row:8"><i></i><b>Refeed Cookies</b><em>Rio Grande · RS</em></span><span class="cchip" style="--i-col:12;--i-row:8"><i></i><b>Rei do Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:13;--i-row:8"><i></i><b>Rei dos Combos</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:0;--i-row:9"><i></i><b>Restaurante Encanto do Sabor</b><em>Ipatinga · MG</em></span><span class="cchip" style="--i-col:1;--i-row:9"><i></i><b>Restaurante Folha de Louro</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:2;--i-row:9"><i></i><b>Sabor do Interior</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:3;--i-row:9"><i></i><b>Salgadinhos da Cléo</b><em>Nova Iguaçu · RJ</em></span><span class="cchip" style="--i-col:4;--i-row:9"><i></i><b>Salgadinhos e Coxinhas Wings</b><em>Juazeiro do Norte · CE</em></span><span class="cchip" style="--i-col:5;--i-row:9"><i></i><b>Salgadinhos Feitos na Hora</b><em>Juazeiro do Norte · CE</em></span><span class="cchip" style="--i-col:6;--i-row:9"><i></i><b>Tô Frito Salgados</b><em>Ipatinga · MG</em></span><span class="cchip" style="--i-col:7;--i-row:9"><i></i><b>Tropicallyente Açaí</b><em>Caicó · RN</em></span><span class="cchip" style="--i-col:8;--i-row:9"><i></i><b>Tuco Açaí</b><em>São Luís · MA</em></span><span class="cchip" style="--i-col:9;--i-row:9"><i></i><b>Vibe do Açaí Curitiba</b><em>Curitiba · PR</em></span><span class="cchip" style="--i-col:10;--i-row:9"><i></i><b>Vs Açaíteria</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:11;--i-row:9"><i></i><b>Wrap Premium</b><em>Castanhal · PA</em></span><span class="cchip" style="--i-col:12;--i-row:9"><i></i><b>Yuri Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:13;--i-row:9"><i></i><b>Zona Sul Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:0;--i-row:5"><i></i><b>Danutela Balas Caramelizadas</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:1;--i-row:5"><i></i><b>Del Cielo Açaí 2</b><em>Campinas · SP</em></span><span class="cchip" style="--i-col:2;--i-row:5"><i></i><b>Delícia de Açaí</b><em>Boituva · SP</em></span><span class="cchip" style="--i-col:3;--i-row:5"><i></i><b>Delícias da Nina</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:4;--i-row:5"><i></i><b>Delícias de Açaí</b><em>Várzea Paulista · SP</em></span><span class="cchip" style="--i-col:5;--i-row:5"><i></i><b>D'ghust Burger</b><em>Trindade · GO</em></span><span class="cchip" style="--i-col:6;--i-row:5"><i></i><b>Doces e Salgados da Dany</b><em>Juazeiro do Norte · CE</em></span><span class="cchip" style="--i-col:7;--i-row:5"><i></i><b>Docinhos da Juju</b><em>Suzano · SP</em></span><span class="cchip" style="--i-col:8;--i-row:5"><i></i><b>Espetinhos Pajuçara</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:9;--i-row:5"><i></i><b>Fábrica de Tapioca</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:10;--i-row:5"><i></i><b>Family Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:11;--i-row:5"><i></i><b>Family Burguer</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:12;--i-row:5"><i></i><b>Fast Pizzaria</b><em>Ipatinga · MG</em></span><span class="cchip" style="--i-col:13;--i-row:5"><i></i><b>Galeteria Brasão · Murilópolis</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:0;--i-row:6"><i></i><b>Hellen Açaí e Salgados</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:1;--i-row:6"><i></i><b>Ipastel</b><em>Ipatinga · MG</em></span><span class="cchip" style="--i-col:2;--i-row:6"><i></i><b>Jv Big Açaiteria</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:3;--i-row:6"><i></i><b>La Casa de Salgados</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:4;--i-row:6"><i></i><b>Lanches Oliveira</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:5;--i-row:6"><i></i><b>Lima Lanches</b><em>Itaquaquecetuba · SP</em></span><span class="cchip" style="--i-col:6;--i-row:6"><i></i><b>Lins Açaiteria</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:7;--i-row:6"><i></i><b>Lka Burgue's</b><em>Suzano · SP</em></span><span class="cchip" style="--i-col:8;--i-row:6"><i></i><b>LK Açaí Doces e Sobremesas</b><em>Suzano · SP</em></span><span class="cchip" style="--i-col:9;--i-row:6"><i></i><b>L & K Salgaderia</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:10;--i-row:6"><i></i><b>Luvin Sorvetes e Açaí</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:11;--i-row:6"><i></i><b>Marmitaria Sabor Mineiro</b><em>Mesquita · RJ</em></span><span class="cchip" style="--i-col:12;--i-row:6"><i></i><b>Md Açaiteria</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:13;--i-row:6"><i></i><b>MD Açaiteria · Açaí e Salgados</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:0;--i-row:7"><i></i><b>Mimada's Lanches</b><em>Camaragibe · PE</em></span><span class="cchip" style="--i-col:1;--i-row:7"><i></i><b>Ml Bolos e Doces</b><em>São José do Rio Preto · SP</em></span><span class="cchip" style="--i-col:2;--i-row:7"><i></i><b>Mouras Massas e Lanches</b><em>Itanhaém · SP</em></span><span class="cchip" style="--i-col:3;--i-row:7"><i></i><b>Mr Açaiteria</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:4;--i-row:7"><i></i><b>Mr Shake Pajuçara</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:5;--i-row:7"><i></i><b>Need Burger</b><em>Fortaleza · CE</em></span><span class="cchip" style="--i-col:6;--i-row:7"><i></i><b>Nega Doces Gourmet</b><em>Diadema · SP</em></span><span class="cchip" style="--i-col:7;--i-row:7"><i></i><b>Neve Açaí</b><em>Mauá · SP</em></span><span class="cchip" style="--i-col:8;--i-row:7"><i></i><b>Pasta & Riso</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:9;--i-row:7"><i></i><b>Pastelaria Combo Perfeito</b><em>Itaguaí · RJ</em></span><span class="cchip" style="--i-col:10;--i-row:7"><i></i><b>Pastelaria e Lanchonete Ebenézer</b><em>Piracicaba · SP</em></span><span class="cchip" style="--i-col:11;--i-row:7"><i></i><b>Pato Burguer</b><em>Anápolis · GO</em></span><span class="cchip" style="--i-col:12;--i-row:7"><i></i><b>Petiscando</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:13;--i-row:7"><i></i><b>Pizzaria do Babbo</b><em>São Bernardo do Campo · SP</em></span><span class="cchip" style="--i-col:0;--i-row:8"><i></i><b>Pizzaria Don Lefer</b><em>Votuporanga · SP</em></span><span class="cchip" style="--i-col:1;--i-row:8"><i></i><b>Pizzaria Netuno</b><em>Camaragibe · PE</em></span><span class="cchip" style="--i-col:2;--i-row:8"><i></i><b>Point do Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:3;--i-row:8"><i></i><b>Point do Açaí · Loja 2</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:4;--i-row:8"><i></i><b>Point Tropical Açaí Mix</b><em>Marechal Deodoro · AL</em></span><span class="cchip" style="--i-col:5;--i-row:8"><i></i><b>Ponto do Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:6;--i-row:8"><i></i><b>Ponto do Açaí Fast</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:7;--i-row:8"><i></i><b>Power Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:8;--i-row:8"><i></i><b>Puro Açaí</b><em>Mauá · SP</em></span><span class="cchip" style="--i-col:9;--i-row:8"><i></i><b>Rayol Bistrô Terra & Mar</b><em>Imperatriz · MA</em></span><span class="cchip" style="--i-col:10;--i-row:8"><i></i><b>Recanto do Parmegiano</b><em>Marechal Deodoro · AL</em></span><span class="cchip" style="--i-col:11;--i-row:8"><i></i><b>Refeed Cookies</b><em>Rio Grande · RS</em></span><span class="cchip" style="--i-col:12;--i-row:8"><i></i><b>Rei do Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:13;--i-row:8"><i></i><b>Rei dos Combos</b><em>Duque de Caxias · RJ</em></span><span class="cchip" style="--i-col:0;--i-row:9"><i></i><b>Restaurante Encanto do Sabor</b><em>Ipatinga · MG</em></span><span class="cchip" style="--i-col:1;--i-row:9"><i></i><b>Restaurante Folha de Louro</b><em>Maceió · AL</em></span><span class="cchip" style="--i-col:2;--i-row:9"><i></i><b>Sabor do Interior</b><em>Rio de Janeiro · RJ</em></span><span class="cchip" style="--i-col:3;--i-row:9"><i></i><b>Salgadinhos da Cléo</b><em>Nova Iguaçu · RJ</em></span><span class="cchip" style="--i-col:4;--i-row:9"><i></i><b>Salgadinhos e Coxinhas Wings</b><em>Juazeiro do Norte · CE</em></span><span class="cchip" style="--i-col:5;--i-row:9"><i></i><b>Salgadinhos Feitos na Hora</b><em>Juazeiro do Norte · CE</em></span><span class="cchip" style="--i-col:6;--i-row:9"><i></i><b>Tô Frito Salgados</b><em>Ipatinga · MG</em></span><span class="cchip" style="--i-col:7;--i-row:9"><i></i><b>Tropicallyente Açaí</b><em>Caicó · RN</em></span><span class="cchip" style="--i-col:8;--i-row:9"><i></i><b>Tuco Açaí</b><em>São Luís · MA</em></span><span class="cchip" style="--i-col:9;--i-row:9"><i></i><b>Vibe do Açaí Curitiba</b><em>Curitiba · PR</em></span><span class="cchip" style="--i-col:10;--i-row:9"><i></i><b>Vs Açaíteria</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:11;--i-row:9"><i></i><b>Wrap Premium</b><em>Castanhal · PA</em></span><span class="cchip" style="--i-col:12;--i-row:9"><i></i><b>Yuri Açaí</b><em>São Paulo · SP</em></span><span class="cchip" style="--i-col:13;--i-row:9"><i></i><b>Zona Sul Açaí</b><em>São Paulo · SP</em></span></div>
-  </div>
+</section>
+
+<section id="simular">
   <div class="wrap">
-    <div class="marq-foot rv d4"><b>180</b> lojas ativas · passe o mouse para pausar</div>
+    <span class="eyebrow rv">Simulação</span>
+    <h2 class="rv d1">Monte sua gestão e veja o investimento na hora</h2>
+    <div class="grid-form">
+
+      <form class="card rv" id="form" autocomplete="off" onsubmit="return false">
+        <div class="guia" id="guia" aria-live="polite">
+          <div class="guia-h">
+            <span class="guia-t">Monte sua simulação</span>
+            <span class="guia-c"><b id="guia-n">0</b> de 3</span>
+          </div>
+          <div class="guia-barra"><span id="guia-fill"></span></div>
+          <ol class="guia-passos">
+            <li data-p="qtd"><i>1</i><span>Lojas</span></li>
+            <li data-p="lojas"><i>2</i><span>Plataforma</span></li>
+            <li data-p="situacao"><i>3</i><span>Situação</span></li>
+          </ol>
+          <p class="guia-dica" id="guia-dica"></p>
+        </div>
+
+        <p class="sim-regra"><b>Como contamos:</b> cada loja em cada aplicativo é uma operação gerenciada.
+          <span>1 loja no iFood e no 99Food = <b>2 operações</b>.</span></p>
+
+        <div class="field" id="f-qtd">
+          <span class="flabel">Quantidade de lojas <span class="req">*</span></span>
+          <div class="pills" role="radiogroup" aria-label="Quantidade de lojas">
+            <label class="pill"><input type="radio" name="qtd" value="1" checked><span>1 loja</span></label>
+            <label class="pill"><input type="radio" name="qtd" value="2"><span>2 lojas</span></label>
+            <label class="pill"><input type="radio" name="qtd" value="3"><span>3 ou mais</span></label>
+          </div>
+          <div id="qtd-extra" style="display:none;margin-top:12px">
+            <input type="number" id="qtd-num" min="3" max="20" value="3" aria-label="Número exato de lojas" style="max-width:140px">
+          </div>
+        </div>
+
+        <div class="field" id="f-lojas">
+          <span class="flabel">Suas lojas e plataformas <span class="req">*</span></span>
+          <div id="nomes-lojas"></div>
+          <p class="nota-plat" id="nota-plat">Cada plataforma é uma operação gerenciada à parte, com gestor próprio — por isso ela conta separado no valor.</p>
+        </div>
+
+        <div class="field" id="f-plano-info">
+          <span class="flabel">Plano de gestão</span>
+          <p class="ajuda" id="nota-plano"><b>Contrato trimestral único</b> — consultoria, implementação e gestão nas 12 semanas no mesmo valor, com 50% de entrada na assinatura. Da 2ª operação em diante, cada uma entra com <b>R$ 50 de desconto por semana</b>.</p>
+        </div>
+
+        <div class="field">
+          <label class="flabel" for="fat-loja">Faturamento médio por mês <span class="opc">opcional</span></label>
+          <div class="campo-moeda">
+            <span class="pfx">R$</span>
+            <input type="text" id="fat-loja" inputmode="numeric" autocomplete="off" placeholder="30.000" aria-describedby="ajuda-fat">
+          </div>
+          <p class="ajuda" id="ajuda-fat">Preenchendo, mostramos quanto a gestão representa do seu faturamento.</p>
+        </div>
+
+        <div class="field" id="f-situacao">
+          <span class="flabel">Situação da loja <span class="req">*</span></span>
+          <div class="pills" role="radiogroup" aria-label="Situação da loja">
+            <label class="pill"><input type="radio" name="situacao" value="Loja já ativa"><span>Já está ativa</span></label>
+            <label class="pill"><input type="radio" name="situacao" value="Loja nova"><span>Loja nova</span></label>
+          </div>
+        </div>
+      </form>
+
+      <aside class="recibo rv d1" aria-live="polite">
+        <div class="rhead">
+          <span class="t">RESUMO · LOCUS</span>
+          <span class="n" id="rdata"></span>
+        </div>
+        <div class="rbody">
+          <div class="trio">
+            <div class="tr-i"><span class="k" id="k-cons">Total do contrato · 3 meses</span><span class="v" id="v-cons">—</span></div>
+            <div class="tr-i tr-dest"><span class="k" id="k-total">Entrada na assinatura · 50%</span><span class="v" id="v-total">—</span></div>
+            <div class="tr-i"><span class="k" id="k-sem1">Saldo semanal · 12 semanas</span><span class="v" id="v-sem1">—</span></div>
+          </div>
+          <p class="trio-sub" id="sub-cons">Consultoria, implementação e gestão semanal inclusas no total.</p>
+          <div class="resumo-ops" id="resumo-ops"></div>
+          <div class="rlinha"><span class="k" id="k-impl">Operações gerenciadas</span><span class="v" id="v-impl">—</span></div>
+          <div class="rlinha"><span class="k" id="k-gestao">Período</span><span class="v" id="v-gestao">12 semanas</span></div>
+          <div class="rlinha eco" id="linha-eco"><span class="k" id="k-eco">Desconto por operação adicional</span><span class="v" id="v-eco">—</span></div>
+          <div class="peso" id="peso-fat">
+            <div class="peso-l">A gestão representa</div>
+            <div class="peso-v"><span id="v-pct">—</span><span class="pv-un">do seu faturamento</span></div>
+            <div class="peso-barra"><span id="peso-fill"></span></div>
+            <div class="peso-sub" id="peso-sub">—</div>
+          </div>
+          <p class="rnote"><b>É um contrato só.</b> Consultoria, implementação e gestão semanal entram juntas: você paga 50% de entrada na assinatura e o saldo é diluído nas semanas, com vencimento às quartas. Os dados de pagamento chegam direto na conversa do WhatsApp. O total estimado pode variar conforme os ciclos semanais do mês.</p>
+        </div>
+        <div class="rfoot">
+          <a class="btn disabled" id="btn-whats" href="#" target="_blank" rel="noopener" aria-disabled="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3.2-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3Z"/></svg>
+            <span>Enviar minha simulação no WhatsApp</span>
+          </a>
+          <div id="falta">Preencha os campos obrigatórios</div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <span class="eyebrow rv">Antes de decidir</span>
+    <h2 class="rv d1">O que costumam perguntar</h2>
+    <p class="sub rv d2">As dúvidas que aparecem toda semana nas nossas conversas, respondidas sem rodeio.</p>
+    <div class="faqs">
+
+      <details class="faq-item rv">
+        <summary>Em quanto tempo eu vejo resultado?<span class="sinal">+</span></summary>
+        <div class="faq-resp">
+          <p>Vamos ser honestos: <b>o primeiro mês é para arrumar a casa</b>. É quando corrigimos cardápio, precificação, área de entrega e os nós soltos da operação. Prometer explosão de pedidos em 30 dias seria vender ilusão.</p>
+          <p>Tem loja que já sente diferença na primeira semana — acontece com frequência. Mas cada operação parte de um ponto diferente, e o que muda o jogo é o acúmulo dos ajustes ao longo das semanas.</p>
+          <div class="destaque">O que garantimos é <b>uma operação estável e com recorrência de pedidos</b>, crescendo conforme os ajustes entram. Não garantimos um número de pedidos, porque isso dependeria também da sua cozinha, do seu produto e da sua praça.</div>
+        </div>
+      </details>
+
+      <details class="faq-item rv d1">
+        <summary>Tem fidelidade? E se eu quiser sair?<span class="sinal">+</span></summary>
+        <div class="faq-resp">
+          <p>A gestão é <b>trimestral</b>: um compromisso de três meses, e é por isso que ela custa menos por semana. Saindo antes do prazo, o contrato prevê multa de 50% sobre as parcelas restantes. Nada de letra miúda: isso está escrito no contrato que você assina antes de qualquer pagamento de gestão.</p>
+          <p>A consultoria estratégica e a implementação não são vendidas à parte: elas já entram no mesmo contrato, junto com a gestão semanal.</p>
+        </div>
+      </details>
+
+      <details class="faq-item rv d2">
+        <summary>Como funciona o pagamento? Tem entrada?<span class="sinal">+</span></summary>
+        <div class="faq-resp">
+          <p>O contrato fecha com <b>50% de entrada</b> sobre o valor total do trimestre — o mesmo total que a simulação aqui em cima mostra para o seu caso. Numa loja em uma plataforma, por exemplo, o total estimado do trimestre fica em R$ 3.100: a entrada é de <b>R$ 1.550</b>.</p>
+          <p>A outra metade é <b>diluída nas semanas do trimestre</b>, com vencimento sempre às quartas-feiras. O valor de cada semana já sai fechado no contrato que você assina — não existe cobrança fora do que está escrito ali.</p>
+        </div>
+      </details>
+
+      <details class="faq-item rv d3">
+        <summary>Preciso dar acesso a quê?<span class="sinal">+</span></summary>
+        <div class="faq-resp">
+          <p>Ao <b>painel da sua loja no iFood e/ou no 99Food</b>. É de lá que o gestor trabalha: cardápio, campanhas, cupons, área de entrega e acompanhamento dos números.</p>
+          <p>Não pedimos acesso a conta bancária, nem mexemos no seu recebimento. O dinheiro das vendas continua caindo direto para você, como sempre foi.</p>
+        </div>
+      </details>
+
+      <details class="faq-item rv d4">
+        <summary>A consultoria e a implementação são cobradas à parte?<span class="sinal">+</span></summary>
+        <div class="faq-resp">
+          <p>Não. <b>É um contrato só</b>: consultoria estratégica, implementação e gestão semanal entram no mesmo valor, aquele que a simulação mostra como total do trimestre.</p>
+          <p>Os passos continuam existindo na ordem — consultoria e plano de ação, implementação, gestão ativa —, só não são vendidos como pacotes separados. Você fecha uma vez, com 50% de entrada, e a operação roda do começo ao fim.</p>
+        </div>
+      </details>
+
+    </div>
+    <div class="fale rv">
+      <p><b>Ficou com outra dúvida?</b> Fale direto com a equipe, antes mesmo de simular.</p>
+      <a class="btn btn-zap" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Locus%20e%20quero%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20gest%C3%A3o%20de%20delivery." target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3.2-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3Z"/></svg>
+        Falar com a equipe
+      </a>
+    </div>
   </div>
 </section>
 
@@ -993,275 +1300,6 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
   </div>
 </section>
 
-<section id="pratica">
-  <div class="wrap">
-    <span class="eyebrow rv">O que é a gestão Locus</span>
-    <h2 class="rv d1">O que a gestão Locus faz dentro da sua loja</h2>
-    <p class="sub rv d2">Você continua dono da operação e da cozinha. A gente assume o painel — e trabalha nele todos os dias.</p>
-    <p class="alerta rv d2">Enquanto o cardápio está mal montado e as campanhas paradas, o pedido não deixa de existir: ele vai para o concorrente que está a dois cliques de distância, na mesma tela.</p>
-    <div class="praticas">
-      <article class="pratica rv"><div class="ic">🖥️</div><h3>Operação dentro do painel</h3><p>Gestor com acesso à sua loja, executando direto na plataforma — sem depender de você aprender nada.</p></article>
-      <article class="pratica rv d1"><div class="ic">📣</div><h3>Campanhas e cupons</h3><p>Criação e ajuste semanal de campanhas, ofertas de entrada e cupons estratégicos pra atrair e converter.</p></article>
-      <article class="pratica rv d2"><div class="ic">📋</div><h3>Engenharia de cardápio</h3><p>Categorias em funil, combos estratégicos, produto isca, descrições e imagens que vendem.</p></article>
-      <article class="pratica rv d3"><div class="ic">📈</div><h3>Ranqueamento e visibilidade</h3><p>Otimização contínua pra sua loja aparecer mais na plataforma e na frente dos concorrentes.</p></article>
-      <article class="pratica rv d4"><div class="ic">🚨</div><h3>Plantão de urgências</h3><p>Problema na operação, bloqueio, pedido travado? A equipe resolve com você em tempo real.</p></article>
-      <article class="pratica rv d5"><div class="ic">💬</div><h3>Contato ativo, 1 a 1</h3><p>Conversa direta com seu gestor e acompanhamento semanal dos números — você sabe o que está acontecendo.</p></article>
-    </div>
-  </div>
-</section>
-
-<section id="metodo">
-  <div class="wrap">
-    <span class="eyebrow rv">O método Locus</span>
-    <h2 class="rv d1">Três fases, um objetivo: loja vendendo mais</h2>
-    <div class="fases">
-      <article class="fase rv" style="--fc:var(--blue-claro)">
-        <span class="tag">FASE 1</span>
-        <h3>Alinhamento</h3>
-        <p>Diagnóstico completo e correção do que trava suas vendas hoje.</p>
-        <ul>
-          <li>Auditoria de cardápio e precificação</li>
-          <li>Análise de área de entrega e taxas</li>
-          <li>Correção de nota e operação</li>
-        </ul>
-      </article>
-      <article class="fase rv d1" style="--fc:var(--dourado)">
-        <span class="tag">FASE 2</span>
-        <h3>Alavancagem</h3>
-        <p>Campanhas, promoções e ranqueamento pra aparecer e converter.</p>
-        <ul>
-          <li>Campanhas e cupons estratégicos</li>
-          <li>Otimização de ranqueamento</li>
-          <li>Gestão semanal de performance</li>
-        </ul>
-      </article>
-      <article class="fase rv d2" style="--fc:var(--verde)">
-        <span class="tag">FASE 3</span>
-        <h3>Blindagem</h3>
-        <p>Consolidação dos resultados e proteção da margem no longo prazo.</p>
-        <ul>
-          <li>Controle de CMV e margem</li>
-          <li>Fidelização e recompra</li>
-          <li>Rotina de gestão contínua</li>
-        </ul>
-      </article>
-    </div>
-
-    <div class="ciclo rv">
-      <div class="ciclo-h">
-        <h3>Como funciona um ciclo de 4 semanas</h3>
-        <span class="cm">toque em cada semana pra ver as entregas</span>
-      </div>
-      <div class="semanas" role="tablist" aria-label="Semanas do ciclo">
-        <button class="sem-btn on" role="tab" aria-selected="true" data-sem="0"><span class="sn">SEMANA 1</span><span class="st">Estruturar</span></button>
-        <button class="sem-btn" role="tab" aria-selected="false" data-sem="1"><span class="sn">SEMANA 2</span><span class="st">Visibilidade</span></button>
-        <button class="sem-btn" role="tab" aria-selected="false" data-sem="2"><span class="sn">SEMANA 3</span><span class="st">Volume</span></button>
-        <button class="sem-btn" role="tab" aria-selected="false" data-sem="3"><span class="sn">SEMANA 4</span><span class="st">Consolidar</span></button>
-      </div>
-      <div class="sem-body" id="sem-body" role="tabpanel"></div>
-    </div>
-  </div>
-</section>
-
-<section id="simular">
-  <div class="wrap">
-    <span class="eyebrow rv">Simulação</span>
-    <h2 class="rv d1">Monte sua gestão e veja o investimento na hora</h2>
-    <div class="grid-form">
-
-      <form class="card rv" id="form" autocomplete="off" onsubmit="return false">
-        <div class="guia" id="guia" aria-live="polite">
-          <div class="guia-h">
-            <span class="guia-t">Monte sua simulação</span>
-            <span class="guia-c"><b id="guia-n">0</b> de 3</span>
-          </div>
-          <div class="guia-barra"><span id="guia-fill"></span></div>
-          <ol class="guia-passos">
-            <li data-p="qtd"><i>1</i><span>Lojas</span></li>
-            <li data-p="lojas"><i>2</i><span>Plataforma</span></li>
-            <li data-p="situacao"><i>3</i><span>Situação</span></li>
-          </ol>
-          <p class="guia-dica" id="guia-dica"></p>
-        </div>
-
-        <div class="field" id="f-qtd">
-          <span class="flabel">Quantidade de lojas <span class="req">*</span></span>
-          <div class="pills" role="radiogroup" aria-label="Quantidade de lojas">
-            <label class="pill"><input type="radio" name="qtd" value="1" checked><span>1 loja</span></label>
-            <label class="pill"><input type="radio" name="qtd" value="2"><span>2 lojas</span></label>
-            <label class="pill"><input type="radio" name="qtd" value="3"><span>3 ou mais</span></label>
-          </div>
-          <div id="qtd-extra" style="display:none;margin-top:12px">
-            <input type="number" id="qtd-num" min="3" max="20" value="3" aria-label="Número exato de lojas" style="max-width:140px">
-          </div>
-        </div>
-
-        <div class="field" id="f-lojas">
-          <span class="flabel">Suas lojas e plataformas <span class="req">*</span></span>
-          <div id="nomes-lojas"></div>
-          <p class="nota-plat" id="nota-plat">Cada plataforma é uma operação gerenciada à parte, com gestor próprio — por isso ela conta separado no valor.</p>
-        </div>
-
-        <div class="field" id="f-plano-info">
-          <span class="flabel">Plano de gestão</span>
-          <p class="ajuda" id="nota-plano"><b>Contrato trimestral único</b> — consultoria, implementação e gestão nas 12 semanas no mesmo valor, com 50% de entrada na assinatura. Da 2ª operação em diante, cada uma entra com <b>R$ 50 de desconto por semana</b>.</p>
-        </div>
-
-        <div class="field">
-          <label class="flabel" for="fat-loja">Faturamento médio por mês <span class="opc">opcional</span></label>
-          <div class="campo-moeda">
-            <span class="pfx">R$</span>
-            <input type="text" id="fat-loja" inputmode="numeric" autocomplete="off" placeholder="30.000" aria-describedby="ajuda-fat">
-          </div>
-          <p class="ajuda" id="ajuda-fat">Preenchendo, mostramos quanto a gestão representa do seu faturamento.</p>
-        </div>
-
-        <div class="field" id="f-situacao">
-          <span class="flabel">Situação da loja <span class="req">*</span></span>
-          <div class="pills" role="radiogroup" aria-label="Situação da loja">
-            <label class="pill"><input type="radio" name="situacao" value="Loja já ativa"><span>Já está ativa</span></label>
-            <label class="pill"><input type="radio" name="situacao" value="Loja nova"><span>Loja nova</span></label>
-          </div>
-        </div>
-      </form>
-
-      <aside class="recibo rv d1" aria-live="polite">
-        <div class="rhead">
-          <span class="t">RESUMO · LOCUS</span>
-          <span class="n" id="rdata"></span>
-        </div>
-        <div class="rbody">
-          <div class="passo1">
-            <div class="p1l"><span id="k-cons">Contrato de gestão · 3 meses</span><small id="sub-cons">consultoria, implementação e gestão semanal inclusas</small></div>
-            <div class="p1v" id="v-cons">—</div>
-          </div>
-          <div class="resumo-ops" id="resumo-ops"></div>
-          <div class="rlinha"><span class="k" id="k-impl">Operações gerenciadas</span><span class="v" id="v-impl">—</span></div>
-          <div class="rlinha"><span class="k" id="k-gestao">Período</span><span class="v" id="v-gestao">12 semanas</span></div>
-          <div class="rlinha eco" id="linha-eco"><span class="k" id="k-eco">Desconto por operação adicional</span><span class="v" id="v-eco">—</span></div>
-          <hr class="rsep">
-          <div class="rlinha semana1"><span class="k" id="k-sem1">Saldo diluído em 12 semanas</span><span class="v" id="v-sem1">—</span></div>
-          <div class="rlinha total"><span class="k" id="k-total">Entrada na assinatura · 50%</span><span class="v" id="v-total">—</span></div>
-          <div class="peso" id="peso-fat">
-            <div class="peso-l">A gestão representa</div>
-            <div class="peso-v"><span id="v-pct">—</span><span class="pv-un">do seu faturamento</span></div>
-            <div class="peso-barra"><span id="peso-fill"></span></div>
-            <div class="peso-sub" id="peso-sub">—</div>
-          </div>
-          <p class="rnote"><b>É um contrato só.</b> Consultoria, implementação e gestão semanal entram juntas: você paga 50% de entrada na assinatura e o saldo é diluído nas semanas, com vencimento às quartas. Os dados de pagamento chegam direto na conversa do WhatsApp. O total estimado pode variar conforme os ciclos semanais do mês.</p>
-        </div>
-        <div class="rfoot">
-          <a class="btn disabled" id="btn-whats" href="#" target="_blank" rel="noopener" aria-disabled="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3.2-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3Z"/></svg>
-            <span>Começar agora</span>
-          </a>
-          <div id="falta">Preencha os campos obrigatórios</div>
-        </div>
-      </aside>
-
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
-    <span class="eyebrow rv">Antes de decidir</span>
-    <h2 class="rv d1">O que costumam perguntar</h2>
-    <p class="sub rv d2">As dúvidas que aparecem toda semana nas nossas conversas, respondidas sem rodeio.</p>
-    <div class="faqs">
-
-      <details class="faq-item rv">
-        <summary>Em quanto tempo eu vejo resultado?<span class="sinal">+</span></summary>
-        <div class="faq-resp">
-          <p>Vamos ser honestos: <b>o primeiro mês é para arrumar a casa</b>. É quando corrigimos cardápio, precificação, área de entrega e os nós soltos da operação. Prometer explosão de pedidos em 30 dias seria vender ilusão.</p>
-          <p>Tem loja que já sente diferença na primeira semana — acontece com frequência. Mas cada operação parte de um ponto diferente, e o que muda o jogo é o acúmulo dos ajustes ao longo das semanas.</p>
-          <div class="destaque">O que garantimos é <b>uma operação estável e com recorrência de pedidos</b>, crescendo conforme os ajustes entram. Não garantimos um número de pedidos, porque isso dependeria também da sua cozinha, do seu produto e da sua praça.</div>
-        </div>
-      </details>
-
-      <details class="faq-item rv d1">
-        <summary>Tem fidelidade? E se eu quiser sair?<span class="sinal">+</span></summary>
-        <div class="faq-resp">
-          <p>A gestão é <b>trimestral</b>: um compromisso de três meses, e é por isso que ela custa menos por semana. Saindo antes do prazo, o contrato prevê multa de 50% sobre as parcelas restantes. Nada de letra miúda: isso está escrito no contrato que você assina antes de qualquer pagamento de gestão.</p>
-          <p>A consultoria estratégica e a implementação não são vendidas à parte: elas já entram no mesmo contrato, junto com a gestão semanal.</p>
-        </div>
-      </details>
-
-      <details class="faq-item rv d2">
-        <summary>Como funciona o pagamento? Tem entrada?<span class="sinal">+</span></summary>
-        <div class="faq-resp">
-          <p>O contrato fecha com <b>50% de entrada</b> sobre o valor total do trimestre — o mesmo total que a simulação aqui em cima mostra para o seu caso. Numa loja em uma plataforma, por exemplo, o total estimado do trimestre fica em R$ 3.100: a entrada é de <b>R$ 1.550</b>.</p>
-          <p>A outra metade é <b>diluída nas semanas do trimestre</b>, com vencimento sempre às quartas-feiras. O valor de cada semana já sai fechado no contrato que você assina — não existe cobrança fora do que está escrito ali.</p>
-        </div>
-      </details>
-
-      <details class="faq-item rv d3">
-        <summary>Preciso dar acesso a quê?<span class="sinal">+</span></summary>
-        <div class="faq-resp">
-          <p>Ao <b>painel da sua loja no iFood e/ou no 99Food</b>. É de lá que o gestor trabalha: cardápio, campanhas, cupons, área de entrega e acompanhamento dos números.</p>
-          <p>Não pedimos acesso a conta bancária, nem mexemos no seu recebimento. O dinheiro das vendas continua caindo direto para você, como sempre foi.</p>
-        </div>
-      </details>
-
-      <details class="faq-item rv d4">
-        <summary>A consultoria e a implementação são cobradas à parte?<span class="sinal">+</span></summary>
-        <div class="faq-resp">
-          <p>Não. <b>É um contrato só</b>: consultoria estratégica, implementação e gestão semanal entram no mesmo valor, aquele que a simulação mostra como total do trimestre.</p>
-          <p>Os passos continuam existindo na ordem — consultoria e plano de ação, implementação, gestão ativa —, só não são vendidos como pacotes separados. Você fecha uma vez, com 50% de entrada, e a operação roda do começo ao fim.</p>
-        </div>
-      </details>
-
-    </div>
-    <div class="fale rv">
-      <p><b>Ficou com outra dúvida?</b> Fale direto com a equipe, antes mesmo de simular.</p>
-      <a class="btn btn-zap" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Locus%20e%20quero%20tirar%20uma%20d%C3%BAvida%20sobre%20a%20gest%C3%A3o%20de%20delivery." target="_blank" rel="noopener">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3.2-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3Z"/></svg>
-        Falar com a equipe
-      </a>
-    </div>
-  </div>
-</section>
-
-<section id="passos">
-  <div class="wrap">
-    <span class="eyebrow rv">Como começamos</span>
-    <h2 class="rv d1">Próximos passos</h2>
-    <div class="passos">
-      <div class="passo rv">
-        <div class="num">1</div>
-        <div>
-          <h3>Consultoria estratégica</h3>
-          <p>Analisamos sua loja e entregamos um plano de ação completo em até 48 horas. É daqui que sai o desenho da operação.</p>
-          <span class="chip">plano de ação em até 48h</span>
-        </div>
-      </div>
-      <div class="passo rv d1">
-        <div class="num">2</div>
-        <div>
-          <h3>Assinatura do contrato + entrada</h3>
-          <p>Um contrato só, com consultoria, implementação e gestão dentro. Assinatura digital e <b>50% de entrada</b>, que dão início à operação.</p>
-          <span class="chip">50% de entrada</span>
-        </div>
-      </div>
-      <div class="passo rv d2">
-        <div class="num">3</div>
-        <div>
-          <h3>Implementação da operação</h3>
-          <p>Destravamos a loja e colocamos o plano de pé. O saldo do contrato é diluído nas semanas, sempre com vencimento nas quartas-feiras.</p>
-          <span class="chip az">vencimentos às quartas</span>
-        </div>
-      </div>
-      <div class="passo rv d3">
-        <div class="num">4</div>
-        <div>
-          <h3>Início da gestão ativa</h3>
-          <p>Equipe completa dentro da sua operação: campanhas, cardápio, ranqueamento e acompanhamento semanal.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="servicos">
   <div class="wrap">
     <span class="eyebrow rv">Além da gestão</span>
@@ -1322,7 +1360,7 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
       <img class="mark" src="/img/3dbaf0f019.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
       <h2>Pronto pra destravar sua loja?</h2>
       <p>Preencha a simulação e fale direto com a nossa equipe. Um contrato só, com 50% de entrada — e o plano de ação na sua mão em até 48h.</p>
-      <a class="btn btn-primary" href="#simular">Fazer minha simulação</a>
+      <a class="btn btn-primary" href="#simular">Simular investimento</a>
     </div>
   </div>
 </section>
@@ -1566,7 +1604,7 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
       }
     });
   },{threshold:.3});
-  pio.observe(painel);
+  if(painel)pio.observe(painel);
 
   var FEED=[
     ['var(--blue)','Campanha de almoço ativada','agora'],
@@ -1807,6 +1845,7 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
 
   /* Monta um cartão por loja: escolha de plataforma + os nomes correspondentes.
      Preserva o que já estava digitado ao mudar a quantidade ou a plataforma. */
+  var mesmoNome={};
   function renderNomes(){
     var n=getQtd();
     var guardados={}, plats={};
@@ -1867,6 +1906,23 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
         card.appendChild(inp);
       });
 
+      if(escolha==='ambas'){
+        (function(idx,card){
+          var ins=card.querySelectorAll('input.nome-loja'), a=ins[0], b=ins[1];
+          var lab=document.createElement('label'); lab.className='mesmo-nome';
+          var cb=document.createElement('input'); cb.type='checkbox'; cb.checked=(mesmoNome[idx]!==false);
+          lab.appendChild(cb); lab.appendChild(document.createTextNode(' Mesmo nome no 99Food'));
+          card.insertBefore(lab,b);
+          function aplicar(){
+            mesmoNome[idx]=cb.checked; b.hidden=cb.checked;
+            a.placeholder=cb.checked?'Nome da loja (iFood e 99Food)':'Nome no iFood';
+            if(cb.checked) b.value=a.value;
+          }
+          a.addEventListener('input',function(){ if(cb.checked){ b.value=a.value; update(); } });
+          cb.addEventListener('change',function(){ aplicar(); update(); });
+          aplicar();
+        })(i,card);
+      }
       nomesWrap.appendChild(card);
     }
   }
@@ -1923,7 +1979,7 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
     box.classList.add('on');
     document.getElementById('v-pct').textContent=pct.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})+'%';
     document.getElementById('peso-fill').style.width=Math.min(pct,100).toFixed(1)+'%';
-    document.getElementById('peso-sub').innerHTML='Gestão de <b>'+fmt(Math.round(mensal))+'/mês</b> sobre um faturamento de <b>'+fmt(s.fatLoja)+'</b>. Sobram <b>'+fmt(Math.round(s.fatLoja-mensal))+'</b>.';
+    document.getElementById('peso-sub').innerHTML='Gestão de <b>'+fmt(Math.round(mensal))+'/mês</b> sobre um faturamento de <b>'+fmt(s.fatLoja)+'</b>. Faturamento menos a gestão: <b>'+fmt(Math.round(s.fatLoja-mensal))+'</b>, antes de custos, taxas dos aplicativos e impostos (não é lucro).';
   }
 
   /* Linha que explica de onde saíram as operações, loja a loja. */
@@ -1982,7 +2038,7 @@ html body .lnav .h-blog[aria-current="page"]{background:rgba(91,111,224,.26);bor
       box.classList.remove('pronto');
       document.querySelector('.guia-t').textContent='Monte sua simulação';
     }else{
-      dica.innerHTML='Tudo pronto. <b>Toque em “Começar agora”</b> — a simulação vai junto na mensagem.';
+      dica.innerHTML='Tudo pronto. <b>Toque em “Enviar minha simulação no WhatsApp”</b> — o resumo vai junto na mensagem.';
       box.classList.add('pronto');
       document.querySelector('.guia-t').textContent='Simulação completa';
     }
