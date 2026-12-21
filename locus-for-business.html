@@ -777,6 +777,11 @@ body.lfb .eyebrow::before{background:#C9A961}
 .lf-lider figcaption span{display:block;font-size:13.5px;color:#C9A961;margin-top:2px}
 .lf-lider-mob{display:none}
 .lf-cit{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:32px;align-items:stretch}
+.lf-cit-so{grid-template-columns:1fr}
+.lf-cit-so .lf-cit-txt{display:grid;grid-template-columns:260px 1fr;gap:12px 32px;align-items:start}
+.lf-cit-so .lf-cit-logo{grid-row:span 2}
+.lf-cit-so .lf-cit-txt p{margin-top:0}
+@media(max-width:720px){.lf-cit-so .lf-cit-txt{grid-template-columns:1fr}.lf-cit-so .lf-cit-txt p{margin-top:12px}}
 .lf-cit-logo{width:240px;max-width:100%;background:#1E1E25;border:1px solid #2a2a33;border-radius:14px;padding:14px 18px;line-height:0}
 .lf-cit-logo img{width:100%;height:auto;display:block}
 .lf-cit-txt p{font-size:16px;line-height:1.6;color:#C9CBD4;margin-top:16px;max-width:520px}
@@ -830,6 +835,16 @@ html body header{padding:20px 0;position:sticky;top:0;z-index:50;background:rgba
   -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.05)}
 html body header .wrap{display:flex;justify-content:space-between;align-items:center;max-width:1120px;margin:0 auto;padding:0 22px}
 html body header .logo{display:inline-flex;align-items:center;line-height:0;padding:8px 0}
+html body header .lk{display:inline-flex;align-items:center;gap:12px;line-height:0;padding:8px 0;text-decoration:none}
+html body header .lk img{height:30px;width:auto;display:block}
+html body header .lk i{width:1px;height:24px;background:currentColor;opacity:.55}
+html body header .lk span{font-weight:300;font-size:13px;letter-spacing:.3em;line-height:1;white-space:nowrap}
+html body header .lk-gestao{color:#8FA0FF}
+html body header .lk-marketing{color:#6F8BFF}
+html body header .lk-lfb{color:#C9A961}
+@media(max-width:1060px){html body header .lk span,html body header .lk i{display:none}}
+@media(max-width:600px){html body header .lk img{height:25px}}
+@media(max-width:380px){html body header .lk img{height:22px}}
 html body header .logo img{height:30px;width:auto}
 html body .h-nav{display:flex;align-items:center;gap:8px}
 html body .h-cta{font-size:13.5px;font-weight:600;color:#F3F4F8;background:transparent;text-decoration:none;padding:9px 18px;border:1px solid #2e2e3a;border-radius:999px;transition:all .2s}
@@ -919,7 +934,7 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 </head>
 <body class="lfb">
 <header><div class="wrap">
-    <a class="lf-hlogo" href="/locus-for-business" aria-label="Locus for Business"><img src="/img/lfb-wordmark.webp" alt="" width="358" height="96"><i></i><span>for business</span></a>
+    <a class="lk lk-lfb" href="/locus-for-business" aria-label="Locus for Business"><img src="/img/lfb-wordmark.webp" alt="" width="358" height="96"><i aria-hidden="true"></i><span>for business</span></a>
     <nav class="h-nav lnav" aria-label="Navegação principal">
       <ul class="lnav-links">
         <li><a class="lnav-l" href="/" style="--c:#7D90F2">Gestão</a></li>
@@ -956,16 +971,11 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
   <div class="wrap">
     <span class="eyebrow">Cliente</span>
     <h2>CIT Tecnologia: estruturação comercial</h2>
-    <div class="lf-cit">
+    <div class="lf-cit lf-cit-so">
       <div class="lf-cit-txt">
         <div class="lf-cit-logo"><img src="/img/clientes/cit-logo-p.webp" srcset="/img/clientes/cit-logo-p.webp 450w, /img/clientes/cit-logo.webp 900w" sizes="240px" alt="CIT Tecnologia" width="450" height="180" loading="lazy" decoding="async"></div>
         <p><b>Desafio:</b> organizar o comercial a partir do que já existia: contatos, propostas, vendas e o CRM.</p>
         <p><b>O que foi feito:</b> raio-X comercial, operação piloto do novo processo e estruturação do que funcionou para virar rotina do time.</p>
-      </div>
-      <div class="lf-cit-vis pendente" role="note" data-pendente="entrega-visual-cit">
-        <span>Prévia · falta material aprovado</span>
-        <b>Entrega visual real da CIT</b>
-        <p>Recorte de painel, mapa de processo ou foto do trabalho, aprovado pela CIT e sem dados internos.</p>
       </div>
     </div>
   </div>
