@@ -757,7 +757,10 @@ a.pessoa:hover .ver-ig,a.pessoa:focus-visible .ver-ig{opacity:1;transform:none}
 .lm-marcas{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
 .lm-marca{display:flex;flex-direction:column}
 .lm-mlogo{aspect-ratio:2/1;display:flex;align-items:center;justify-content:center;padding:22px;background:#1E1E25;border:1px solid #2a2a33;border-radius:14px}
-.lm-mlogo img{max-width:72%;max-height:64%;width:auto;height:auto;object-fit:contain;display:block}
+.lm-mlogo{position:relative;overflow:hidden}
+.lm-mlogo img{position:absolute;left:12%;top:12%;width:76%;height:76%;object-fit:contain;display:block}
+.lm-mlogo.cheio{border-color:transparent}
+.lm-mlogo.cheio img{left:0;top:0;width:100%;height:100%}
 .lm-mlogo span{font-size:19px;font-weight:600;color:#F3F4F8;text-align:center;line-height:1.25;letter-spacing:-.01em}
 .lm-marca small{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#9FB0FF;margin-top:12px}
 .lm-marca .lm-links{margin-top:4px}
@@ -1017,12 +1020,12 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
     <h2>Clientes e formatos</h2>
     <h3 class="lm-sub">Marcas que atendemos</h3>
     <ul class="lm-marcas">
-      <li class="lm-marca"><div class="lm-mlogo"><span>Bar Ilha</span></div><small>Marketing gastronômico</small><div class="lm-links"><a href="#case-barilha">Ver case</a><a href="https://www.instagram.com/p/Dgz-9naHchg/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
-      <li class="lm-marca"><div class="lm-mlogo"><span>Point Tropical</span></div><small>Marketing gastronômico</small><div class="lm-links"><a href="#case-pointtropical">Ver case</a><a href="https://www.instagram.com/p/DhNtv5fnpXN/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
-      <li class="lm-marca"><div class="lm-mlogo"><span>Bar do Renato</span></div><small>Marketing gastronômico</small><div class="lm-links"><a href="#case-bardorenato">Ver case</a><a href="https://www.instagram.com/p/DhBAY05HgJB/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
-      <li class="lm-marca"><div class="lm-mlogo"><span>Humpaju</span></div><small>Marketing gastronômico</small><div class="lm-links"><a href="#case-humpaju">Ver case</a><a href="https://www.instagram.com/p/DhBhM-mngT5/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
-      <li class="lm-marca"><div class="lm-mlogo"><span>Maria Furadinha Lagoa</span></div><small>Marketing gastronômico</small><div class="lm-links"><a href="https://www.instagram.com/p/DhEGGlOnnlq/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
-      <li class="lm-marca"><div class="lm-mlogo"><span>JB Passa</span></div><small>Ensaio fotográfico</small><div class="lm-links"><a href="https://www.instagram.com/reel/DezpZAMx7CX/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
+      <li class="lm-marca"><div class="lm-mlogo cheio" style="background:#FCF26F" title="Bar Ilha"><img src="/img/logos/barilha.webp" alt="Logo Bar Ilha" loading="lazy" decoding="async"></div><small>Marketing gastronômico</small><div class="lm-links"><a href="#case-barilha">Ver case</a><a href="https://www.instagram.com/p/Dgz-9naHchg/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
+      <li class="lm-marca"><div class="lm-mlogo cheio" style="background:#720495" title="Point Tropical"><img src="/img/logos/pointtropical.webp" alt="Logo Point Tropical" loading="lazy" decoding="async"></div><small>Marketing gastronômico</small><div class="lm-links"><a href="#case-pointtropical">Ver case</a><a href="https://www.instagram.com/p/DhNtv5fnpXN/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
+      <li class="lm-marca"><div class="lm-mlogo cheio" style="background:#F9F2E7" title="Bar do Renato"><img src="/img/logos/bardorenato.webp" alt="Logo Bar do Renato" loading="lazy" decoding="async"></div><small>Marketing gastronômico</small><div class="lm-links"><a href="#case-bardorenato">Ver case</a><a href="https://www.instagram.com/p/DhBAY05HgJB/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
+      <li class="lm-marca"><div class="lm-mlogo cheio" style="background:#57240C" title="Humpaju"><img src="/img/logos/humpaju.webp" alt="Logo Humpaju" loading="lazy" decoding="async"></div><small>Marketing gastronômico</small><div class="lm-links"><a href="#case-humpaju">Ver case</a><a href="https://www.instagram.com/p/DhBhM-mngT5/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
+      <li class="lm-marca"><div class="lm-mlogo" title="Maria Furadinha Lagoa"><img src="/img/logos/mariafuradinha.webp" alt="Logo Maria Furadinha Lagoa" loading="lazy" decoding="async"></div><small>Marketing gastronômico</small><div class="lm-links"><a href="https://www.instagram.com/p/DhEGGlOnnlq/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
+      <li class="lm-marca"><div class="lm-mlogo" title="JB Passa"><img src="/img/logos/jbpassa.webp" alt="Logo JB Passa" loading="lazy" decoding="async"></div><small>Ensaio fotográfico</small><div class="lm-links"><a href="https://www.instagram.com/reel/DezpZAMx7CX/" target="_blank" rel="noopener">Ver no Instagram ↗</a></div></li>
     </ul>
     <h3 class="lm-sub">Outros formatos</h3>
     <p>Ensaios fotográficos e cobertura de eventos feitos pela equipe da Locus.</p>
