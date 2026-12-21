@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://locus.com.br/sitemap.xml
+Sitemap: https://www.locuscompany.com.br/sitemap.xml
