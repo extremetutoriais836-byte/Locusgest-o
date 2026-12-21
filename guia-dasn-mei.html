@@ -924,6 +924,16 @@ html body header{padding:20px 0;position:sticky;top:0;z-index:50;background:rgba
   -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.05)}
 html body header .wrap{display:flex;justify-content:space-between;align-items:center;max-width:1120px;margin:0 auto;padding:0 22px}
 html body header .logo{display:inline-flex;align-items:center;line-height:0;padding:8px 0}
+html body header .lk{display:inline-flex;align-items:center;gap:12px;line-height:0;padding:8px 0;text-decoration:none}
+html body header .lk img{height:30px;width:auto;display:block}
+html body header .lk i{width:1px;height:24px;background:currentColor;opacity:.55}
+html body header .lk span{font-weight:300;font-size:13px;letter-spacing:.3em;line-height:1;white-space:nowrap}
+html body header .lk-gestao{color:#8FA0FF}
+html body header .lk-marketing{color:#6F8BFF}
+html body header .lk-lfb{color:#C9A961}
+@media(max-width:1060px){html body header .lk span,html body header .lk i{display:none}}
+@media(max-width:600px){html body header .lk img{height:25px}}
+@media(max-width:380px){html body header .lk img{height:22px}}
 html body header .logo img{height:30px;width:auto}
 html body .h-nav{display:flex;align-items:center;gap:8px}
 html body .h-cta{font-size:13.5px;font-weight:600;color:#F3F4F8;background:transparent;text-decoration:none;padding:9px 18px;border:1px solid #2e2e3a;border-radius:999px;transition:all .2s}
