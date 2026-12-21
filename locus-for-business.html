@@ -18,15 +18,15 @@
 <meta property="og:title" content="Locus for Business — Consultoria para organizar vendas, processos e indicadores">
 <meta property="og:description" content="Consultoria para pequenas e médias empresas que precisam organizar vendas, processos e indicadores. Uma unidade da Locus Company.">
 <meta property="og:url" content="https://www.locuscompany.com.br/locus-for-business">
-<meta property="og:image" content="https://www.locuscompany.com.br/og/og-business-v3.jpg">
+<meta property="og:image" content="https://www.locuscompany.com.br/og/og-business-v4.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:description" content="Consultoria para pequenas e médias empresas que precisam organizar vendas, processos e indicadores. Uma unidade da Locus Company.">
 <meta name="twitter:title" content="Locus for Business — Consultoria para organizar vendas, processos e indicadores">
-<meta name="twitter:image" content="https://www.locuscompany.com.br/og/og-business-v3.jpg">
+<meta name="twitter:image" content="https://www.locuscompany.com.br/og/og-business-v4.jpg">
 <meta property="og:image:alt" content="Locus for Business — Consultoria para organizar vendas, processos e indicadores">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:secure_url" content="https://www.locuscompany.com.br/og/og-business-v3.jpg">
+<meta property="og:image:secure_url" content="https://www.locuscompany.com.br/og/og-business-v4.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 
@@ -770,7 +770,51 @@ body.lfb .eyebrow::before{background:#C9A961}
 .lf-hlogo img{height:28px;width:auto}
 .lf-hlogo i{width:1px;height:24px;background:rgba(201,169,97,.6)}
 .lf-hlogo span{font-weight:300;font-size:13px;letter-spacing:.32em;color:#C9A961;line-height:1}
-@media(max-width:900px){.lf-ent,.lf-passos,.lf-caso{grid-template-columns:1fr}}
+.lf-lider{margin:0;justify-self:end;max-width:360px;border-radius:22px;overflow:hidden;background:#1E1E25;border:1px solid #2a2a33;border-top:2px solid #C9A961}
+.lf-lider img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.lf-lider figcaption{padding:14px 18px 16px}
+.lf-lider figcaption b{display:block;font-size:16px;font-weight:600;color:#fff}
+.lf-lider figcaption span{display:block;font-size:13.5px;color:#C9A961;margin-top:2px}
+.lf-lider-mob{display:none}
+.lf-cit{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:32px;align-items:stretch}
+.lf-cit-logo{width:240px;max-width:100%;background:#1E1E25;border:1px solid #2a2a33;border-radius:14px;padding:14px 18px;line-height:0}
+.lf-cit-logo img{width:100%;height:auto;display:block}
+.lf-cit-txt p{font-size:16px;line-height:1.6;color:#C9CBD4;margin-top:16px;max-width:520px}
+.lf-cit-txt p b{color:#E7D3A3;font-weight:600}
+.lf-cit-vis{border-radius:18px;min-height:240px;display:flex;flex-direction:column;justify-content:center;padding:26px}
+.lf-cit-vis.pendente{border:2px dashed #8a7a55;background:rgba(201,169,97,.06)}
+.lf-cit-vis span{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#E8C878}
+.lf-cit-vis b{font-size:18px;color:#fff;margin-top:8px}
+.lf-cit-vis p{font-size:14px;color:#B9BCC7;margin-top:6px;line-height:1.5}
+.lf-trilha{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;padding:0;counter-reset:none}
+.lf-trilha>li{position:relative;padding:24px 26px 26px;background:#1E1E25;border:1px solid #2a2a33}
+.lf-trilha>li:first-child{border-radius:18px 0 0 18px}
+.lf-trilha>li:last-child{border-radius:0 18px 18px 0}
+.lf-trilha>li+li{border-left:0}
+.lf-trilha>li:not(:last-child)::after{content:'→';position:absolute;right:-15px;top:26px;width:28px;height:28px;border-radius:50%;background:#16161A;border:1px solid rgba(201,169,97,.5);color:#C9A961;font-size:14px;display:flex;align-items:center;justify-content:center;z-index:1}
+.lf-trilha i{font-style:normal;display:inline-flex;width:30px;height:30px;border-radius:50%;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#15151A;background:#C9A961}
+.lf-trilha h3{font-size:19px;font-weight:600;color:#fff;margin-top:14px}
+.lf-trilha .rec{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#C9A961;margin-top:14px}
+.lf-trilha ul{list-style:none;margin-top:8px;padding:0;display:grid;gap:8px}
+.lf-trilha ul li{font-size:15px;line-height:1.5;color:#D6D8DF;padding-left:16px;position:relative}
+.lf-trilha ul li::before{content:'';position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:#C9A961}
+.lf-pq{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px;padding:0}
+.lf-pq li{background:#1E1E25;border:1px solid #2a2a33;border-radius:16px;padding:18px 20px}
+.lf-pq b{display:block;font-size:20px;font-weight:700;color:#fff}
+.lf-pq span{display:block;font-size:14px;color:#A6A9B6;margin-top:4px}
+@media(max-width:900px){.lf-ent,.lf-passos,.lf-caso,.lf-cit{grid-template-columns:1fr}
+  .lf-lider{display:none}
+  .lf-lider-mob{display:flex;align-items:center;gap:12px;margin-top:22px;padding:10px 14px 10px 10px;border:1px solid rgba(201,169,97,.35);border-radius:999px;width:max-content;max-width:100%}
+  .lf-lider-mob img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 20%}
+  .lf-lider-mob span{font-size:13px;color:#C9A961;line-height:1.3}
+  .lf-lider-mob b{display:block;font-size:14.5px;color:#fff;font-weight:600}
+  .lf-trilha{grid-template-columns:1fr}
+  .lf-trilha>li,.lf-trilha>li:first-child,.lf-trilha>li:last-child{border-radius:0}
+  .lf-trilha>li:first-child{border-radius:18px 18px 0 0}.lf-trilha>li:last-child{border-radius:0 0 18px 18px}
+  .lf-trilha>li+li{border-left:1px solid #2a2a33;border-top:0}
+  .lf-trilha>li:not(:last-child)::after{content:'↓';right:auto;left:26px;top:auto;bottom:-15px}
+  .lf-pq{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.lf-hero{padding-top:36px!important}}
 @media(max-width:720px){.lf-hlogo span,.lf-hlogo i{display:none}.lf-hlogo img{height:25px}}
 </style>
 <style>
@@ -889,33 +933,59 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 </header>
 <main id="conteudo">
 
-<section class="ar-hero">
+<section class="ar-hero lf-hero">
   <div class="wrap">
     <div>
-      <span class="eyebrow">Locus for Business</span>
-      <h1>Consultoria para empresas que precisam organizar vendas, processos e indicadores.</h1>
-      <p class="ar-lead">O mesmo jeito de trabalhar que a Locus usa há três anos em mais de 450 operações de delivery: diagnóstico com dado, processo escrito, execução junto do time e leitura semanal dos números.</p>
+      <span class="eyebrow">Locus For Business</span>
+      <h1>Organize suas vendas, processos e indicadores.</h1>
+      <p class="ar-lead">Consultoria da Locus para empresas fora do delivery: diagnóstico com dado, plano de ação e acompanhamento junto do seu time.</p>
       <div class="ar-ctas">
-        <a class="btn btn-ouro" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa%20com%20a%20Locus%20for%20Business." target="_blank" rel="noopener">Falar sobre minha empresa</a>
-        <a class="btn btn-ghost" href="#projeto">Como funciona um projeto</a>
+        <a class="btn btn-ouro" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa%20com%20a%20Locus%20for%20Business." target="_blank" rel="noopener" data-evento="whatsapp_lfb">Falar com a Locus For Business</a>
+        <a class="btn btn-ghost" href="#como-funciona">Como funciona</a>
+      </div>
+      <p class="lf-lider-mob"><img src="/img/cf2c6eb36c.webp" alt="" width="40" height="40"><span><b>Gabriel Oliveira</b> À frente da Locus For Business</span></p>
+    </div>
+    <figure class="lf-lider">
+      <img src="/img/cf2c6eb36c.webp" alt="Gabriel Oliveira, à frente da Locus For Business" width="440" height="550" decoding="async" fetchpriority="high">
+      <figcaption><b>Gabriel Oliveira</b><span>À frente da Locus For Business</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="ar-sec" id="exemplo">
+  <div class="wrap">
+    <span class="eyebrow">Cliente</span>
+    <h2>CIT Tecnologia: estruturação comercial</h2>
+    <div class="lf-cit">
+      <div class="lf-cit-txt">
+        <div class="lf-cit-logo"><img src="/img/clientes/cit-logo-p.webp" srcset="/img/clientes/cit-logo-p.webp 450w, /img/clientes/cit-logo.webp 900w" sizes="240px" alt="CIT Tecnologia" width="450" height="180" loading="lazy" decoding="async"></div>
+        <p><b>Desafio:</b> organizar o comercial a partir do que já existia: contatos, propostas, vendas e o CRM.</p>
+        <p><b>O que foi feito:</b> raio-X comercial, operação piloto do novo processo e estruturação do que funcionou para virar rotina do time.</p>
+      </div>
+      <div class="lf-cit-vis pendente" role="note" data-pendente="entrega-visual-cit">
+        <span>Prévia · falta material aprovado</span>
+        <b>Entrega visual real da CIT</b>
+        <p>Recorte de painel, mapa de processo ou foto do trabalho, aprovado pela CIT e sem dados internos.</p>
       </div>
     </div>
-    <aside class="lf-quem" aria-labelledby="quem-t">
-      <h2 id="quem-t">Para quem é</h2>
-      <ul>
-        <li><b>5 a 80</b><span>colaboradores</span></li>
-        <li><b>R$ 50 mil a 1 mi</b><span>de faturamento por mês</span></li>
-        <li><b>1 a 3</b><span>pessoas no comercial</span></li>
-        <li><b>Sem rotina</b><span>de leitura dos indicadores toda semana</span></li>
-      </ul>
-      <p>Empresas que já têm faturamento, time e demanda, mas ainda crescem dependendo do dono. Não atendemos quem está começando do zero nem grandes corporações.</p>
-    </aside>
+  </div>
+</section>
+
+<section class="ar-sec" id="como-funciona">
+  <div class="wrap">
+    <span class="eyebrow">Como funciona</span>
+    <h2>Três etapas, cada uma com uma entrega</h2>
+    <ol class="lf-trilha">
+      <li><i>1</i><h3>Diagnóstico</h3><p class="rec">Você recebe</p><ul><li>Raio-X de vendas, processos e indicadores</li><li>Mapa dos gargalos em ordem de prioridade</li></ul></li>
+      <li><i>2</i><h3>Plano de ação</h3><p class="rec">Você recebe</p><ul><li>Plano com responsáveis e prazos</li><li>Funil, processos e indicadores desenhados</li></ul></li>
+      <li><i>3</i><h3>Acompanhamento</h3><p class="rec">Você recebe</p><ul><li>Painel de indicadores e leitura toda semana</li><li>Ajustes junto do time até a rotina rodar</li></ul></li>
+    </ol>
   </div>
 </section>
 
 <section class="ar-sec" id="entregas">
   <div class="wrap">
-    <span class="eyebrow">O que a consultoria entrega</span>
+    <span class="eyebrow">O que a consultoria cobre</span>
     <h2>Estrutura que continua rodando depois que a consultoria sai</h2>
     <ul class="lf-ent">
       <li><i>01</i><div><b>Comercial com processo</b><span>Funil, script, cadência, CRM e metas que sobrevivem à saída de um vendedor.</span></div></li>
@@ -928,48 +998,17 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
   </div>
 </section>
 
-<section class="ar-sec" id="projeto">
+<section class="ar-sec" id="para-quem">
   <div class="wrap">
-    <span class="eyebrow">Como funciona um projeto</span>
-    <h2>Primeiro a estrutura, depois a escala</h2>
-    <div class="lf-passos">
-      <div class="lf-fase">
-        <h3>Estrutura</h3>
-        <ol>
-          <li><i>01</i><div><b>Diagnóstico</b><span>Dados, entrevistas e leitura da operação real.</span></div></li>
-          <li><i>02</i><div><b>Desenho</b><span>Funil, processo, jornada e árvore de indicadores.</span></div></li>
-          <li><i>03</i><div><b>Implantação</b><span>Treino, ferramentas e rotina rodando com o seu time.</span></div></li>
-        </ol>
-      </div>
-      <div class="lf-fase">
-        <h3>Escala</h3>
-        <ol>
-          <li><i>04</i><div><b>Mensuração</b><span>Painel vivo e ritual semanal de leitura.</span></div></li>
-          <li><i>05</i><div><b>Otimização</b><span>Ajuste do que o número mostrou, não do que se achou.</span></div></li>
-          <li><i>06</i><div><b>Expansão</b><span>Repetição do que funciona em mais canais e praças.</span></div></li>
-        </ol>
-      </div>
-    </div>
-    <p class="lf-nota">Você sabe o que vai acontecer, quando e por quê. Não entregamos relatório e saímos: ficamos até a rotina rodar.</p>
-  </div>
-</section>
-
-<section class="ar-sec" id="exemplo">
-  <div class="wrap">
-    <span class="eyebrow">Exemplo real</span>
-    <h2>Estruturação comercial na prática</h2>
-    <div class="lf-caso">
-      <div>
-        <span class="tag">Tecnologia e segurança da informação</span>
-        <div class="nome">CIT<small>Citsec</small></div>
-        <p class="ar-p">Projeto de estruturação comercial, do diagnóstico do que já existe até um comercial que funciona sem depender de improviso.</p>
-      </div>
-      <ol>
-        <li><i>01</i><div><b>Raio-X Comercial</b><span>Leitura de contatos, propostas, vendas e do CRM atual.</span></div></li>
-        <li><i>02</i><div><b>Operação Piloto</b><span>O novo processo rodando em pequena escala, com acompanhamento de perto.</span></div></li>
-        <li><i>03</i><div><b>Estruturação e Escala</b><span>O que funcionou no piloto vira rotina do time.</span></div></li>
-      </ol>
-    </div>
+    <span class="eyebrow">Para quem é</span>
+    <h2>Empresas que já vendem, mas ainda dependem do dono</h2>
+    <ul class="lf-pq">
+      <li><b>5 a 80</b><span>colaboradores</span></li>
+      <li><b>R$ 50 mil a 1 mi</b><span>de faturamento por mês</span></li>
+      <li><b>1 a 3</b><span>pessoas no comercial</span></li>
+      <li><b>Sem rotina</b><span>de leitura dos indicadores toda semana</span></li>
+    </ul>
+    <p class="lf-nota">Não atendemos quem está começando do zero nem grandes corporações.</p>
   </div>
 </section>
 
@@ -990,7 +1029,7 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
     <h2>Conte como está a sua empresa hoje</h2>
     <p class="ar-p">A conversa começa pelo diagnóstico: o que já funciona, onde está o gargalo e o que medir primeiro.</p>
     <div class="ar-ctas">
-      <a class="btn btn-ouro" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa%20com%20a%20Locus%20for%20Business." target="_blank" rel="noopener">Falar sobre minha empresa</a>
+      <a class="btn btn-ouro" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa%20com%20a%20Locus%20for%20Business." target="_blank" rel="noopener" data-evento="whatsapp_lfb">Falar com a Locus For Business</a>
     </div>
     <p class="lf-mae">A Locus for Business é uma unidade da <a href="/">Locus Company</a>.</p>
   </div>
