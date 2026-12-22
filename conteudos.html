@@ -801,7 +801,7 @@ html body header{background:rgba(15,15,19,.97)!important}
 .nb-pag b{display:block;font-size:14px;line-height:1.35;color:#16161A;font-weight:600;margin-top:2px}
 .nb-pag .prox{grid-column:2;flex-direction:row-reverse;text-align:right}
 
-.nb-sum{position:sticky;top:104px;background:#fff;border:1px solid rgba(22,22,26,.06);border-radius:26px;padding:24px 18px 18px;box-shadow:0 18px 40px rgba(20,20,40,.05)}
+.nb-sum{position:sticky;top:104px;max-height:calc(100vh - 124px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;background:#fff;border:1px solid rgba(22,22,26,.06);border-radius:26px;padding:24px 18px 18px;box-shadow:0 18px 40px rgba(20,20,40,.05)}
 .nb-sum h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400!important;font-size:30px!important;line-height:1!important;color:#16161A!important;margin:0 6px 14px;letter-spacing:-.01em!important}
 .nb-sum h2 em{color:#3C4CB0}
 .nb-lista{list-style:none;margin:0;padding:0}
@@ -814,6 +814,12 @@ html body header{background:rgba(15,15,19,.97)!important}
 .nb-lista a[aria-current="page"] b{color:#3C4CB0}
 .nb-sub{margin-top:12px;padding-top:12px;border-top:1px solid rgba(22,22,26,.07)}
 .nb-sub .nb-rot{margin-left:6px}
+.nb-cmv{display:block;margin-top:14px;border-radius:18px;overflow:hidden;background:#F3EDF9;border:1px solid rgba(107,47,160,.15);text-decoration:none}
+.nb-cmv img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.nb-cmv span{display:block;padding:12px 14px 14px}
+.nb-cmv small{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B2FA0}
+.nb-cmv b{display:block;font-size:14.5px;line-height:1.35;color:#16161A;margin-top:4px}
+.nb-cmv i{display:block;font-style:normal;font-size:13px;font-weight:600;color:#6B2FA0;margin-top:8px}
 .nb-cta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;background:#16161A;border-radius:18px;padding:16px 18px;text-decoration:none}
 .nb-cta small{display:block;font-size:12px;color:#A0A0AA}
 .nb-cta b{display:block;font-size:14.5px;color:#fff;margin-top:2px}
@@ -1067,6 +1073,7 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
         <p class="nb-rot">Guias</p>
         <ul class="nb-lista"><li><a href="/guia-dasn-mei"><img src="/img/blog/guia-dasn-mei-p.webp" alt="" width="480" height="270" loading="lazy" decoding="async"><span><small><span class="rt r-neutro">Guia</span><span class="rt r-neutro">MEI</span></small><b>DASN-SIMEI atrasada? Veja o que fazer antes de janeiro</b></span></a></li></ul>
       </div>
+      <a class="nb-cmv" href="/calculadora-cmv" data-evento="blog_cmv"><img src="/img/cmv/capa.webp" alt="" width="1280" height="720" loading="lazy"><span><small>Novo · 7 dias grátis</small><b>Por quanto vender cada copo de açaí no iFood?</b><i>Conhecer a Calculadora de CMV →</i></span></a>
       <a class="nb-cta" href="/#simular"><span><small>Loja no iFood ou no 99Food?</small><b>Simule a gestão da Locus</b></span><i>→</i></a>
     </aside>
   </div>
@@ -1095,6 +1102,7 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
       <a href="/" style="--c:#5B6FE0"><b>Locus Gestão</b><span>Gestão de delivery no iFood e no 99Food</span><i>Conhecer &rarr;</i></a>
       <a href="/locus-marketing" style="--c:#8295FF"><b>Locus Marketing</b><span>Marketing gastronômico: foto, vídeo, redes e tráfego</span><i>Conhecer &rarr;</i></a>
       <a href="/locus-for-business" style="--c:#C9A961"><b>Locus for Business</b><span>Consultoria para organizar vendas, processos e indicadores</span><i>Conhecer &rarr;</i></a>
+      <a href="/calculadora-cmv" style="--c:#B07CE8"><b>Calculadora de CMV</b><span>Por quanto vender cada copo de açaí no iFood · 7 dias grátis</span><i>Conhecer &rarr;</i></a>
     </div>
   </div>
 </section>
@@ -1104,7 +1112,7 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
     <a class="logo" href="/" aria-label="Locus — ir para a página inicial"><img src="/img/3f4b5d2a5b.webp" alt="Locus" width="358" height="96" loading="lazy" decoding="async"></a>
     <div class="fi">Locus Company Ltda — Performance &amp; Gestão de Delivery · iFood e 99Food</div>
     <div class="fmono">CNPJ 46.073.978/0001-84 · Maceió/AL</div>
-    <p class="fareas"><a href="/">Locus Gestão</a> <i>·</i> <a href="/locus-marketing">Locus Marketing</a> <i>·</i> <a href="/locus-for-business">Locus for Business</a></p>
+    <p class="fareas"><a href="/">Locus Gestão</a> <i>·</i> <a href="/locus-marketing">Locus Marketing</a> <i>·</i> <a href="/locus-for-business">Locus for Business</a> <i>·</i> <a href="/calculadora-cmv">Calculadora de CMV</a></p>
     <div class="flinks">
       <a href="/#termos">Termos de Uso</a>
       <span class="div">·</span>
