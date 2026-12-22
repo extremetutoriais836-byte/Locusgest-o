@@ -734,6 +734,30 @@ section[id]{scroll-margin-top:90px}
 @media(max-width:420px){.trio{grid-template-columns:1fr}.tr-i{display:flex;justify-content:space-between;align-items:center;gap:10px}.tr-i .k{min-height:0;flex:1 1 auto}.tr-i .v{margin-top:0;white-space:nowrap;word-break:normal;flex:0 0 auto}}
 </style>
 <style>
+/* ── produto de entrada: calculadora de CMV ── */
+.novo-cmv{display:flex;width:fit-content;align-items:center;gap:10px;max-width:100%;min-width:0;margin:0 0 18px;padding:6px 14px 6px 6px;border-radius:999px;background:rgba(176,124,232,.10);border:1px solid rgba(176,124,232,.35);color:#E9E1F5;font-size:13.5px;text-decoration:none;transition:background .2s,border-color .2s}
+.novo-cmv:hover{background:rgba(176,124,232,.18);border-color:rgba(176,124,232,.6)}
+.novo-cmv b{flex:none;background:#B07CE8;color:#16161A;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.novo-cmv span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.novo-cmv i{flex:none;font-style:normal;color:#C9A6F0}
+.hero-v5 .wrap>div:first-child{min-width:0}
+.novo-cmv .curto{display:none}
+#calculadora{padding:40px 0 110px}
+.calc-card{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;background:linear-gradient(150deg,#241634,#1B1B22 60%);border:1px solid #33283f;border-radius:26px;overflow:hidden}
+.calc-tx{padding:46px 44px}
+.calc-tx h2{margin-top:12px}
+.calc-tx .gx{color:#C9A6F0;-webkit-text-fill-color:#C9A6F0;background:none}
+.calc-lead{color:#B9BCC7;font-size:16px;line-height:1.7;margin-top:14px}
+.calc-frase{margin-top:20px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);color:#F3F4F8;font-size:16.5px;line-height:1.5}
+.calc-frase b{color:#C9A6F0}
+.calc-frase small{display:block;margin-top:4px;font-size:12px;color:#8A8D9A}
+.calc-acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.calc-nota{font-size:12.5px;color:#8A8D9A;margin-top:12px}
+.calc-img{display:block;min-height:100%}
+.calc-img img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.calc-card{grid-template-columns:1fr}.calc-img{order:-1}.calc-img img{aspect-ratio:16/9;height:auto}.calc-tx{padding:30px 24px}}
+@media(max-width:560px){.novo-cmv{font-size:12.5px}.novo-cmv .longo{display:none}.novo-cmv .curto{display:inline}}
+@media(max-width:380px){.novo-cmv{font-size:11.5px;gap:7px;padding-right:10px}.novo-cmv b{padding:3px 8px;font-size:10.5px}}
 /* ── home v5: enxuta ── */
 .hero-v5 .wrap{grid-template-columns:1.15fr .85fr!important;gap:56px;max-width:1120px}
 .hero-foto{margin:0;position:relative;border-radius:22px;overflow:hidden;border:1px solid #2a2a33;background:#1E1E25;max-width:390px;justify-self:end}
@@ -889,6 +913,7 @@ html body header .lk-lfb{color:#C9A961}
   <img class="orb" src="/img/3dbaf0f019.webp" alt="" aria-hidden="true" decoding="async">
   <div class="wrap">
     <div>
+      <a class="novo-cmv rv" href="/calculadora-cmv" data-evento="home_pill_cmv"><b>Novo</b><span class="longo">Calculadora de CMV para açaiteria · 7 dias grátis</span><span class="curto">Calculadora de CMV · 7 dias grátis</span><i aria-hidden="true">→</i></a>
       <span class="eyebrow rv">Locus Gestão · gestão de delivery</span>
       <h1 class="rv">Seu delivery nos apps. <span class="gx">Nossa equipe no painel.</span></h1>
       <p class="lead rv d1">A Locus cuida do cardápio, das campanhas e dos números da sua loja no iFood e no 99Food.</p>
@@ -1178,6 +1203,25 @@ html body header .lk-lfb{color:#C9A961}
 </section>
 
 
+
+<section id="calculadora">
+  <div class="wrap">
+    <div class="calc-card rv">
+      <div class="calc-tx">
+        <span class="eyebrow">Para começar sozinho</span>
+        <h2>Ainda não é hora da gestão? <span class="gx">Comece pelo preço certo.</span></h2>
+        <p class="calc-lead">A Calculadora de CMV da Locus diz por quanto vender cada copo de açaí no iFood. Ela soma ingredientes, adicionais grátis, a taxa do app e os gastos fixos, e termina numa frase pronta.</p>
+        <p class="calc-frase">“Coloque o copo de 300 ml a <b>R$ 20,90</b> no iFood.”<small>exemplo de resultado</small></p>
+        <div class="calc-acoes">
+          <a class="btn btn-primary" href="https://casal-do-acai-cmv.vercel.app/cadastro" target="_blank" rel="noopener" data-evento="cta_cmv_home">Testar 7 dias grátis</a>
+          <a class="btn btn-ghost" href="/calculadora-cmv" data-evento="home_conhecer_cmv">Conhecer a calculadora</a>
+        </div>
+        <p class="calc-nota">7 dias grátis · depois R$ 19,90/mês · cancele quando quiser</p>
+      </div>
+      <a class="calc-img" href="/calculadora-cmv" tabindex="-1" aria-hidden="true"><img src="/img/cmv/capa.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></a>
+    </div>
+  </div>
+</section>
 
 <footer>
   <div class="wrap">
