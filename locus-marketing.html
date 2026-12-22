@@ -914,6 +914,64 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
   .rv{opacity:1!important;transform:none!important}
 }
 </style>
+<style id="mov">
+/* ── mov: botões ── */
+html body :is(.btn,.h-cta,.nb-cta a,.calc-card a,.cm-cta,.lfb2 .botao,.novo-cmv){position:relative;overflow:hidden;isolation:isolate;transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s,filter .22s,border-color .22s,background-color .22s}
+html body :is(.btn-primary,.btn-zap,.h-cta,.lfb2 .botao)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.28) 48%,transparent 66%);transform:translateX(-120%);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+html body :is(.btn-primary,.btn-zap,.h-cta,.lfb2 .botao):hover::after{transform:translateX(120%)}
+html body :is(.btn,.h-cta,.lfb2 .botao):active{transform:translateY(0) scale(.97)!important;transition-duration:.08s}
+html body :is(a,button,summary,[role=button]):focus-visible{outline:2px solid #8FA0FF;outline-offset:3px;border-radius:10px}
+html body .lfb2 :is(a,button,summary):focus-visible{outline-color:#E4CE99}
+html body .h-cta:hover{border-color:#6470F0;background:rgba(100,112,240,.12);transform:translateY(-1px)}
+html body .btn-ghost:hover{background:rgba(255,255,255,.04);transform:translateY(-1px)}
+/* seta "→" que anda no hover */
+html body .mv-seta{display:inline-block;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+html body a:hover>.mv-seta,html body a:hover .mv-seta{transform:translateX(4px)}
+
+/* ── mov: cards com luz que segue o cursor ── */
+html body :is(.outras-g a,.tres li,.lm-serv li,.serv,.nb-card,.cm-step,.cases .case,.mk-case){position:relative}
+html body :is(.outras-g a,.tres li,.lm-serv li){transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s,background-color .3s}
+html body .mv-luz::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(100,112,240,.16),transparent 45%)}
+html body .mv-luz:hover::before{opacity:1}
+html body .outras-g a:hover,html body .tres li:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+html body .outras-g a i{transition:letter-spacing .25s,color .25s}
+html body .outras-g a:hover i{letter-spacing:.02em}
+
+/* ── mov: entrada ao rolar (só com JS ligado) ── */
+html.mv-js .mv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1);transition-delay:var(--mvd,0s)}
+html.mv-js .mv.mv-in{opacity:1;transform:none}
+html.mv-js .mv-img{opacity:0;transform:scale(1.04);filter:blur(6px);transition:opacity 1s ease,transform 1.2s cubic-bezier(.16,1,.3,1),filter 1s ease}
+html.mv-js .mv-img.mv-in{opacity:1;transform:none;filter:none}
+/* traço que cresce sob os títulos de seção */
+html body .mv-h2{position:relative}
+html body .eyebrow.mv-in::before{animation:mv-pulso 2.4s ease-in-out 1}
+@keyframes mv-pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.6)}}
+
+/* ── mov: barra de leitura e cabeçalho que encolhe ── */
+#mv-barra{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);z-index:999;pointer-events:none;background:linear-gradient(90deg,#6470F0,#B07CE8)}
+html.pg-lfb #mv-barra{background:linear-gradient(90deg,#8B6E36,#E4CE99)}
+html.pg-cmv #mv-barra{background:linear-gradient(90deg,#6B2FA0,#C9A6F0)}
+html body header{transition:box-shadow .3s,background-color .3s}
+html body header.mv-rolou{box-shadow:0 10px 30px rgba(0,0,0,.35)}
+
+/* ── mov: ícones das seções ── */
+html body .mv-ic{display:block;width:64px;height:64px;object-fit:contain;margin:-6px 0 10px -6px;transition:transform .5s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+html body :is(.tres li,.lm-serv li):hover .mv-ic{transform:translateY(-4px) rotate(-4deg) scale(1.06)}
+html body .tres li .mv-ic{position:absolute;top:18px;right:16px;margin:0;width:58px;height:58px}
+html body .lm-serv li{display:grid;grid-template-columns:60px 1fr;column-gap:16px;align-items:start}
+html body .lm-serv li .mv-ic{grid-row:span 2;width:60px;height:60px;margin:0}
+html body .outras-g a .mv-ic{position:absolute;right:16px;top:14px;width:52px;height:52px;margin:0;opacity:.95}
+html body .outras-g a:hover .mv-ic{transform:translateY(-3px) rotate(-5deg)}
+html body .outras-g a .mv-ic-tile{border-radius:14px;background:#F5F1EE;padding:4px;filter:none;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+@media (max-width:560px){html body .outras-g a .mv-ic{width:44px;height:44px}}
+
+@media (prefers-reduced-motion:reduce){
+  html.mv-js .mv,html.mv-js .mv-img{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
+  html body :is(.btn-primary,.btn-zap,.h-cta,.lfb2 .botao)::after{display:none}
+  #mv-barra{display:none}
+  html body *{scroll-behavior:auto!important}
+}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -1081,12 +1139,12 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
     <span class="eyebrow">O que fazemos</span>
     <h2>Da foto do prato ao anúncio que traz o cliente</h2>
     <ul class="lm-serv">
-      <li><b>Fotografia gastronômica</b><span>Fotos que valorizam o prato assinatura e o ambiente, e ensaios para quem está à frente do negócio.</span></li>
-      <li><b>Vídeos e Reels</b><span>Roteiro, gravação e edição com humor, bastidores, a equipe e as pessoas à mesa. Imagens aéreas com drone.</span></li>
-      <li><b>Social media</b><span>Planejamento, criação de conteúdo e gestão das redes da sua marca.</span></li>
-      <li><b>Tráfego pago</b><span>Campanhas no Meta e no Google para atrair clientes novos e escalar o que já funciona.</span></li>
-      <li><b>Identidade e cardápio</b><span>Logomarca, cardápio impresso e Cardápio 360, com a cara da sua marca.</span></li>
-      <li><b>Cobertura de eventos</b><span>Foto e vídeo do seu evento, com edição pela nossa equipe.</span></li>
+      <li><img class="mv-ic" src="/img/ic/foto.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Fotografia gastronômica</b><span>Fotos que valorizam o prato assinatura e o ambiente, e ensaios para quem está à frente do negócio.</span></li>
+      <li><img class="mv-ic" src="/img/ic/video.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Vídeos e Reels</b><span>Roteiro, gravação e edição com humor, bastidores, a equipe e as pessoas à mesa. Imagens aéreas com drone.</span></li>
+      <li><img class="mv-ic" src="/img/ic/social.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Social media</b><span>Planejamento, criação de conteúdo e gestão das redes da sua marca.</span></li>
+      <li><img class="mv-ic" src="/img/ic/trafego.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Tráfego pago</b><span>Campanhas no Meta e no Google para atrair clientes novos e escalar o que já funciona.</span></li>
+      <li><img class="mv-ic" src="/img/ic/identidade.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Identidade e cardápio</b><span>Logomarca, cardápio impresso e Cardápio 360, com a cara da sua marca.</span></li>
+      <li><img class="mv-ic" src="/img/ic/eventos.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><b>Cobertura de eventos</b><span>Foto e vídeo do seu evento, com edição pela nossa equipe.</span></li>
     </ul>
   </div>
 </section>
@@ -1133,9 +1191,9 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
   <div class="wrap">
     <p class="outras-t">Outras soluções da Locus</p>
     <div class="outras-g">
-      <a href="/" style="--c:#5B6FE0"><b>Locus Gestão</b><span>Gestão de delivery no iFood e no 99Food</span><i>Conhecer &rarr;</i></a>
-      <a href="/locus-for-business" style="--c:#C9A961"><b>Locus for Business</b><span>Consultoria para organizar vendas, processos e indicadores</span><i>Conhecer &rarr;</i></a>
-      <a href="/calculadora-cmv" style="--c:#B07CE8"><b>Calculadora de CMV</b><span>Por quanto vender cada copo de açaí no iFood · 7 dias grátis</span><i>Conhecer &rarr;</i></a>
+      <a href="/" style="--c:#5B6FE0"><img class="mv-ic" src="/img/ic/semanal.webp" alt="" width="52" height="52" loading="lazy" decoding="async"><b>Locus Gestão</b><span>Gestão de delivery no iFood e no 99Food</span><i>Conhecer &rarr;</i></a>
+      <a href="/locus-for-business" style="--c:#C9A961"><img class="mv-ic" src="/img/lfb/emblema.webp" alt="" width="52" height="52" loading="lazy" decoding="async"><b>Locus for Business</b><span>Consultoria para organizar vendas, processos e indicadores</span><i>Conhecer &rarr;</i></a>
+      <a href="/calculadora-cmv" style="--c:#B07CE8"><img class="mv-ic mv-ic-tile" src="/img/cmv/ic-ingredientes.webp" alt="" width="52" height="52" loading="lazy" decoding="async"><b>Calculadora de CMV</b><span>Por quanto vender cada copo de açaí no iFood · 7 dias grátis</span><i>Conhecer &rarr;</i></a>
     </div>
   </div>
 </section>
@@ -1171,5 +1229,48 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
   dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
 })();
 </script>
+<script id="mov-js">(function(){
+var d=document,R=d.documentElement,calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var p=location.pathname;if(p.indexOf('/locus-for-business')===0)R.classList.add('pg-lfb');if(p.indexOf('/calculadora-cmv')===0)R.classList.add('pg-cmv');
+/* setas que andam */
+[].forEach.call(d.querySelectorAll('a,button'),function(a){
+  if(a.querySelector('.mv-seta'))return;
+  for(var i=a.childNodes.length-1;i>=0;i--){var n=a.childNodes[i];
+    if(n.nodeType===3&&/[→↗]\s*$/.test(n.nodeValue)){var m=n.nodeValue.match(/^([\s\S]*?)([→↗])(\s*)$/);
+      n.nodeValue=m[1];var s=d.createElement('span');s.className='mv-seta';s.setAttribute('aria-hidden','true');s.textContent=m[2];a.insertBefore(s,n.nextSibling);break}
+    if(n.nodeType===1&&n.tagName==='I'&&/^\s*(Conhecer\s*)?[→↗]\s*$/.test(n.textContent)&&!n.children.length){var t=n.textContent.match(/^(\s*(?:Conhecer\s*)?)([→↗])\s*$/);n.textContent=t[1];var s2=d.createElement('span');s2.className='mv-seta';s2.textContent=t[2];n.appendChild(s2);break}
+  }
+});
+/* luz que segue o cursor */
+[].forEach.call(d.querySelectorAll('.outras-g a,.tres li,.lm-serv li'),function(c){
+  c.classList.add('mv-luz');
+  c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+});
+/* cabeçalho e barra de leitura */
+var H=d.querySelector('header'),B=d.createElement('div');B.id='mv-barra';B.setAttribute('aria-hidden','true');d.body.appendChild(B);
+var pend=false;function rolou(){pend=false;var y=scrollY,h=R.scrollHeight-innerHeight;if(H)H.classList.toggle('mv-rolou',y>12);B.style.transform='scaleX('+(h>0?Math.min(1,y/h):0)+')'}
+addEventListener('scroll',function(){if(!pend){pend=true;requestAnimationFrame(rolou)}},{passive:true});rolou();
+if(calmo||!('IntersectionObserver' in window))return;
+/* entrada ao rolar: só no que ainda não tem animação própria */
+R.classList.add('mv-js');
+var alvo='main h2,section h2,section .eyebrow,section .sub,.outras-t,.outras-g>a,.tres>li,.lm-serv>li,.nb-cards>a,.cm-step,.faq details,.lm-dep>*,.calc-card,.stat,.nums>*';
+var vistos=[];
+[].forEach.call(d.querySelectorAll(alvo),function(el){
+  if(el.closest('.rv,.lfb2,header,footer,#simulador,.sim'))return;if(el.classList.contains('rv'))return;
+  var r=el.getBoundingClientRect();if(r.top<innerHeight*.9)return; /* já na tela: não esconde */
+  var irm=el.parentElement?[].indexOf.call(el.parentElement.children,el):0;
+  el.style.setProperty('--mvd',(Math.min(irm,6)*0.07)+'s');el.classList.add('mv');vistos.push(el)});
+[].forEach.call(d.querySelectorAll('.nb-capa img,.calc-card img,.cm-capa img'),function(el){var r=el.getBoundingClientRect();if(r.top>innerHeight*.9){el.classList.add('mv-img');vistos.push(el)}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('mv-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+vistos.forEach(function(el){io.observe(el)});
+/* números que contam até o valor real (o texto final é sempre o original) */
+var nums=d.querySelectorAll('[data-contar]');
+var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io2.unobserve(e.target);var el=e.target,fim=el.textContent,m=fim.match(/^(\D*?)(\d{1,3}(?:\.\d{3})*|\d+)(,\d+)?(\D*)$/);if(!m)return;
+  var alvoN=parseInt(m[2].replace(/\./g,''),10),t0=null,dur=1300;
+  function fmt(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+  function passo(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/dur),e2=1-Math.pow(1-k,3);el.textContent=k<1?m[1]+fmt(Math.round(alvoN*e2))+(m[3]||'')+m[4]:fim;if(k<1)requestAnimationFrame(passo)}
+  requestAnimationFrame(passo)})},{threshold:.6});
+[].forEach.call(nums,function(n){io2.observe(n)});
+})();</script>
 </body>
 </html>

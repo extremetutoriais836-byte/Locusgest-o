@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Locus for Business — Consultoria para organizar vendas, processos e indicadores</title>
-<meta name="description" content="Consultoria para pequenas e médias empresas que precisam organizar vendas, processos e indicadores. Uma unidade da Locus Company.">
-<meta name="theme-color" content="#16161A">
+<title>Locus for Business | Estruturação comercial e processos</title>
+<meta name="description" content="Organize seu processo de vendas, prepare sua equipe e acompanhe cada negociação do primeiro contato ao pós-venda com a Locus for Business.">
+<meta name="theme-color" content="#161616">
 <meta name="robots" content="index,follow">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
@@ -15,18 +15,18 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Locus Company">
-<meta property="og:title" content="Locus for Business — Consultoria para organizar vendas, processos e indicadores">
-<meta property="og:description" content="Consultoria para pequenas e médias empresas que precisam organizar vendas, processos e indicadores. Uma unidade da Locus Company.">
+<meta property="og:title" content="Locus for Business | Estruturação comercial e processos">
+<meta property="og:description" content="Organize seu processo de vendas, prepare sua equipe e acompanhe cada negociação do primeiro contato ao pós-venda com a Locus for Business.">
 <meta property="og:url" content="https://www.locuscompany.com.br/locus-for-business">
-<meta property="og:image" content="https://www.locuscompany.com.br/og/og-business-v4.jpg">
+<meta property="og:image" content="https://www.locuscompany.com.br/og/og-business-v5.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="twitter:description" content="Consultoria para pequenas e médias empresas que precisam organizar vendas, processos e indicadores. Uma unidade da Locus Company.">
-<meta name="twitter:title" content="Locus for Business — Consultoria para organizar vendas, processos e indicadores">
-<meta name="twitter:image" content="https://www.locuscompany.com.br/og/og-business-v4.jpg">
-<meta property="og:image:alt" content="Locus for Business — Consultoria para organizar vendas, processos e indicadores">
+<meta name="twitter:description" content="Organize seu processo de vendas, prepare sua equipe e acompanhe cada negociação do primeiro contato ao pós-venda com a Locus for Business.">
+<meta name="twitter:title" content="Locus for Business | Estruturação comercial e processos">
+<meta name="twitter:image" content="https://www.locuscompany.com.br/og/og-business-v5.jpg">
+<meta property="og:image:alt" content="Locus for Business | Estruturação comercial e processos">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:secure_url" content="https://www.locuscompany.com.br/og/og-business-v4.jpg">
+<meta property="og:image:secure_url" content="https://www.locuscompany.com.br/og/og-business-v5.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 
@@ -712,116 +712,462 @@ a.pessoa:hover .ver-ig,a.pessoa:focus-visible .ver-ig{opacity:1;transform:none}
 }
 
 </style>
-<style>
-.ar-hero{padding:88px 0 80px;position:relative;overflow:hidden}
-.ar-hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.ar-hero h1{font-size:clamp(34px,5vw,54px);font-weight:700;line-height:1.1;letter-spacing:-.02em;color:#fff}
-.ar-lead{font-size:clamp(16px,2vw,18px);line-height:1.7;color:#B9BCC7;max-width:600px;margin-top:20px}
-.ar-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
-.ar-sec{padding:88px 0;border-top:1px solid #2a2a33}
-.ar-sec h2{max-width:760px}
-.ar-p{font-size:17px;line-height:1.75;color:#C9CBD4;max-width:680px;margin-top:14px}
-@media(max-width:900px){.ar-hero .wrap{grid-template-columns:1fr;gap:32px}}
-@media(max-width:720px){.ar-hero{padding:56px 0 56px}.ar-sec{padding:64px 0}.ar-ctas .btn{width:100%}}
+<style>@font-face{font-family:'Manrope';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/manrope-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Manrope';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/manrope-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Manrope';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/manrope-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Manrope';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/manrope-latin-700-normal.woff2) format('woff2')}
+.lfb2{
+  /* Carvão contínuo, um único painel de demonstração e dourado só onde há decisão.
+     O champanhe fica reservado ao convite final. Tema único, escuro por escolha. */
+  --carvao: #161616;
+  --superficie: #20201F;
+  --texto: #F7F5EF;
+  --apoio: #C4C1BA;
+  --ouro: #CEAF6F;
+  --champanhe: #E4CE99;
+  --bronze: #8B6E36;
+  --linha: #41403B;
+  --fonte: "Manrope", "Poppins", Arial, sans-serif;
+  --largura: 1180px;
+  --margem: 20px;
+  --secao: clamp(56px, 9vw, 112px);
+  --topo: 68px;
+  --t: 180ms;
+  color-scheme: dark;
+}
+@media (min-width: 768px) {
+  .lfb2{ --margem: 40px; --topo: 78px; }
+}
 
-body.lfb .eyebrow{color:#C9A961}
-body.lfb .eyebrow::before{background:#C9A961}
-.btn-ouro{background:#C9A961;color:#15151A}
-.btn-ouro:hover{background:#D8BD80}
-.lf-quem{background:#1E1E25;border:1px solid #2a2a33;border-top:2px solid #C9A961;border-radius:18px;padding:26px 26px 22px}
-.lf-quem h2{font-size:13px!important;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9A961!important}
-.lf-quem ul{list-style:none;margin-top:14px;display:grid;gap:14px}
-.lf-quem li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline;padding-bottom:14px;border-bottom:1px solid #2a2a33}
-.lf-quem li:last-child{border-bottom:0;padding-bottom:0}
-.lf-quem li b{font-size:19px;font-weight:700;color:#fff;white-space:nowrap}
-.lf-quem li span{font-size:14.5px;color:#A6A9B6}
-.lf-quem p{font-size:13.5px;color:#A6A9B6;margin-top:14px;line-height:1.55}
-.lf-ent{list-style:none;margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
-.lf-ent li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:22px 0;border-top:1px solid #2a2a33}
-.lf-ent li i{font-style:normal;font-size:14px;font-weight:600;color:#C9A961;padding-top:3px}
-.lf-ent li b{display:block;font-size:17px;font-weight:600;color:#fff}
-.lf-ent li span{display:block;font-size:15.5px;line-height:1.65;color:#B9BCC7;margin-top:4px}
-.lf-passos{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
-.lf-fase h3{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9A961;padding-bottom:12px;border-bottom:1px solid rgba(201,169,97,.45)}
-.lf-fase ol{list-style:none;display:grid;gap:18px;margin-top:18px}
-.lf-fase li{display:grid;grid-template-columns:36px 1fr;gap:10px}
-.lf-fase li i{font-style:normal;font-family:var(--mono);font-size:13px;color:#E7D3A3;padding-top:3px}
-.lf-fase li b{display:block;font-size:16.5px;font-weight:600;color:#fff}
-.lf-fase li span{display:block;font-size:15px;line-height:1.6;color:#B9BCC7;margin-top:2px}
-.lf-nota{font-size:15px;color:#C9CBD4;margin-top:26px;padding-left:14px;border-left:2px solid #C9A961;max-width:640px}
-.lf-caso{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;margin-top:36px;align-items:start}
-.lf-caso .tag{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#C9A961}
-.lf-caso .nome{font-size:34px;font-weight:700;color:#fff;margin-top:10px;letter-spacing:-.01em}
-.lf-caso .nome small{display:block;font-size:14px;font-weight:400;color:#A6A9B6;letter-spacing:0;margin-top:4px}
-.lf-caso ol{list-style:none;display:grid;gap:0}
-.lf-caso li{padding:18px 0;border-top:1px solid #2a2a33;display:grid;grid-template-columns:36px 1fr;gap:10px}
-.lf-caso li i{font-style:normal;font-family:var(--mono);font-size:13px;color:#E7D3A3;padding-top:3px}
-.lf-caso li b{display:block;font-size:16.5px;font-weight:600;color:#fff}
-.lf-caso li span{display:block;font-size:15px;color:#B9BCC7;margin-top:2px}
-.lf-val{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.lf-val span{font-size:14px;color:#E7D3A3;border:1px solid rgba(201,169,97,.35);border-radius:999px;padding:8px 14px}
-.lf-fim{padding:88px 0;border-top:1px solid #2a2a33;text-align:center}
-.lf-fim h2{margin:0 auto;max-width:640px}
-.lf-fim .ar-p{margin:14px auto 0}
-.lf-fim .ar-ctas{justify-content:center}
-.lf-mae{margin-top:22px;font-size:14px;color:#A6A9B6}
-.lf-mae a{color:#E7D3A3}
-.lf-hlogo{display:inline-flex;align-items:center;gap:12px;text-decoration:none;line-height:0;padding:8px 0}
-.lf-hlogo img{height:28px;width:auto}
-.lf-hlogo i{width:1px;height:24px;background:rgba(201,169,97,.6)}
-.lf-hlogo span{font-weight:300;font-size:13px;letter-spacing:.32em;color:#C9A961;line-height:1}
-.lf-lider{margin:0;justify-self:end;max-width:360px;border-radius:22px;overflow:hidden;background:#1E1E25;border:1px solid #2a2a33;border-top:2px solid #C9A961}
-.lf-lider img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
-.lf-lider figcaption{padding:14px 18px 16px}
-.lf-lider figcaption b{display:block;font-size:16px;font-weight:600;color:#fff}
-.lf-lider figcaption span{display:block;font-size:13.5px;color:#C9A961;margin-top:2px}
-.lf-lider-mob{display:none}
-.lf-cit{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:32px;align-items:stretch}
-.lf-cit-so{grid-template-columns:1fr}
-.lf-cit-so .lf-cit-txt{display:grid;grid-template-columns:260px 1fr;gap:12px 32px;align-items:start}
-.lf-cit-so .lf-cit-logo{grid-row:span 2}
-.lf-cit-so .lf-cit-txt p{margin-top:0}
-@media(max-width:720px){.lf-cit-so .lf-cit-txt{grid-template-columns:1fr}.lf-cit-so .lf-cit-txt p{margin-top:12px}}
-.lf-cit-logo{width:240px;max-width:100%;background:#1E1E25;border:1px solid #2a2a33;border-radius:14px;padding:14px 18px;line-height:0}
-.lf-cit-logo img{width:100%;height:auto;display:block}
-.lf-cit-txt p{font-size:16px;line-height:1.6;color:#C9CBD4;margin-top:16px;max-width:520px}
-.lf-cit-txt p b{color:#E7D3A3;font-weight:600}
-.lf-cit-vis{border-radius:18px;min-height:240px;display:flex;flex-direction:column;justify-content:center;padding:26px}
-.lf-cit-vis.pendente{border:2px dashed #8a7a55;background:rgba(201,169,97,.06)}
-.lf-cit-vis span{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#E8C878}
-.lf-cit-vis b{font-size:18px;color:#fff;margin-top:8px}
-.lf-cit-vis p{font-size:14px;color:#B9BCC7;margin-top:6px;line-height:1.5}
-.lf-trilha{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:34px;padding:0;counter-reset:none}
-.lf-trilha>li{position:relative;padding:24px 26px 26px;background:#1E1E25;border:1px solid #2a2a33}
-.lf-trilha>li:first-child{border-radius:18px 0 0 18px}
-.lf-trilha>li:last-child{border-radius:0 18px 18px 0}
-.lf-trilha>li+li{border-left:0}
-.lf-trilha>li:not(:last-child)::after{content:'→';position:absolute;right:-15px;top:26px;width:28px;height:28px;border-radius:50%;background:#16161A;border:1px solid rgba(201,169,97,.5);color:#C9A961;font-size:14px;display:flex;align-items:center;justify-content:center;z-index:1}
-.lf-trilha i{font-style:normal;display:inline-flex;width:30px;height:30px;border-radius:50%;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#15151A;background:#C9A961}
-.lf-trilha h3{font-size:19px;font-weight:600;color:#fff;margin-top:14px}
-.lf-trilha .rec{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#C9A961;margin-top:14px}
-.lf-trilha ul{list-style:none;margin-top:8px;padding:0;display:grid;gap:8px}
-.lf-trilha ul li{font-size:15px;line-height:1.5;color:#D6D8DF;padding-left:16px;position:relative}
-.lf-trilha ul li::before{content:'';position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:#C9A961}
-.lf-pq{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px;padding:0}
-.lf-pq li{background:#1E1E25;border:1px solid #2a2a33;border-radius:16px;padding:18px 20px}
-.lf-pq b{display:block;font-size:20px;font-weight:700;color:#fff}
-.lf-pq span{display:block;font-size:14px;color:#A6A9B6;margin-top:4px}
-@media(max-width:900px){.lf-ent,.lf-passos,.lf-caso,.lf-cit{grid-template-columns:1fr}
-  .lf-lider{display:none}
-  .lf-lider-mob{display:flex;align-items:center;gap:12px;margin-top:22px;padding:10px 14px 10px 10px;border:1px solid rgba(201,169,97,.35);border-radius:999px;width:max-content;max-width:100%}
-  .lf-lider-mob img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 20%}
-  .lf-lider-mob span{font-size:13px;color:#C9A961;line-height:1.3}
-  .lf-lider-mob b{display:block;font-size:14.5px;color:#fff;font-weight:600}
-  .lf-trilha{grid-template-columns:1fr}
-  .lf-trilha>li,.lf-trilha>li:first-child,.lf-trilha>li:last-child{border-radius:0}
-  .lf-trilha>li:first-child{border-radius:18px 18px 0 0}.lf-trilha>li:last-child{border-radius:0 0 18px 18px}
-  .lf-trilha>li+li{border-left:1px solid #2a2a33;border-top:0}
-  .lf-trilha>li:not(:last-child)::after{content:'↓';right:auto;left:26px;top:auto;bottom:-15px}
-  .lf-pq{grid-template-columns:1fr 1fr}}
-@media(max-width:720px){.lf-hero{padding-top:36px!important}}
-@media(max-width:720px){.lf-hlogo span,.lf-hlogo i{display:none}.lf-hlogo img{height:25px}}
+.lfb2 *, .lfb2 *::before, .lfb2 *::after{ box-sizing: border-box; }
+.lfb2{
+  scroll-padding-top: calc(var(--topo) + 20px);
+  -webkit-text-size-adjust: 100%;
+}
+.lfb2{
+  margin: 0;
+  background: var(--carvao);
+  color: var(--texto);
+  font: 400 clamp(1rem, 0.94rem + 0.3vw, 1.125rem)/1.55 var(--fonte);
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+}
+.lfb2 [hidden]{ display: none !important; }
+.lfb2 img, .lfb2 svg{ max-width: 100%; }
+.lfb2 a{ color: inherit; }
+.lfb2 p{ margin: 0; text-wrap: pretty; }
+.lfb2 h1, .lfb2 h2, .lfb2 h3{ margin: 0; text-wrap: balance; }
+.lfb2 ::selection{ background: var(--ouro); color: var(--carvao); }
+.lfb2 :focus-visible{ outline: 2px solid var(--champanhe); outline-offset: 3px; border-radius: 4px; }
+
+.lfb2 .container{
+  width: min(100% - 2 * var(--margem), var(--largura));
+  margin-inline: auto;
+}
+.lfb2 .secao{ padding-block: var(--secao); }
+.lfb2 .so-leitor{
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+.lfb2 .pular{
+  position: absolute; left: var(--margem); top: -80px; z-index: 100;
+  background: var(--ouro); color: var(--carvao); font-weight: 700;
+  padding: 12px 18px; border-radius: 999px; text-decoration: none;
+}
+.lfb2 .pular:focus{ top: 12px; }
+
+/* ---------- Tipografia ---------- */
+.lfb2 .rotulo{
+  font-size: 0.6875rem; line-height: 1.5; font-weight: 700;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--ouro);
+  margin-bottom: 20px;
+}
+@media (min-width: 768px) { .lfb2 .rotulo{ font-size: 0.75rem; } }
+.lfb2 h1{
+  font-size: clamp(2.5rem, 0.9rem + 5.4vw, 5.5rem);
+  line-height: 1.04; letter-spacing: -0.045em; font-weight: 700;
+}
+@media (max-width: 359px) { .lfb2 h1{ font-size: 2.25rem; } }
+.lfb2 h1 span{ display: block; }
+.lfb2 h2{
+  font-size: clamp(2rem, 1.3rem + 2.7vw, 3.5rem);
+  line-height: 1.1; letter-spacing: -0.04em; font-weight: 700;
+}
+.lfb2 .ouro{ color: var(--ouro); }
+.lfb2 .apoio{ color: var(--apoio); max-width: 34em; }
+.lfb2 .cabeca-secao{ display: grid; gap: 18px; margin-bottom: clamp(36px, 5vw, 64px); }
+.lfb2 .cabeca-secao .rotulo{ margin-bottom: 2px; }
+
+/* ---------- Botões e pílulas ---------- */
+.lfb2 .botao{
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 54px; padding: 0 26px; border-radius: 999px;
+  border: 1px solid transparent; font: 700 1rem/1.2 var(--fonte);
+  text-decoration: none; text-align: center; cursor: pointer;
+  transition: background-color var(--t), color var(--t), border-color var(--t);
+}
+.lfb2 .botao-ouro{ background: var(--ouro); color: var(--carvao); }
+.lfb2 .botao-ouro:hover{ background: var(--champanhe); }
+.lfb2 .botao-contorno{ min-height: 48px; padding: 0 22px; font-size: 0.9375rem; border-color: var(--apoio); color: var(--texto); }
+.lfb2 .botao-contorno:hover{ border-color: var(--ouro); color: var(--ouro); }
+.lfb2 .botao-escuro{ background: var(--carvao); color: var(--texto); min-height: 56px; padding: 0 30px; }
+.lfb2 .botao-escuro:hover{ background: #000; }
+.lfb2 .link-texto{
+  display: inline-flex; align-items: center; min-height: 48px;
+  font-weight: 700; text-decoration: underline; text-decoration-color: transparent;
+  text-underline-offset: 6px; transition: text-decoration-color var(--t), color var(--t);
+}
+.lfb2 .link-texto:hover{ text-decoration-color: currentColor; }
+.lfb2 .link-seta::after{ content: "\2192"; margin-left: 10px; transition: transform var(--t); }
+.lfb2 .link-seta:hover::after{ transform: translateX(4px); }
+
+.lfb2 .pilulas{ display: flex; flex-wrap: wrap; gap: 10px; }
+.lfb2 .pilula{
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 48px; padding: 0 18px; border-radius: 999px;
+  border: 1px solid var(--apoio); background: transparent; color: var(--texto);
+  font: 600 0.9375rem/1.2 var(--fonte); cursor: pointer;
+  transition: background-color var(--t), color var(--t), border-color var(--t);
+}
+.lfb2 .pilula:hover{ border-color: var(--ouro); }
+.lfb2 .pilula .ok{ display: none; flex: none; }
+.lfb2 .pilula[aria-pressed="true"]{ background: var(--ouro); border-color: var(--ouro); color: var(--carvao); font-weight: 700; }
+.lfb2 .pilula[aria-pressed="true"] .ok{ display: block; }
+.no-js .lfb2 .pilulas{ display: none; }
+
+/* ---------- Cabeçalho ---------- */
+.lfb2 .topo{ position: sticky; top: 0; z-index: 50; background: var(--carvao); }
+.lfb2 .topo-linha{
+  position: relative; display: flex; align-items: center; justify-content: space-between;
+  gap: 16px 24px; min-height: var(--topo); border-bottom: 1px solid var(--linha);
+}
+.lfb2 .marca{ display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; flex: none; }
+.lfb2 .marca-logo{ display: block; width: 95px; height: 28px; flex: none; }
+.lfb2 .marca-nome{ display: none; font-weight: 700; font-size: 1.375rem; letter-spacing: -0.04em; color: var(--texto); }
+.lfb2 .marca-unidade{ font-weight: 700; font-size: 0.8125rem; color: var(--ouro); white-space: nowrap; }
+.sem-logo .lfb2 .marca-logo{ display: none; }
+.sem-logo .lfb2 .marca-nome{ display: inline; }
+@media (min-width: 768px) {
+  .lfb2 .marca{ gap: 14px; }
+  .lfb2 .marca-logo{ width: 129px; height: 38px; }
+  .lfb2 .marca-unidade{ font-size: 1rem; }
+}
+.lfb2 .nav ul{ list-style: none; margin: 0; padding: 0; display: flex; }
+.lfb2 .nav li a{
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px;
+  font-size: 0.9375rem; font-weight: 500; text-decoration: none; white-space: nowrap;
+  transition: color var(--t);
+}
+.lfb2 .nav li a:hover{ color: var(--ouro); }
+.lfb2 .menu-botao{
+  min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--apoio);
+  background: transparent; color: var(--texto); font: 700 0.9375rem/1 var(--fonte); cursor: pointer;
+}
+.no-js .lfb2 .menu-botao{ display: none; }
+
+@media (max-width: 959px) {
+  .js .lfb2 .nav{
+    display: none; position: absolute; left: calc(-1 * var(--margem)); right: calc(-1 * var(--margem)); top: 100%;
+    background: var(--carvao); border-bottom: 1px solid var(--linha);
+    padding: 8px var(--margem) 24px; flex-direction: column; gap: 12px;
+  }
+  .js .lfb2 .nav.aberto{ display: flex; }
+  .js .lfb2 .nav ul{ flex-direction: column; }
+  .js .lfb2 .nav li a{ width: 100%; min-height: 52px; font-size: 1.0625rem; border-bottom: 1px solid var(--linha); }
+  .js .lfb2 .nav .botao{ width: 100%; margin-top: 8px; }
+  .no-js .lfb2 .topo{ position: static; }
+  .no-js .lfb2 .topo-linha{ flex-wrap: wrap; padding-block: 10px; }
+  .no-js .lfb2 .nav{ width: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
+  .no-js .lfb2 .nav ul{ flex-wrap: wrap; gap: 0 18px; }
+}
+@media (min-width: 960px) {
+  .lfb2 .menu-botao{ display: none; }
+  .lfb2 .nav{ flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .lfb2 .nav ul{ margin-inline: auto; gap: clamp(16px, 3vw, 44px); }
+}
+
+/* ---------- Abertura ---------- */
+.lfb2 .abertura{ padding-block: clamp(40px, 6.5vw, 84px) clamp(48px, 7vw, 96px); }
+.lfb2 .abertura-grade{ display: grid; gap: 40px; align-items: center; }
+.lfb2 .abertura .apoio{ margin-top: clamp(22px, 3vw, 36px); font-size: 1.0625em; max-width: 31em; }
+.lfb2 .abertura-acoes{ display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; margin-top: clamp(28px, 4vw, 48px); }
+@media (min-width: 960px) {
+  .lfb2 .abertura-grade{ grid-template-columns: minmax(0, 58fr) minmax(0, 42fr); gap: 24px; }
+}
+
+.lfb2 .orbita{ position: relative; width: min(100%, 280px); aspect-ratio: 600 / 560; margin-inline: auto; }
+.lfb2 .orbita-desenho{ position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.lfb2 .orbita-linha{ fill: none; stroke: var(--bronze); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.lfb2 .orbita-ponto{ fill: var(--bronze); }
+.lfb2 .orbita-corredor{ fill: var(--ouro); }
+.lfb2 .arcos-reserva{ display: none; }
+.sem-emblema .lfb2 .arcos-reserva{ display: block; }
+.lfb2 .orbita-palavras{ list-style: none; margin: 0; padding: 0; }
+.lfb2 .orbita-palavras li{ position: absolute; }
+.lfb2 .orbita-palavras a{
+  display: flex; align-items: center; gap: 9px; min-height: 44px; margin: -14px -8px; padding-inline: 8px;
+  font-size: 0.8125rem; font-weight: 500; line-height: 1.2; color: var(--champanhe); white-space: nowrap;
+  text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 5px;
+  transition: color var(--t), text-decoration-color var(--t);
+}
+.lfb2 .orbita-palavras a::before{
+  content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--ouro); flex: none;
+  transition: box-shadow var(--t);
+}
+.lfb2 .orbita-palavras a:hover, .lfb2 .orbita-palavras a:focus-visible{ color: var(--texto); text-decoration-color: var(--ouro); }
+.lfb2 .orbita-palavras a:hover::before, .lfb2 .orbita-palavras a:focus-visible::before{ box-shadow: 0 0 0 6px rgba(206, 175, 111, 0.25); }
+.lfb2 .orbita-palavras .p-processos{ left: 9%; top: 1%; }
+.lfb2 .orbita-palavras .p-comercial{ right: 0; top: 13.5%; }
+.lfb2 .orbita-palavras .p-comercial a::before{ display: none; } /* o ponto da elipse é o marcador desta palavra */
+.lfb2 .orbita-palavras .p-crescimento{ right: 7%; bottom: 0; }
+@media (min-width: 960px) {
+  .lfb2 .orbita{ width: min(100%, 520px); margin-inline: auto 0; }
+  .lfb2 .orbita-palavras a{ font-size: 1rem; }
+}
+@media (max-width: 959px) and (max-height: 620px) { .lfb2 .orbita{ display: none; } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .lfb2{ scroll-behavior: smooth; }
+  .lfb2 .orbita-corredor{ animation: percorrer 3.2s linear 0.5s 1 both; }
+  .js .lfb2 .exemplo.trocou [data-painel]:not([hidden]){ animation: surgir 220ms ease-out both; }
+  .lfb2 .frente-icone, .lfb2 .etapa-icone{ transition: transform 200ms; }
+}
+@keyframes percorrer {
+  0% { transform: translate(-176.3px, 11.3px); }
+  5% { transform: translate(-147.5px, 4.6px); }
+  10% { transform: translate(-122.1px, 0.0px); }
+  15% { transform: translate(-100.1px, -3.0px); }
+  20% { transform: translate(-81.2px, -4.7px); }
+  25% { transform: translate(-65.2px, -5.5px); }
+  30% { transform: translate(-51.7px, -5.6px); }
+  35% { transform: translate(-40.4px, -5.3px); }
+  40% { transform: translate(-31.1px, -4.7px); }
+  45% { transform: translate(-23.5px, -4.0px); }
+  50% { transform: translate(-17.4px, -3.2px); }
+  55% { transform: translate(-12.5px, -2.5px); }
+  60% { transform: translate(-8.7px, -1.8px); }
+  65% { transform: translate(-5.8px, -1.2px); }
+  70% { transform: translate(-3.6px, -0.8px); }
+  75% { transform: translate(-2.1px, -0.5px); }
+  80% { transform: translate(-1.1px, -0.2px); }
+  85% { transform: translate(-0.4px, -0.1px); }
+  90% { transform: translate(-0.1px, -0.0px); }
+  95% { transform: translate(-0.0px, -0.0px); }
+  100% { transform: translate(0.0px, 0.0px); }
+}
+@keyframes surgir { from { opacity: 0.2; transform: translateY(7px); } to { opacity: 1; transform: none; } }
+
+/* ---------- Demonstração ---------- */
+.lfb2 .exemplo .container{ border-top: 1px solid var(--linha); padding-top: var(--secao); }
+.lfb2 .exemplo{ padding-top: 0; scroll-margin-top: -22px; }
+.lfb2 .exemplo-grade{ display: grid; gap: 28px; }
+.lfb2 .exemplo-intro{ display: grid; gap: 18px; }
+.lfb2 .exemplo-intro .rotulo{ margin-bottom: 2px; }
+.lfb2 .exemplo-intro .pilulas{ margin-top: 10px; gap: 8px; }
+.lfb2 .exemplo-intro .pilula{ padding: 0 15px; }
+.lfb2 .exemplo-situacao, .lfb2 .ficha-pilha{ display: grid; }
+.lfb2 .exemplo-situacao > *, .lfb2 .ficha-pilha > *{ grid-area: 1 / 1; min-width: 0; }
+/* Os três cenários ocupam a mesma célula: o espaço fica reservado e a troca não desloca a página. */
+.js .lfb2 .ficha-pilha > [hidden]{ display: block !important; visibility: hidden; }
+.js .lfb2 .exemplo-situacao > [hidden]{ display: grid !important; visibility: hidden; }
+.lfb2 .situacao{ display: grid; gap: 10px; align-content: start; }
+.lfb2 .situacao-arte{ display: block; width: 140px; height: auto; aspect-ratio: 1; object-fit: contain; margin-left: -16px; }
+@media (min-width: 560px) {
+  .lfb2 .situacao{ grid-template-columns: clamp(150px, 17vw, 220px) minmax(0, 1fr); gap: 20px; align-items: center; }
+  .lfb2 .situacao-arte{ width: 100%; margin-left: -8px; }
+}
+.lfb2 .situacao h3{ font-size: clamp(1.375rem, 1.1rem + 1vw, 1.75rem); line-height: 1.2; letter-spacing: -0.03em; font-weight: 700; }
+.lfb2 .situacao h3 span{ display: block; }
+.lfb2 .situacao p{ margin-top: 14px; color: var(--apoio); max-width: 31em; }
+.lfb2 .ficha{
+  background: var(--superficie); border: 1px solid var(--linha); border-radius: 24px;
+  padding: clamp(24px, 3.4vw, 40px);
+}
+.lfb2 .ficha .rotulo{ margin-bottom: 10px; }
+.lfb2 .ficha dl{ margin: 0; }
+.lfb2 .ficha .campo{
+  display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 4px 24px;
+  padding: 18px 0; border-bottom: 1px solid var(--linha);
+}
+.lfb2 .ficha dt{ color: var(--apoio); }
+.lfb2 .ficha dd{ margin: 0; }
+.lfb2 .ficha .campo-acao{ padding-block: 22px; }
+.lfb2 .ficha .campo-acao dt{ color: var(--ouro); font-weight: 700; }
+.lfb2 .ficha .campo-acao dd{ font-weight: 700; font-size: 1.0625em; }
+.lfb2 .ficha .mensagem{ margin-top: 30px; }
+.lfb2 .ficha blockquote{ margin: 0; font-size: 1.125em; line-height: 1.5; font-weight: 500; }
+@media (max-width: 520px) { .lfb2 .ficha .campo{ grid-template-columns: 1fr; } }
+@media (min-width: 960px) {
+  .lfb2 .exemplo-grade{
+    grid-template-columns: minmax(0, 48fr) minmax(0, 52fr); column-gap: clamp(32px, 4.5vw, 64px); row-gap: 32px;
+    grid-template-areas: "intro ficha" "situacao ficha" "acao ficha"; grid-template-rows: auto auto 1fr;
+  }
+  .lfb2 .exemplo-intro{ grid-area: intro; }
+  .lfb2 .exemplo-situacao{ grid-area: situacao; }
+  .lfb2 .exemplo-ficha{ grid-area: ficha; align-self: start; }
+  .lfb2 .exemplo-acao{ grid-area: acao; align-self: start; }
+}
+
+/* ---------- Frentes e dúvidas (expansíveis) ---------- */
+.lfb2 .lista-expansivel{ border-top: 1px solid var(--linha); }
+.lfb2 .lista-expansivel details{ border-bottom: 1px solid var(--linha); }
+.lfb2 .lista-expansivel summary{ list-style: none; cursor: pointer; }
+.lfb2 .lista-expansivel summary::-webkit-details-marker{ display: none; }
+.lfb2 .sinal{
+  position: relative; width: 44px; height: 44px; flex: none; justify-self: end;
+  border: 1px solid var(--apoio); border-radius: 50%;
+  transition: border-color var(--t), background-color var(--t), color var(--t);
+}
+.lfb2 .sinal::before, .lfb2 .sinal::after{
+  content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 2px; margin: -1px 0 0 -7px;
+  background: currentColor; transition: transform var(--t);
+}
+.lfb2 .sinal::after{ transform: rotate(90deg); }
+.lfb2 details[open] > summary .sinal{ background: var(--ouro); border-color: var(--ouro); color: var(--carvao); }
+.lfb2 details[open] > summary .sinal::after{ transform: rotate(0deg); }
+.lfb2 summary:hover .sinal{ border-color: var(--ouro); }
+
+.lfb2 .frente summary{
+  display: grid; grid-template-columns: 56px minmax(0, 1fr) 44px; column-gap: 12px; row-gap: 2px; align-items: center;
+  grid-template-areas: "icone num sinal" "icone titulo sinal";
+  padding: 18px 0; min-height: 84px;
+}
+.lfb2 .frente-icone{ grid-area: icone; display: block; width: 56px; height: auto; aspect-ratio: 1; object-fit: contain; }
+.lfb2 .frente-num{ grid-area: num; align-self: end; color: var(--ouro); font-weight: 700; font-size: 0.8125rem; letter-spacing: 0.08em; font-variant-numeric: tabular-nums; }
+.lfb2 .frente h3{ grid-area: titulo; align-self: start; font-size: clamp(1.25rem, 0.95rem + 1.5vw, 2rem); line-height: 1.15; letter-spacing: -0.035em; font-weight: 600; }
+.lfb2 .frente .sinal{ grid-area: sinal; }
+.lfb2 .frente summary:hover .frente-icone, .lfb2 .frente[open] .frente-icone{ transform: translateY(-3px); }
+.lfb2 .frente-corpo{ display: grid; gap: 22px; padding: 2px 0 32px; }
+.lfb2 .frente-corpo > p{ color: var(--apoio); max-width: 36em; }
+.lfb2 .entrega{ border-left: 2px solid var(--ouro); padding-left: 18px; font-weight: 600; color: var(--texto); max-width: 30em; }
+.lfb2 .frente-corpo .link-texto{ margin-top: 10px; color: var(--ouro); }
+@media (min-width: 900px) {
+  .lfb2 .frente summary{ grid-template-columns: 48px 68px minmax(0, 1fr) 44px; column-gap: 16px; grid-template-areas: "num icone titulo sinal"; padding: 22px 0; }
+  .lfb2 .frente-icone{ width: 68px; }
+  .lfb2 .frente-num, .lfb2 .frente h3{ align-self: center; }
+  .lfb2 .frente-num{ font-size: 0.875rem; }
+  .lfb2 .frente-corpo{ grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr); gap: 64px; padding: 6px 60px 44px 148px; }
+}
+
+.lfb2 .duvidas-grade{ display: grid; gap: 32px; }
+.lfb2 .duvida summary{
+  display: grid; grid-template-columns: minmax(0, 1fr) 44px; align-items: center; gap: 16px;
+  padding: 16px 0; min-height: 76px; font-weight: 600; font-size: 1.0625em; line-height: 1.3; letter-spacing: -0.015em;
+}
+.lfb2 .duvida p{ color: var(--apoio); max-width: 38em; padding: 0 60px 26px 0; }
+@media (min-width: 900px) {
+  .lfb2 .duvidas-grade{ grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.5fr); gap: 64px; align-items: start; }
+}
+
+/* ---------- Método ---------- */
+.lfb2 .etapas{ list-style: none; margin: 0; padding: 0; position: relative; display: grid; gap: 30px; }
+.lfb2 .etapas li{ position: relative; display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 16px; align-items: start; }
+.lfb2 .etapas li:not(:last-child)::after{ content: ""; position: absolute; left: 31px; top: 70px; bottom: -26px; width: 1px; background: var(--linha); }
+.lfb2 .etapa-icone{ display: block; width: 64px; height: auto; aspect-ratio: 1; object-fit: contain; }
+.lfb2 .etapas li:hover .etapa-icone{ transform: translateY(-3px); }
+.lfb2 .etapa-corpo{ padding-top: 6px; }
+.lfb2 .etapa-num{ display: block; color: var(--ouro); font-weight: 700; font-size: 0.875rem; letter-spacing: 0.08em; font-variant-numeric: tabular-nums; }
+.lfb2 .etapas h3{ font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem); letter-spacing: -0.03em; font-weight: 700; margin: 6px 0 10px; }
+.lfb2 .etapas p{ color: var(--apoio); max-width: 30em; }
+@media (min-width: 900px) {
+  .lfb2 .etapas{ --icone: clamp(84px, 8.5vw, 108px); grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px; }
+  .lfb2 .etapas::before{ content: ""; position: absolute; left: 0; right: 0; top: calc(var(--icone) + 22px); height: 1px; background: var(--linha); }
+  .lfb2 .etapas li{ display: block; }
+  .lfb2 .etapas li:not(:last-child)::after{ content: none; }
+  .lfb2 .etapa-icone{ width: var(--icone); margin: 0 0 18px -14px; }
+  .lfb2 .etapa-corpo{ position: relative; padding-top: 34px; }
+  .lfb2 .etapa-corpo::before{
+    content: ""; position: absolute; left: 0; top: 0; width: 9px; height: 9px; border-radius: 50%;
+    background: var(--ouro); box-shadow: 0 0 0 6px var(--carvao);
+  }
+}
+.lfb2 .virada{
+  margin-top: clamp(56px, 8vw, 104px); max-width: 24em;
+  font-size: clamp(1.5rem, 1rem + 2.3vw, 2.75rem); line-height: 1.2; letter-spacing: -0.035em; font-weight: 600;
+}
+.lfb2 .virada .antes{ color: var(--apoio); }
+.lfb2 .virada .depois{ color: var(--ouro); }
+
+/* ---------- Sobre ---------- */
+.lfb2 .sobre-grade{ display: grid; gap: 32px; align-items: center; }
+.lfb2 .sobre-historia .rotulo{ margin-bottom: 20px; }
+.lfb2 .sobre-texto{ display: grid; gap: 18px; margin-top: clamp(22px, 3vw, 32px); color: var(--apoio); }
+.lfb2 .sobre-texto p{ max-width: 34em; }
+.lfb2 .sobre-cena{ display: block; width: 100%; max-width: 560px; height: auto; justify-self: center; }
+@media (min-width: 960px) {
+  .lfb2 .sobre-grade{ grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr); gap: clamp(32px, 4vw, 56px); }
+  .lfb2 .sobre-cena{ max-width: 640px; justify-self: end; }
+}
+.lfb2 .proposito{
+  display: grid; gap: 22px; margin-top: clamp(44px, 6vw, 80px); padding-top: clamp(32px, 4.5vw, 56px);
+  border-top: 1px solid var(--linha);
+}
+.lfb2 .proposito h3{ font-size: clamp(1.75rem, 1.2rem + 2.4vw, 3rem); line-height: 1.1; letter-spacing: -0.04em; font-weight: 700; max-width: 12em; }
+.lfb2 .proposito p{ color: var(--apoio); max-width: 34em; }
+@media (min-width: 768px) {
+  .lfb2 .proposito{ grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: end; }
+}
+
+/* ---------- Conversa ---------- */
+.lfb2 .contato{ padding-top: clamp(24px, 4vw, 56px); }
+.lfb2 .faixa{
+  position: relative; overflow: hidden; text-align: center;
+  background: var(--champanhe); color: var(--carvao); border-radius: 28px;
+  padding: clamp(44px, 7vw, 92px) clamp(20px, 5vw, 72px);
+}
+.lfb2 .faixa-elipse{
+  position: absolute; left: 5%; right: 5%; top: -10%; bottom: -10%;
+  border: 1px solid var(--bronze); border-radius: 50%; transform: rotate(-9deg); opacity: 0.45; pointer-events: none;
+}
+@media (max-width: 767px) { .lfb2 .faixa-elipse{ left: -45%; right: -45%; top: 16%; bottom: 16%; transform: rotate(-16deg); } }
+.lfb2 .faixa > :not(.faixa-elipse){ position: relative; }
+.lfb2 .faixa h2{ max-width: 20em; margin-inline: auto; }
+.lfb2 .faixa-apoio{ margin: 18px auto 0; max-width: 38em; font-weight: 500; }
+.lfb2 .faixa .pilulas{ justify-content: center; margin-top: 30px; }
+.lfb2 .faixa .pilula{ border-color: var(--carvao); color: var(--carvao); }
+.lfb2 .faixa .pilula:hover{ background: rgba(22, 22, 22, 0.08); }
+.lfb2 .faixa .pilula[aria-pressed="true"]{ background: var(--carvao); border-color: var(--carvao); color: var(--texto); }
+.lfb2 .faixa .botao-escuro{ margin-top: 30px; }
+.lfb2 .faixa-nota{ margin-top: 18px; font-size: 0.875rem; font-weight: 500; }
+.lfb2 .faixa-email{ margin-top: 12px; font-size: 0.9375rem; }
+.lfb2 .faixa-email a{ display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.lfb2 .faixa :focus-visible{ outline-color: var(--carvao); }
+.lfb2 .faixa-arte{ display: none; }
+@media (min-width: 960px) {
+  .lfb2 .faixa{ display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: clamp(24px, 4vw, 64px); text-align: left; }
+  .lfb2 .faixa h2, .lfb2 .faixa-apoio{ margin-inline: 0; }
+  .lfb2 .faixa .pilulas{ justify-content: flex-start; }
+  .lfb2 .faixa-arte{ display: block; width: clamp(130px, 15vw, 180px); height: auto; aspect-ratio: 1; object-fit: contain; }
+}
+
+/* ---------- Rodapé ---------- */
+.lfb2 .rodape{ padding-block: clamp(40px, 6vw, 72px) 36px; }
+.lfb2 .rodape-grade{ display: grid; gap: 28px; }
+.lfb2 .rodape-marca p{ margin-top: 12px; color: var(--apoio); max-width: 22em; }
+.lfb2 .rodape ul{ list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 32px; }
+.lfb2 .rodape ul a{ display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; transition: color var(--t); }
+.lfb2 .rodape ul a:hover{ color: var(--ouro); }
+.lfb2 .rodape-base{ margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--linha); color: var(--apoio); font-size: 0.875rem; }
+@media (min-width: 768px) {
+  .lfb2 .rodape-grade{ grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lfb2 *, .lfb2 *::before, .lfb2 *::after{ animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+.lfb2{min-height:auto;overflow-x:clip}
+.lfb2 h1,.lfb2 h2,.lfb2 h3{background:none!important;-webkit-text-fill-color:currentColor!important;font-family:var(--fonte)!important}
+.lfb2 h2{color:var(--texto)!important}
+.lfb2 .faixa h2{color:#161616!important}
+.lfb2 section{border:0}
+.lfb2 .lider{display:flex;align-items:center;gap:12px;margin-top:26px;color:var(--apoio);font-size:14px}
+.lfb2 .lider img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:center 18%;border:1.5px solid var(--ouro)}
+.lfb2 .lider b{display:block;color:var(--texto);font-weight:600}
+.lfb2 .projeto{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:28px;padding:18px 20px;border:1px solid var(--linha);border-radius:16px;background:var(--superficie)}
+.lfb2 .projeto img{height:34px;width:auto;border-radius:6px}
+.lfb2 .projeto p{margin:0;color:var(--apoio);font-size:14.5px;line-height:1.55}
+.lfb2 .projeto b{color:var(--texto)}
 </style>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="/fonts/manrope-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* ── sistema visual unificado (dez/2026) ── */
 :root{--cinza:#9A9DAC;--verde-btn:#1F7A50;--ouro-lfb:#C9A961}
@@ -931,8 +1277,66 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
   .rv{opacity:1!important;transform:none!important}
 }
 </style>
+<style id="mov">
+/* ── mov: botões ── */
+html body :is(.btn,.h-cta,.nb-cta a,.calc-card a,.cm-cta,.lfb2 .botao,.novo-cmv){position:relative;overflow:hidden;isolation:isolate;transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s,filter .22s,border-color .22s,background-color .22s}
+html body :is(.btn-primary,.btn-zap,.h-cta,.lfb2 .botao)::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.28) 48%,transparent 66%);transform:translateX(-120%);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+html body :is(.btn-primary,.btn-zap,.h-cta,.lfb2 .botao):hover::after{transform:translateX(120%)}
+html body :is(.btn,.h-cta,.lfb2 .botao):active{transform:translateY(0) scale(.97)!important;transition-duration:.08s}
+html body :is(a,button,summary,[role=button]):focus-visible{outline:2px solid #8FA0FF;outline-offset:3px;border-radius:10px}
+html body .lfb2 :is(a,button,summary):focus-visible{outline-color:#E4CE99}
+html body .h-cta:hover{border-color:#6470F0;background:rgba(100,112,240,.12);transform:translateY(-1px)}
+html body .btn-ghost:hover{background:rgba(255,255,255,.04);transform:translateY(-1px)}
+/* seta "→" que anda no hover */
+html body .mv-seta{display:inline-block;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+html body a:hover>.mv-seta,html body a:hover .mv-seta{transform:translateX(4px)}
+
+/* ── mov: cards com luz que segue o cursor ── */
+html body :is(.outras-g a,.tres li,.lm-serv li,.serv,.nb-card,.cm-step,.cases .case,.mk-case){position:relative}
+html body :is(.outras-g a,.tres li,.lm-serv li){transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s,background-color .3s}
+html body .mv-luz::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(100,112,240,.16),transparent 45%)}
+html body .mv-luz:hover::before{opacity:1}
+html body .outras-g a:hover,html body .tres li:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+html body .outras-g a i{transition:letter-spacing .25s,color .25s}
+html body .outras-g a:hover i{letter-spacing:.02em}
+
+/* ── mov: entrada ao rolar (só com JS ligado) ── */
+html.mv-js .mv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1);transition-delay:var(--mvd,0s)}
+html.mv-js .mv.mv-in{opacity:1;transform:none}
+html.mv-js .mv-img{opacity:0;transform:scale(1.04);filter:blur(6px);transition:opacity 1s ease,transform 1.2s cubic-bezier(.16,1,.3,1),filter 1s ease}
+html.mv-js .mv-img.mv-in{opacity:1;transform:none;filter:none}
+/* traço que cresce sob os títulos de seção */
+html body .mv-h2{position:relative}
+html body .eyebrow.mv-in::before{animation:mv-pulso 2.4s ease-in-out 1}
+@keyframes mv-pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.6)}}
+
+/* ── mov: barra de leitura e cabeçalho que encolhe ── */
+#mv-barra{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);z-index:999;pointer-events:none;background:linear-gradient(90deg,#6470F0,#B07CE8)}
+html.pg-lfb #mv-barra{background:linear-gradient(90deg,#8B6E36,#E4CE99)}
+html.pg-cmv #mv-barra{background:linear-gradient(90deg,#6B2FA0,#C9A6F0)}
+html body header{transition:box-shadow .3s,background-color .3s}
+html body header.mv-rolou{box-shadow:0 10px 30px rgba(0,0,0,.35)}
+
+/* ── mov: ícones das seções ── */
+html body .mv-ic{display:block;width:64px;height:64px;object-fit:contain;margin:-6px 0 10px -6px;transition:transform .5s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+html body :is(.tres li,.lm-serv li):hover .mv-ic{transform:translateY(-4px) rotate(-4deg) scale(1.06)}
+html body .tres li .mv-ic{position:absolute;top:18px;right:16px;margin:0;width:58px;height:58px}
+html body .lm-serv li{display:grid;grid-template-columns:60px 1fr;column-gap:16px;align-items:start}
+html body .lm-serv li .mv-ic{grid-row:span 2;width:60px;height:60px;margin:0}
+html body .outras-g a .mv-ic{position:absolute;right:16px;top:14px;width:52px;height:52px;margin:0;opacity:.95}
+html body .outras-g a:hover .mv-ic{transform:translateY(-3px) rotate(-5deg)}
+html body .outras-g a .mv-ic-tile{border-radius:14px;background:#F5F1EE;padding:4px;filter:none;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+@media (max-width:560px){html body .outras-g a .mv-ic{width:44px;height:44px}}
+
+@media (prefers-reduced-motion:reduce){
+  html.mv-js .mv,html.mv-js .mv-img{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
+  html body :is(.btn-primary,.btn-zap,.h-cta,.lfb2 .botao)::after{display:none}
+  #mv-barra{display:none}
+  html body *{scroll-behavior:auto!important}
+}
+</style>
 </head>
-<body class="lfb">
+<body>
 <header><div class="wrap">
     <a class="lk lk-lfb" href="/locus-for-business" aria-label="Locus for Business"><img src="/img/lfb-wordmark.webp" alt="" width="358" height="96"><i aria-hidden="true"></i><span>for business</span></a>
     <nav class="h-nav lnav" aria-label="Navegação principal">
@@ -946,116 +1350,299 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
     </nav>
   </div>
 </header>
-<main id="conteudo">
+<div class="lfb2" id="conteudo">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="ic-ok" viewBox="0 0 16 16"><path d="M3 8.6l3.1 3.1L13 4.8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
 
-<section class="ar-hero lf-hero">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">Locus For Business</span>
-      <h1>Organize suas vendas, processos e indicadores.</h1>
-      <p class="ar-lead">Consultoria da Locus para empresas fora do delivery: diagnóstico com dado, plano de ação e acompanhamento junto do seu time.</p>
-      <div class="ar-ctas">
-        <a class="btn btn-ouro" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa%20com%20a%20Locus%20for%20Business." target="_blank" rel="noopener" data-evento="whatsapp_lfb">Falar com a Locus For Business</a>
-        <a class="btn btn-ghost" href="#como-funciona">Como funciona</a>
+
+  <section class="abertura" id="inicio">
+    <div class="container abertura-grade">
+      <div>
+        <p class="rotulo">Locus for Business · Estruturação comercial</p>
+        <h1><span>A proposta</span> <span>foi enviada.</span> <span class="ouro">E agora?</span></h1>
+        <p class="apoio">A Locus for Business organiza seu processo de vendas e treina sua equipe para que cada negociação tenha um responsável, uma data de retorno e um próximo passo.</p>
+        <div class="abertura-acoes">
+          <a class="botao botao-ouro" href="#contato">Falar sobre meu comercial</a>
+          <a class="link-texto" href="#exemplo">Ver um exemplo</a>
+        </div>
+        <p class="lider"><img src="/img/cf2c6eb36c.webp" alt="" width="44" height="44"><span><b>Gabriel Oliveira</b>À frente da Locus for Business</span></p>
       </div>
-      <p class="lf-lider-mob"><img src="/img/cf2c6eb36c.webp" alt="" width="40" height="40"><span><b>Gabriel Oliveira</b> À frente da Locus For Business</span></p>
-    </div>
-    <figure class="lf-lider">
-      <img src="/img/cf2c6eb36c.webp" alt="Gabriel Oliveira, à frente da Locus For Business" width="440" height="550" decoding="async" fetchpriority="high">
-      <figcaption><b>Gabriel Oliveira</b><span>À frente da Locus For Business</span></figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="ar-sec" id="exemplo">
-  <div class="wrap">
-    <span class="eyebrow">Cliente</span>
-    <h2>CIT Tecnologia: estruturação comercial</h2>
-    <div class="lf-cit lf-cit-so">
-      <div class="lf-cit-txt">
-        <div class="lf-cit-logo"><img src="/img/clientes/cit-logo-p.webp" srcset="/img/clientes/cit-logo-p.webp 450w, /img/clientes/cit-logo.webp 900w" sizes="240px" alt="CIT Tecnologia" width="450" height="180" loading="lazy" decoding="async"></div>
-        <p><b>Desafio:</b> organizar o comercial a partir do que já existia: contatos, propostas, vendas e o CRM.</p>
-        <p><b>O que foi feito:</b> raio-X comercial, operação piloto do novo processo e estruturação do que funcionou para virar rotina do time.</p>
+      <div class="orbita">
+        <svg class="orbita-desenho" viewBox="0 0 600 560" aria-hidden="true" focusable="false">
+          <g class="arcos-reserva">
+            <ellipse class="orbita-linha" cx="300" cy="270" rx="205" ry="96" transform="rotate(42 300 270)"/>
+            <ellipse class="orbita-linha" cx="300" cy="270" rx="205" ry="96" transform="rotate(-48 300 270)"/>
+          </g>
+          <ellipse class="orbita-linha" cx="300" cy="274" rx="290" ry="118" transform="rotate(-21 300 274)"/>
+          <circle class="orbita-ponto" cx="80.8" cy="417.5" r="3"/>
+          <circle class="orbita-ponto" cx="456.7" cy="327.5" r="3"/>
+          <circle class="orbita-corredor" cx="510.3" cy="128.2" r="5"/>
+          <svg x="105" y="75" width="390" height="390" viewBox="145 178 950 950"><use href="#img-emblema"/></svg>
+        </svg>
+        <ul class="orbita-palavras">
+          <li class="p-processos"><a href="#metodo">Processos</a></li>
+          <li class="p-comercial"><a href="#exemplo">Comercial</a></li>
+          <li class="p-crescimento"><a href="#solucoes">Crescimento</a></li>
+        </ul>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="ar-sec" id="como-funciona">
-  <div class="wrap">
-    <span class="eyebrow">Como funciona</span>
-    <h2>Três etapas, cada uma com uma entrega</h2>
-    <ol class="lf-trilha">
-      <li><i>1</i><h3>Diagnóstico</h3><p class="rec">Você recebe</p><ul><li>Raio-X de vendas, processos e indicadores</li><li>Mapa dos gargalos em ordem de prioridade</li></ul></li>
-      <li><i>2</i><h3>Plano de ação</h3><p class="rec">Você recebe</p><ul><li>Plano com responsáveis e prazos</li><li>Funil, processos e indicadores desenhados</li></ul></li>
-      <li><i>3</i><h3>Acompanhamento</h3><p class="rec">Você recebe</p><ul><li>Painel de indicadores e leitura toda semana</li><li>Ajustes junto do time até a rotina rodar</li></ul></li>
-    </ol>
-  </div>
-</section>
+  <section class="secao exemplo" id="exemplo">
+    <div class="container">
+      <div class="exemplo-grade">
+        <div class="exemplo-intro">
+          <p class="rotulo">Na prática</p>
+          <h2>Onde a venda <span class="ouro">costuma parar?</span></h2>
+          <p class="apoio">Escolha uma situação e veja como organizar o próximo passo.</p>
+          <div class="pilulas" role="group" aria-label="Situação de venda">
+            <button class="pilula" type="button" aria-pressed="false" aria-controls="exemplo-ficha" data-caso="primeiro-contato"><svg class="ok" width="14" height="14" aria-hidden="true" focusable="false"><use href="#ic-ok"/></svg>Primeiro contato</button>
+            <button class="pilula" type="button" aria-pressed="true" aria-controls="exemplo-ficha" data-caso="proposta-enviada"><svg class="ok" width="14" height="14" aria-hidden="true" focusable="false"><use href="#ic-ok"/></svg>Proposta enviada</button>
+            <button class="pilula" type="button" aria-pressed="false" aria-controls="exemplo-ficha" data-caso="venda-fechada"><svg class="ok" width="14" height="14" aria-hidden="true" focusable="false"><use href="#ic-ok"/></svg>Venda fechada</button>
+          </div>
+          <p class="so-leitor" role="status" id="exemplo-status"></p>
+        </div>
 
-<section class="ar-sec" id="entregas">
-  <div class="wrap">
-    <span class="eyebrow">O que a consultoria cobre</span>
-    <h2>Estrutura que continua rodando depois que a consultoria sai</h2>
-    <ul class="lf-ent">
-      <li><i>01</i><div><b>Comercial com processo</b><span>Funil, script, cadência, CRM e metas que sobrevivem à saída de um vendedor.</span></div></li>
-      <li><i>02</i><div><b>Indicadores na mesa</b><span>Árvore de indicadores, painel e um ritual de leitura toda semana.</span></div></li>
-      <li><i>03</i><div><b>Processos sem gargalo</b><span>Mapeamento, procedimentos escritos e automação dos pontos que custam margem.</span></div></li>
-      <li><i>04</i><div><b>Crescimento com critério</b><span>Canais de aquisição, CAC e LTV, testes com hipótese e critério de corte.</span></div></li>
-      <li><i>05</i><div><b>Cliente que fica</b><span>Jornada, retenção, churn e NPS tratados como receita, não como suporte.</span></div></li>
-      <li><i>06</i><div><b>Mensagem antes da mídia</b><span>Posicionamento, oferta e mensagem definidos antes de qualquer verba em anúncio.</span></div></li>
-    </ul>
-  </div>
-</section>
+        <div class="exemplo-situacao">
+          <div class="situacao" data-painel="primeiro-contato" hidden>
+            <img class="situacao-arte" src="/img/lfb/01-primeiro-contato.webp" alt="" width="627" height="627" decoding="async">
+            <div>
+              <h3><span>O pedido de orçamento chegou.</span> <span>Quem responde?</span></h3>
+              <p>A mensagem entrou pelo WhatsApp. Duas pessoas leram e cada uma achou que a outra responderia.</p>
+            </div>
+          </div>
+          <div class="situacao" data-painel="proposta-enviada">
+            <img class="situacao-arte" src="/img/lfb/02-proposta-enviada.webp" alt="" width="627" height="627" decoding="async">
+            <div>
+              <h3><span>A proposta saiu.</span> <span>O retorno ficou com quem?</span></h3>
+              <p>O vendedor enviou o orçamento na terça. Na reunião de sexta, ninguém sabe se o cliente teve dúvidas ou já tomou uma decisão.</p>
+            </div>
+          </div>
+          <div class="situacao" data-painel="venda-fechada" hidden>
+            <img class="situacao-arte" src="/img/lfb/03-venda-fechada.webp" alt="" width="627" height="627" decoding="async">
+            <div>
+              <h3><span>O cliente fechou.</span> <span>A equipe sabe o que foi combinado?</span></h3>
+              <p>O cliente já explicou a urgência ao vendedor. Na primeira conversa com a equipe de entrega, precisa contar tudo de novo.</p>
+            </div>
+          </div>
+        </div>
 
-<section class="ar-sec" id="para-quem">
-  <div class="wrap">
-    <span class="eyebrow">Para quem é</span>
-    <h2>Empresas que já vendem, mas ainda dependem do dono</h2>
-    <ul class="lf-pq">
-      <li><b>5 a 80</b><span>colaboradores</span></li>
-      <li><b>R$ 50 mil a 1 mi</b><span>de faturamento por mês</span></li>
-      <li><b>1 a 3</b><span>pessoas no comercial</span></li>
-      <li><b>Sem rotina</b><span>de leitura dos indicadores toda semana</span></li>
-    </ul>
-    <p class="lf-nota">Não atendemos quem está começando do zero nem grandes corporações.</p>
-  </div>
-</section>
+        <div class="exemplo-ficha ficha" id="exemplo-ficha">
+          <p class="rotulo">Exemplo ilustrativo</p>
 
-<section class="ar-sec">
-  <div class="wrap">
-    <span class="eyebrow">Como a gente trabalha</span>
-    <h2>Método acima de achismo</h2>
-    <p class="ar-p">O símbolo da Locus são dois laços que se cruzam: o primeiro é a estrutura, o segundo é a escala. O ponto em que eles se encontram é onde a estrutura vira crescimento, e o ciclo não fecha: otimizar vira rotina.</p>
-    <div class="lf-val">
-      <span>Método acima de achismo</span><span>Número antes de opinião</span><span>Execução junto, não de fora</span><span>Clareza radical</span><span>O ciclo não fecha</span>
+          <div class="ficha-pilha">
+          <div data-painel="primeiro-contato" hidden>
+            <dl>
+              <div class="campo"><dt>Responsável</dt><dd>Pessoa de plantão no atendimento</dd></div>
+              <div class="campo campo-acao"><dt>Próxima ação</dt><dd>Confirmar o que o cliente precisa e combinar o envio do orçamento.</dd></div>
+              <div class="campo"><dt>Quando</dt><dd>Hoje, até as 11h</dd></div>
+              <div class="campo"><dt>O que acompanhar</dt><dd>Tempo entre a chegada da mensagem e a primeira resposta.</dd></div>
+            </dl>
+            <div class="mensagem">
+              <p class="rotulo">Mensagem de exemplo</p>
+              <blockquote>“Oi, Ana! Recebi seu pedido de orçamento. Para quando você precisa da entrega?”</blockquote>
+            </div>
+          </div>
+
+          <div data-painel="proposta-enviada">
+            <dl>
+              <div class="campo"><dt>Responsável</dt><dd>Vendedor que enviou a proposta</dd></div>
+              <div class="campo campo-acao"><dt>Próxima ação</dt><dd>Combinar a próxima conversa com o cliente e registrar a data no funil de vendas.</dd></div>
+              <div class="campo"><dt>Quando</dt><dd>No envio da proposta</dd></div>
+              <div class="campo"><dt>O que acompanhar</dt><dd>Quantas propostas em aberto estão sem retorno agendado.</dd></div>
+            </dl>
+            <div class="mensagem">
+              <p class="rotulo">Mensagem de exemplo</p>
+              <blockquote>“Ana, acabei de enviar a proposta. Podemos conversar na quinta, às 10h, para revisar o prazo e as condições?”</blockquote>
+            </div>
+          </div>
+
+          <div data-painel="venda-fechada" hidden>
+            <dl>
+              <div class="campo"><dt>Responsável</dt><dd>Vendedor, até a equipe de entrega confirmar o recebimento</dd></div>
+              <div class="campo campo-acao"><dt>Próxima ação</dt><dd>Registrar escopo, prazo e contato do cliente. Apresentar quem vai acompanhar a entrega.</dd></div>
+              <div class="campo"><dt>Quando</dt><dd>Antes da primeira reunião de atendimento</dd></div>
+              <div class="campo"><dt>O que acompanhar</dt><dd>Quantas vendas chegam à equipe de entrega com informações faltando.</dd></div>
+            </dl>
+            <div class="mensagem">
+              <p class="rotulo">Mensagem de exemplo</p>
+              <blockquote>“Ana, a Júlia vai acompanhar sua entrega. Já passei a ela o prazo que combinamos e os itens da proposta. Podemos alinhar o início amanhã?”</blockquote>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div class="exemplo-acao">
+          <a class="botao botao-ouro" href="#contato" id="exemplo-acao">Quero resolver isso na minha empresa</a>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="lf-fim">
-  <div class="wrap">
-    <span class="eyebrow">Próximo passo</span>
-    <h2>Conte como está a sua empresa hoje</h2>
-    <p class="ar-p">A conversa começa pelo diagnóstico: o que já funciona, onde está o gargalo e o que medir primeiro.</p>
-    <div class="ar-ctas">
-      <a class="btn btn-ouro" href="https://wa.me/5582991477682?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20a%20minha%20empresa%20com%20a%20Locus%20for%20Business." target="_blank" rel="noopener" data-evento="whatsapp_lfb">Falar com a Locus For Business</a>
+  <section class="secao" id="solucoes">
+    <div class="container">
+      <div class="cabeca-secao">
+        <p class="rotulo">Frentes de atuação</p>
+        <h2>O que podemos estruturar com sua equipe</h2>
+        <p class="apoio">O ponto de partida depende de onde o trabalho trava. O projeto pode envolver uma ou mais destas frentes.</p>
+      </div>
+      <div class="lista-expansivel">
+        <details class="frente" data-frente="01" open>
+          <summary><span class="frente-num">01</span><img class="frente-icone" src="/img/lfb/05-funil.webp" alt="" width="627" height="627" loading="lazy" decoding="async"><h3>Estruturação comercial</h3><span class="sinal" aria-hidden="true"></span></summary>
+          <div class="frente-corpo">
+            <p>Do primeiro contato ao fechamento, definimos o que precisa acontecer para uma venda avançar. Organizamos as etapas, os critérios de decisão e os retornos no sistema de vendas que a equipe utiliza.</p>
+            <div>
+              <p class="entrega">Uma entrega possível é um funil de vendas com responsáveis e critérios para passar de etapa.</p>
+              <a class="link-texto link-seta" href="#contato" data-assunto="organizar-vendas" data-frente="01">Conversar sobre esta frente</a>
+            </div>
+          </div>
+        </details>
+        <details class="frente" data-frente="02">
+          <summary><span class="frente-num">02</span><img class="frente-icone" src="/img/lfb/06-integracao.webp" alt="" width="627" height="627" loading="lazy" decoding="async"><h3>Processos entre equipes</h3><span class="sinal" aria-hidden="true"></span></summary>
+          <div class="frente-corpo">
+            <p>Mapeamos como as informações passam do marketing para vendas e de vendas para quem atende o cliente. Combinamos o que registrar, quem recebe e como conferir se o trabalho seguiu adiante.</p>
+            <div>
+              <p class="entrega">Uma entrega possível é um roteiro de passagem do cliente do comercial para o pós-venda.</p>
+              <a class="link-texto link-seta" href="#contato" data-assunto="integrar-equipes" data-frente="02">Conversar sobre esta frente</a>
+            </div>
+          </div>
+        </details>
+        <details class="frente" data-frente="03">
+          <summary><span class="frente-num">03</span><img class="frente-icone" src="/img/lfb/07-lideranca.webp" alt="" width="627" height="627" loading="lazy" decoding="async"><h3>Treinamento e liderança</h3><span class="sinal" aria-hidden="true"></span></summary>
+          <div class="frente-corpo">
+            <p>Usamos situações da própria operação para praticar abordagens, discutir objeções e preparar os líderes para orientar o time nas reuniões de vendas.</p>
+            <div>
+              <p class="entrega">O projeto pode incluir um guia de abordagem e uma pauta de revisão das negociações.</p>
+              <a class="link-texto link-seta" href="#contato" data-assunto="treinar-o-time" data-frente="03">Conversar sobre esta frente</a>
+            </div>
+          </div>
+        </details>
+        <details class="frente" data-frente="04">
+          <summary><span class="frente-num">04</span><img class="frente-icone" src="/img/lfb/08-indicadores.webp" alt="" width="627" height="627" loading="lazy" decoding="async"><h3>Indicadores e crescimento</h3><span class="sinal" aria-hidden="true"></span></summary>
+          <div class="frente-corpo">
+            <p>Identificamos onde as oportunidades se perdem e escolhemos uma mudança para testar. Comparamos o que aconteceu antes e depois para decidir se vale manter, ajustar ou interromper a ação.</p>
+            <div>
+              <p class="entrega">O projeto pode incluir um painel de conversão por etapa e um plano de teste para um canal de aquisição.</p>
+              <a class="link-texto link-seta" href="#contato" data-assunto="acompanhar-resultados" data-frente="04">Conversar sobre esta frente</a>
+            </div>
+          </div>
+        </details>
+      </div>
     </div>
-    <p class="lf-mae">A Locus for Business é uma unidade da <a href="/">Locus Company</a>.</p>
-  </div>
-</section>
+  </section>
 
+  <section class="secao" id="metodo">
+    <div class="container">
+      <div class="cabeca-secao">
+        <p class="rotulo">Como trabalhamos</p>
+        <h2>Como uma mudança entra na rotina</h2>
+        <p class="apoio">Começamos acompanhando uma venda real com quem faz o trabalho. A partir daí, definimos juntos qual problema resolver primeiro.</p>
+      </div>
+      <ol class="etapas">
+        <li><img class="etapa-icone" src="/img/lfb/09-implementar.webp" alt="" width="627" height="627" loading="lazy" decoding="async"><div class="etapa-corpo"><span class="etapa-num">01</span><h3>Implementar</h3><p>Desenhamos a mudança com a equipe e colocamos a primeira versão em uso.</p></div></li>
+        <li><img class="etapa-icone" src="/img/lfb/10-validar.webp" alt="" width="627" height="627" loading="lazy" decoding="async"><div class="etapa-corpo"><span class="etapa-num">02</span><h3>Validar</h3><p>Conferimos em negociações reais se o combinado funciona e se todos sabem o que fazer.</p></div></li>
+        <li><img class="etapa-icone" src="/img/lfb/11-analisar.webp" alt="" width="627" height="627" loading="lazy" decoding="async"><div class="etapa-corpo"><span class="etapa-num">03</span><h3>Analisar</h3><p>Comparamos os indicadores disponíveis e ouvimos quem executou cada etapa.</p></div></li>
+        <li><img class="etapa-icone" src="/img/lfb/12-realinhar.webp" alt="" width="627" height="627" loading="lazy" decoding="async"><div class="etapa-corpo"><span class="etapa-num">04</span><h3>Realinhar</h3><p>Ajustamos o processo, registramos o que funcionou e definimos a próxima prioridade.</p></div></li>
+      </ol>
+      <p class="virada">Na reunião de vendas, <span class="antes">“alguém falou com o cliente?”</span> dá lugar a <span class="depois">“o retorno está marcado para quinta. O que precisamos preparar?”</span></p>
+    </div>
+  </section>
+
+  <section class="secao" id="sobre">
+    <div class="container">
+      <div class="sobre-grade">
+        <div class="sobre-historia">
+          <p class="rotulo">Uma unidade da Locus Company</p>
+          <h2>A Locus começou no delivery.</h2>
+          <div class="sobre-texto">
+            <p>Na gestão de restaurantes, aprendemos a olhar o caminho inteiro de um pedido. Uma promoção pode trazer mais vendas e, ao mesmo tempo, apertar a margem ou sobrecarregar a equipe.</p>
+            <p>A Locus for Business leva esse olhar a empresas de diferentes segmentos. Acompanhamos o caminho da venda até a entrega para entender onde a informação se perde, quem precisa participar e o que vale mudar.</p>
+          </div>
+        </div>
+        <img class="sobre-cena" src="/img/lfb/13-jornada.webp" alt="Duas equipes conectadas pelo caminho de uma proposta" width="1536" height="1024" loading="lazy" decoding="async">
+      </div>
+      <div class="projeto"><img src="/img/clientes/cit-logo-p.webp" alt="CIT Tecnologia" width="85" height="34"><p><b>Projeto recente: CIT Tecnologia.</b> Raio-X comercial, operação piloto do novo processo e estruturação do que funcionou para virar rotina do time.</p></div>
+      <div class="proposito">
+        <h3>Transformar negócios e desenvolver pessoas.</h3>
+        <p>Por isso, quem executa participa da construção do processo. A liderança explica as decisões, a equipe testa o combinado e os problemas voltam à mesa com um responsável pela solução.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="duvidas">
+    <div class="container duvidas-grade">
+      <h2>Antes de começar</h2>
+      <div class="lista-expansivel">
+        <details class="duvida">
+          <summary>A Locus for Business atende só restaurantes?<span class="sinal" aria-hidden="true"></span></summary>
+          <p>Atendemos empresas de diferentes segmentos. O que elas têm em comum é a necessidade de organizar as vendas, a rotina da equipe ou a passagem do cliente de uma área para outra.</p>
+        </details>
+        <details class="duvida">
+          <summary>Preciso ter uma equipe comercial grande?<span class="sinal" aria-hidden="true"></span></summary>
+          <p>Se hoje as vendas passam por você e mais uma pessoa, já podemos conversar sobre como dividir responsabilidades e acompanhar os retornos. O tamanho do projeto depende da operação.</p>
+        </details>
+        <details class="duvida">
+          <summary>Já uso um CRM. Ainda faz sentido conversar?<span class="sinal" aria-hidden="true"></span></summary>
+          <p>Sim. Podemos avaliar como a equipe usa o sistema de gestão de clientes, quais informações registra e o que a liderança consegue decidir com esses dados.</p>
+        </details>
+        <details class="duvida">
+          <summary>Vocês ajudam a colocar as mudanças em prática?<span class="sinal" aria-hidden="true"></span></summary>
+          <p>O projeto pode incluir implantação, treinamento e acompanhamento. A proposta detalha o que fica com a Locus, o que fica com sua equipe e como vamos avaliar o trabalho.</p>
+        </details>
+        <details class="duvida">
+          <summary>E se eu precisar de marketing ou gestão de delivery?<span class="sinal" aria-hidden="true"></span></summary>
+          <p>A Locus Company tem equipes dedicadas a essas áreas. Conte o que você precisa na primeira conversa para identificarmos a frente mais adequada.</p>
+        </details>
+        <details class="duvida">
+          <summary>Quanto custa e quanto tempo leva?<span class="sinal" aria-hidden="true"></span></summary>
+          <p>Primeiro entendemos o problema, as áreas envolvidas e o que a equipe já faz. Com essas informações, apresentamos uma proposta com entregas, prazo e investimento.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao contato" id="contato">
+    <div class="container">
+      <div class="faixa">
+        <span class="faixa-elipse" aria-hidden="true"></span>
+        <div class="faixa-conteudo">
+        <h2>O que hoje depende demais de você?</h2>
+        <p class="faixa-apoio">Escolha um assunto ou abra uma conversa com a equipe da Locus for Business.</p>
+        <div class="pilulas" role="group" aria-label="Assunto da conversa, opcional">
+          <button class="pilula" type="button" aria-pressed="false" data-assunto="organizar-vendas"><svg class="ok" width="14" height="14" aria-hidden="true" focusable="false"><use href="#ic-ok"/></svg>Organizar vendas</button>
+          <button class="pilula" type="button" aria-pressed="false" data-assunto="integrar-equipes"><svg class="ok" width="14" height="14" aria-hidden="true" focusable="false"><use href="#ic-ok"/></svg>Integrar equipes</button>
+          <button class="pilula" type="button" aria-pressed="false" data-assunto="treinar-o-time"><svg class="ok" width="14" height="14" aria-hidden="true" focusable="false"><use href="#ic-ok"/></svg>Treinar o time</button>
+          <button class="pilula" type="button" aria-pressed="false" data-assunto="acompanhar-resultados"><svg class="ok" width="14" height="14" aria-hidden="true" focusable="false"><use href="#ic-ok"/></svg>Acompanhar resultados</button>
+        </div>
+        <!-- Link estático: funciona sem JavaScript com a mensagem genérica. O script atualiza o destino conforme o assunto. -->
+        <a class="botao botao-escuro" id="whatsapp" data-canal="whatsapp" data-evento="whatsapp_lfb" href="https://wa.me/5582991477682?text=Ol%C3%A1%2C%20Locus!%20Conheci%20a%20Locus%20for%20Business%20pelo%20site.%20Quero%20conversar%20sobre%20a%20estrutura%20comercial%20da%20minha%20empresa." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+        <p class="faixa-nota">A mensagem abre pronta para você revisar antes de enviar.</p>
+        <p class="faixa-email">Se preferir, escreva para <a data-canal="email" data-mostrar href="mailto:locuscompanyltda@gmail.com">locuscompanyltda@gmail.com</a>.</p>
+        </div>
+        <img class="faixa-arte" src="/img/lfb/04-conversa.webp" alt="" width="627" height="627" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <image id="img-logo" width="1254" height="1254" href="/img/lfb/logo.webp"/>
+    <image id="img-emblema" width="1254" height="1254" href="/img/lfb/emblema.webp"/>
+  </defs>
+</svg>
+</div>
 <section class="outras" aria-label="Outras soluções da Locus">
   <div class="wrap">
     <p class="outras-t">Outras soluções da Locus</p>
     <div class="outras-g">
-      <a href="/" style="--c:#5B6FE0"><b>Locus Gestão</b><span>Gestão de delivery no iFood e no 99Food</span><i>Conhecer &rarr;</i></a>
-      <a href="/locus-marketing" style="--c:#8295FF"><b>Locus Marketing</b><span>Marketing gastronômico: foto, vídeo, redes e tráfego</span><i>Conhecer &rarr;</i></a>
-      <a href="/calculadora-cmv" style="--c:#B07CE8"><b>Calculadora de CMV</b><span>Por quanto vender cada copo de açaí no iFood · 7 dias grátis</span><i>Conhecer &rarr;</i></a>
+      <a href="/" style="--c:#5B6FE0"><img class="mv-ic" src="/img/ic/semanal.webp" alt="" width="52" height="52" loading="lazy" decoding="async"><b>Locus Gestão</b><span>Gestão de delivery no iFood e no 99Food</span><i>Conhecer &rarr;</i></a>
+      <a href="/locus-marketing" style="--c:#8295FF"><img class="mv-ic" src="/img/ic/foto.webp" alt="" width="52" height="52" loading="lazy" decoding="async"><b>Locus Marketing</b><span>Marketing gastronômico: foto, vídeo, redes e tráfego</span><i>Conhecer &rarr;</i></a>
+      <a href="/calculadora-cmv" style="--c:#B07CE8"><img class="mv-ic mv-ic-tile" src="/img/cmv/ic-ingredientes.webp" alt="" width="52" height="52" loading="lazy" decoding="async"><b>Calculadora de CMV</b><span>Por quanto vender cada copo de açaí no iFood · 7 dias grátis</span><i>Conhecer &rarr;</i></a>
     </div>
   </div>
 </section>
-</main>
 <footer>
   <div class="wrap">
     <a class="logo" href="/" aria-label="Locus — ir para a página inicial"><img src="/img/3f4b5d2a5b.webp" alt="Locus" width="358" height="96" loading="lazy" decoding="async"></a>
@@ -1069,5 +1656,197 @@ header{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
     </div>
   </div>
 </footer>
+<script>
+(function () {
+  'use strict';
+
+  /* =====================================================================
+     CONFIGURAÇÃO EDITÁVEL
+     Troque aqui os canais de contato e os textos da mensagem do WhatsApp.
+     Os mesmos valores aparecem nos links estáticos do HTML (usados quando
+     o JavaScript está desligado): procure por data-canal ao editar.
+     ===================================================================== */
+  var CONFIG = {
+    whatsapp: '5582991477682',                       // formato internacional, só dígitos
+    email: 'locuscompanyltda@gmail.com',
+    instagram: 'https://www.instagram.com/locuscompany_/',
+    mensagem: {
+      inicio: 'Olá, Locus! Conheci a Locus for Business pelo site.',
+      nenhum: 'Quero conversar sobre a estrutura comercial da minha empresa.',
+      assuntos: {
+        'organizar-vendas': 'Quero organizar as etapas de venda e os retornos aos clientes.',
+        'integrar-equipes': 'Quero melhorar a passagem de informações entre as equipes.',
+        'treinar-o-time': 'Quero preparar minha equipe para conduzir as negociações com mais autonomia.',
+        'acompanhar-resultados': 'Quero identificar onde perdemos oportunidades e quais indicadores acompanhar.'
+      }
+    },
+    exemplos: {
+      'primeiro-contato': { rotulo: 'Primeiro contato', assunto: 'organizar-vendas', extra: 'Minha dificuldade começa no primeiro atendimento.' },
+      'proposta-enviada': { rotulo: 'Proposta enviada', assunto: 'organizar-vendas', extra: 'Minha dificuldade é acompanhar as propostas enviadas.' },
+      'venda-fechada': { rotulo: 'Venda fechada', assunto: 'integrar-equipes', extra: 'Minha dificuldade está na passagem para o pós-venda.' }
+    }
+  };
+
+  /* =====================================================================
+     MEDIÇÃO (inativa)
+     Pontos de integração opcionais. Nada é enviado enquanto "ativa" for false.
+     Eventos: exemplo_selecionado, frente_aberta, assunto_selecionado, whatsapp_clicado.
+     Só trafegam chaves de opção e origem. Clique no WhatsApp não equivale a conversa ou venda.
+     Para ligar com uma ferramenta autorizada: MEDICAO.ativa = true e
+     MEDICAO.enviar = function (evento, dados) { ... }.
+     ===================================================================== */
+  var MEDICAO = { ativa: false, enviar: null };
+  function registrar(evento, dados) {
+    if (!MEDICAO.ativa || typeof MEDICAO.enviar !== 'function') return;
+    try { MEDICAO.enviar(evento, dados); } catch (erro) { /* a medição nunca interrompe a página */ }
+  }
+
+  var raiz = document.documentElement;
+  function todos(seletor, base) { return Array.prototype.slice.call((base || document).querySelectorAll(seletor)); }
+
+  /* ---------- Marcas: assinatura tipográfica se a imagem faltar ---------- */
+  [['img-logo', 'sem-logo'], ['img-emblema', 'sem-emblema']].forEach(function (par) {
+    var el = document.getElementById(par[0]);
+    var origem = el ? (el.getAttribute('href') || '') : '';
+    if (!origem) { raiz.classList.add(par[1]); return; }
+    var teste = new Image();
+    teste.onerror = function () { raiz.classList.add(par[1]); };
+    teste.src = origem;
+  });
+
+  /* ---------- Ilustrações: nenhuma imagem quebrada à vista ---------- */
+  function ocultarImagem(img) { img.style.visibility = 'hidden'; }
+  todos('img').forEach(function (img) {
+    if (img.complete && img.naturalWidth === 0 && img.getAttribute('loading') !== 'lazy') ocultarImagem(img);
+    img.addEventListener('error', function () { ocultarImagem(img); });
+  });
+
+  /* ---------- Canais ---------- */
+  todos('[data-canal="email"]').forEach(function (a) {
+    a.href = 'mailto:' + CONFIG.email;
+    if (a.hasAttribute('data-mostrar')) a.textContent = CONFIG.email;
+  });
+  todos('[data-canal="instagram"]').forEach(function (a) { a.href = CONFIG.instagram; });
+  
+
+  /* ---------- Assunto e mensagem do WhatsApp ---------- */
+  var estado = { assunto: null, extra: null, origem: 'contato' };
+  var linkWhatsApp = document.getElementById('whatsapp');
+  var pilulasAssunto = todos('.faixa [data-assunto]');
+
+  function montarMensagem() {
+    var m = CONFIG.mensagem;
+    var partes = [m.inicio, estado.assunto ? m.assuntos[estado.assunto] : m.nenhum];
+    if (estado.assunto && estado.extra) partes.push(estado.extra);
+    return partes.join(' ');
+  }
+  function atualizarContato() {
+    pilulasAssunto.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-assunto') === estado.assunto));
+    });
+    linkWhatsApp.href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(montarMensagem());
+  }
+  function definirAssunto(assunto, extra, origem) {
+    estado.assunto = assunto || null;
+    estado.extra = assunto ? (extra || null) : null;
+    estado.origem = origem;
+    atualizarContato();
+    registrar('assunto_selecionado', { assunto: estado.assunto || 'nenhum', origem: origem });
+  }
+  pilulasAssunto.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var chave = b.getAttribute('data-assunto');
+      // Troca manual descarta o contexto anterior; clicar na opção marcada desfaz a escolha.
+      definirAssunto(estado.assunto === chave ? null : chave, null, 'contato');
+    });
+  });
+  linkWhatsApp.addEventListener('click', function () {
+    registrar('whatsapp_clicado', { assunto: estado.assunto || 'nenhum', origem: estado.origem });
+  });
+  atualizarContato();
+
+  /* ---------- Demonstração ---------- */
+  var secaoExemplo = document.getElementById('exemplo');
+  var botoesCaso = todos('[data-caso]', secaoExemplo);
+  var paineis = todos('[data-painel]', secaoExemplo);
+  var statusExemplo = document.getElementById('exemplo-status');
+  var casoAtual = 'proposta-enviada';
+
+  function mostrarCaso(chave) {
+    casoAtual = chave;
+    botoesCaso.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-caso') === chave)); });
+    paineis.forEach(function (p) { p.hidden = p.getAttribute('data-painel') !== chave; });
+    secaoExemplo.classList.add('trocou');
+    statusExemplo.textContent = 'Exemplo exibido: ' + CONFIG.exemplos[chave].rotulo + '.';
+    registrar('exemplo_selecionado', { opcao: chave });
+  }
+  botoesCaso.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var chave = b.getAttribute('data-caso');
+      if (chave !== casoAtual) mostrarCaso(chave);
+    });
+  });
+  document.getElementById('exemplo-acao').addEventListener('click', function () {
+    var caso = CONFIG.exemplos[casoAtual];
+    definirAssunto(caso.assunto, caso.extra, 'exemplo:' + casoAtual);
+  });
+
+  /* ---------- Frentes ---------- */
+  todos('a[data-assunto][data-frente]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      definirAssunto(a.getAttribute('data-assunto'), null, 'frente:' + a.getAttribute('data-frente'));
+    });
+  });
+  todos('details.frente').forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      if (d.open) registrar('frente_aberta', { frente: d.getAttribute('data-frente') });
+    });
+  });
+
+})();
+</script>
+<script id="mov-js">(function(){
+var d=document,R=d.documentElement,calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var p=location.pathname;if(p.indexOf('/locus-for-business')===0)R.classList.add('pg-lfb');if(p.indexOf('/calculadora-cmv')===0)R.classList.add('pg-cmv');
+/* setas que andam */
+[].forEach.call(d.querySelectorAll('a,button'),function(a){
+  if(a.querySelector('.mv-seta'))return;
+  for(var i=a.childNodes.length-1;i>=0;i--){var n=a.childNodes[i];
+    if(n.nodeType===3&&/[→↗]\s*$/.test(n.nodeValue)){var m=n.nodeValue.match(/^([\s\S]*?)([→↗])(\s*)$/);
+      n.nodeValue=m[1];var s=d.createElement('span');s.className='mv-seta';s.setAttribute('aria-hidden','true');s.textContent=m[2];a.insertBefore(s,n.nextSibling);break}
+    if(n.nodeType===1&&n.tagName==='I'&&/^\s*(Conhecer\s*)?[→↗]\s*$/.test(n.textContent)&&!n.children.length){var t=n.textContent.match(/^(\s*(?:Conhecer\s*)?)([→↗])\s*$/);n.textContent=t[1];var s2=d.createElement('span');s2.className='mv-seta';s2.textContent=t[2];n.appendChild(s2);break}
+  }
+});
+/* luz que segue o cursor */
+[].forEach.call(d.querySelectorAll('.outras-g a,.tres li,.lm-serv li'),function(c){
+  c.classList.add('mv-luz');
+  c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+});
+/* cabeçalho e barra de leitura */
+var H=d.querySelector('header'),B=d.createElement('div');B.id='mv-barra';B.setAttribute('aria-hidden','true');d.body.appendChild(B);
+var pend=false;function rolou(){pend=false;var y=scrollY,h=R.scrollHeight-innerHeight;if(H)H.classList.toggle('mv-rolou',y>12);B.style.transform='scaleX('+(h>0?Math.min(1,y/h):0)+')'}
+addEventListener('scroll',function(){if(!pend){pend=true;requestAnimationFrame(rolou)}},{passive:true});rolou();
+if(calmo||!('IntersectionObserver' in window))return;
+/* entrada ao rolar: só no que ainda não tem animação própria */
+R.classList.add('mv-js');
+var alvo='main h2,section h2,section .eyebrow,section .sub,.outras-t,.outras-g>a,.tres>li,.lm-serv>li,.nb-cards>a,.cm-step,.faq details,.lm-dep>*,.calc-card,.stat,.nums>*';
+var vistos=[];
+[].forEach.call(d.querySelectorAll(alvo),function(el){
+  if(el.closest('.rv,.lfb2,header,footer,#simulador,.sim'))return;if(el.classList.contains('rv'))return;
+  var r=el.getBoundingClientRect();if(r.top<innerHeight*.9)return; /* já na tela: não esconde */
+  var irm=el.parentElement?[].indexOf.call(el.parentElement.children,el):0;
+  el.style.setProperty('--mvd',(Math.min(irm,6)*0.07)+'s');el.classList.add('mv');vistos.push(el)});
+[].forEach.call(d.querySelectorAll('.nb-capa img,.calc-card img,.cm-capa img'),function(el){var r=el.getBoundingClientRect();if(r.top>innerHeight*.9){el.classList.add('mv-img');vistos.push(el)}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('mv-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+vistos.forEach(function(el){io.observe(el)});
+/* números que contam até o valor real (o texto final é sempre o original) */
+var nums=d.querySelectorAll('[data-contar]');
+var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io2.unobserve(e.target);var el=e.target,fim=el.textContent,m=fim.match(/^(\D*?)(\d{1,3}(?:\.\d{3})*|\d+)(,\d+)?(\D*)$/);if(!m)return;
+  var alvoN=parseInt(m[2].replace(/\./g,''),10),t0=null,dur=1300;
+  function fmt(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')}
+  function passo(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/dur),e2=1-Math.pow(1-k,3);el.textContent=k<1?m[1]+fmt(Math.round(alvoN*e2))+(m[3]||'')+m[4]:fim;if(k<1)requestAnimationFrame(passo)}
+  requestAnimationFrame(passo)})},{threshold:.6});
+[].forEach.call(nums,function(n){io2.observe(n)});
+})();</script>
 </body>
 </html>
