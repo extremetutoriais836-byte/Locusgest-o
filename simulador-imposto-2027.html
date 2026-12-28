@@ -751,7 +751,6 @@ html body header{background:rgba(15,15,19,.97)!important}
 .st .loc .btn.wa{background:#AEB8FF;color:#16161A}
 .st .slip .btn:not(.alt){background:#16161A;color:#fff}
 .st .slip .btn.wa{background:#4352C9}
-.st .say b{color:#16161A}
 .st .ped .on{color:#16161A}
 .st-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:26px}
 .st-top .pill{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:500;color:#E3E6FF;text-decoration:none}
@@ -761,11 +760,48 @@ html body header{background:rgba(15,15,19,.97)!important}
 .st-top nav a:hover{color:#fff;background:rgba(255,255,255,.06)}
 @media(max-width:700px){.st-top nav{margin-left:0;width:100%}.st-top nav a{padding:6px 10px;font-size:13px}}
 .st .st-ic{display:block;width:64px;height:64px;margin:0 0 14px -4px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.28))}
-.st .st-capa{margin:0 auto;max-width:1160px;padding:0 max(5vw,16px)}
-.st .st-capa figure{margin:-1px 0 0;border-radius:0 0 22px 22px;overflow:hidden;position:relative}
-.st .st-capa img{display:block;width:100%;height:auto;aspect-ratio:16/6;object-fit:cover}
-.st .st-capa figcaption{position:absolute;right:12px;bottom:10px;font-size:11px;color:#3A3A42;background:rgba(244,243,239,.85);padding:3px 8px;border-radius:999px}
+.st .hero{padding-bottom:44px!important}
+.st .hero::after{display:none}
+.st .st-capa{position:relative;padding:0 max(5vw,16px) clamp(56px,7vw,96px);background:linear-gradient(180deg,#16161A 0%,#18181D 6.25%,#1D1D25 12.50%,#252632 18.75%,#303242 25.00%,#3D4056 31.25%,#4D516B 37.50%,#606481 43.75%,#747997 50.00%,#898EAB 56.25%,#9FA4BE 62.50%,#B5B8CD 68.75%,#C8CBDA 75.00%,#DADBE3 81.25%,#E8E8EA 87.50%,#F1F0EE 93.75%,#F4F3EF 100%)}
+.st .st-capa figure{margin:0 auto;max-width:1160px;border-radius:28px;overflow:hidden;position:relative;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 40px 80px -24px rgba(15,15,25,.45)}
+.st .st-capa img{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;object-position:50% 38%}
+.st .st-capa figcaption{position:absolute;right:14px;bottom:8px;font-size:9px;line-height:1;letter-spacing:.02em;font-weight:400;color:rgba(22,22,26,.42)}
+@media(max-width:819px){.st .hero{padding-bottom:26px!important}.st .st-capa figure{border-radius:20px}.st .st-capa img{aspect-ratio:16/10}.st .st-capa figcaption{font-size:8px;right:11px;bottom:7px}}
+/* passagem suave entre as cores das seções */
+.st .dg{height:clamp(150px,18vw,270px)}
+.st .band:has(+ .dg){padding-bottom:clamp(14px,2vw,28px)}
+.st .dg + .band,.st .st-capa + .band{padding-top:clamp(6px,1vw,14px)}
+.st .dg.ec{background:linear-gradient(180deg,#16161A 0%,#18181D 6.25%,#1D1D25 12.50%,#252632 18.75%,#303242 25.00%,#3D4056 31.25%,#4D516B 37.50%,#606481 43.75%,#747997 50.00%,#898EAB 56.25%,#9FA4BE 62.50%,#B5B8CD 68.75%,#C8CBDA 75.00%,#DADBE3 81.25%,#E8E8EA 87.50%,#F1F0EE 93.75%,#F4F3EF 100%)}.st .dg.ce{background:linear-gradient(180deg,#ECEAE3 0%,#E9E7E2 6.25%,#E0DFDE 12.50%,#D3D3D9 18.75%,#C2C4D0 25.00%,#AFB2C4 31.25%,#9A9EB6 37.50%,#858AA5 43.75%,#717592 50.00%,#5D617D 56.25%,#4B4F68 62.50%,#3C3F54 68.75%,#2F3141 75.00%,#242531 81.25%,#1C1D25 87.50%,#18181D 93.75%,#16161A 100%)}
+.st .muda,.st #agenda{background:linear-gradient(180deg,#F4F3EF 0,#ECEAE3 clamp(180px,20vw,280px))}
+html body .outras{border-top:0;padding-bottom:clamp(200px,24vw,340px);background:linear-gradient(180deg,#F4F3EF 0%,#F1F0EE 6.25%,#E8E8EA 12.50%,#DADBE3 18.75%,#C8CBDA 25.00%,#B5B8CD 31.25%,#9FA4BE 37.50%,#898EAB 43.75%,#747997 50.00%,#606481 56.25%,#4D516B 62.50%,#3D4056 68.75%,#303242 75.00%,#252632 81.25%,#1D1D25 87.50%,#18181D 93.75%,#16161A 100%) 0 100%/100% clamp(150px,18vw,270px) no-repeat}
+html body footer{border-top:0}
+.st [id]{scroll-margin-top:0!important}
+/* a nota de R$ 100: a fatia do imposto é recortada da própria nota */
+.st .note{container-type:inline-size;height:auto;aspect-ratio:1120/452;gap:6px;margin:20px 0 14px}
+.st .note i{background:url(/img/imposto/nota100.webp) 0 0/100cqw 100% no-repeat}
+.st .note i.r{background:url(/img/imposto/nota100.webp) 100% 0/100cqw 100% no-repeat;border-radius:3px 14px 14px 3px}
+.st .note .r::before,.st .note .r::after{content:none}
+.st .note i.t{border-radius:14px 3px 3px 14px;background:linear-gradient(rgba(67,82,201,.88),rgba(67,82,201,.88)),url(/img/imposto/nota100.webp) 0 0/100cqw 100% no-repeat}
+.st .say b{background:#4352C9;color:#fff}
 .st .loc .chips button{font-family:inherit}
+.st .cmv-d{display:grid;gap:0;margin-top:34px;border-radius:26px;overflow:hidden;background:#F3EDF9;color:#16161A}
+@media(min-width:820px){.st .cmv-d{grid-template-columns:1.05fr .95fr}}
+.st .cmv-d .tx{padding:clamp(24px,4vw,46px)}
+.st .cmv-d .tag{display:inline-block;background:#6B2FA0;color:#fff;border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600}
+.st .cmv-d h3{font-family:'Instrument Serif',Georgia,serif!important;font-weight:400!important;font-size:clamp(32px,3.6vw,44px);line-height:1.04;letter-spacing:-.012em;margin-top:16px}
+.st .cmv-d h3 em{color:#6B2FA0}
+.st .cmv-d ul{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:9px}
+.st .cmv-d li{padding-left:26px;position:relative;font-size:16px;line-height:1.45}
+.st .cmv-d li::before{content:'✓';position:absolute;left:0;color:#6B2FA0;font-weight:700}
+.st .cmv-d .btn{background:#6B2FA0;color:#fff}
+.st .cmv-d .small{color:#5E5E68;margin-top:12px}
+.st .cmv-d .im{min-height:220px;background:url(/img/cmv/capa.webp) 50% 50%/cover}
+.st .duvida{margin-top:clamp(44px,6vw,72px);padding-top:clamp(34px,5vw,54px);border-top:1px solid #3A3B44}
+.st .duvida h3.t{font-family:'Instrument Serif',Georgia,serif!important;font-weight:400!important;font-size:clamp(30px,3.4vw,40px);line-height:1.08}
+.st .duvida .cols{margin-top:22px}
+.st .aviso{margin-top:14px;font-size:15px;color:#E3E6FF}
+.st .zap2{display:block;text-align:center;margin-top:14px;font-size:15px;font-weight:600;color:#4352C9}
+.st .acts .zap2{margin:0;align-self:center;text-align:left}
 .st .guia{background:none;border:0;border-radius:0;padding:0;margin:14px 0 0;color:inherit}
 .st .lead,.st .hero p.lead{color:#5E5E68!important;margin:12px 0 0}
 .st .blue .lead,.st .loc .lead,.st .hero p.lead{color:#B9BCC7!important}
@@ -954,12 +990,12 @@ html body .outras-g a .mv-ic-tile{border-radius:14px;background:#F5F1EE;padding:
         <li><a class="lnav-l" href="/locus-for-business" style="--c:#C9A961">For Business</a></li>
         <li><a class="lnav-l" href="/conteudos" style="--c:#C9CBD4" aria-current="page">Blog</a></li>
       </ul>
-      <a class="h-cta" href="/#simular"><span class="cta-l">Simular investimento</span><span class="cta-s" aria-hidden="true">Simular</span></a>
+      <a class="h-cta" href="#simular"><span class="cta-l">Simular imposto</span><span class="cta-s" aria-hidden="true">Simular</span></a>
     </nav>
   </div>
 </header>
 <div class="st">
-<section class="band blue hero" id="simular"><div class="in"><div class="st-top"><a class="pill" href="/conteudos"><i></i>Blog da Locus · ferramenta grátis</a><nav aria-label="Partes do simulador"><a href="#sobra">Quanto sobra</a><a href="#muda">O que muda</a><a href="#agenda">Datas</a><a href="#locus">Falar com a Locus</a></nav></div></div><div class="in cols">
+<section class="band blue hero" id="simular"><div class="in"><div class="st-top"><a class="pill" href="/conteudos"><i></i>Blog da Locus · ferramenta grátis</a><nav aria-label="Partes do simulador"><a href="#sobra">Quanto sobra</a><a href="#muda">O que muda</a><a href="#agenda">Datas</a><a href="#locus">Custo do produto</a><a href="#falar">Falar com a Locus</a></nav></div></div><div class="in cols">
 <div><h1>Quanto do seu delivery vai para o imposto <em>em 2027?</em></h1>
 <p class="lead">Escolha como você paga imposto, arraste a barra e veja quanto separar. Grátis e sem cadastro.</p>
 <span class="q" id="l1">Como você paga imposto hoje?</span>
@@ -991,20 +1027,35 @@ html body .outras-g a .mv-ic-tile{border-radius:14px;background:#F5F1EE;padding:
 
 <section class="band muda" id="muda"><div class="in"><img class="st-ic" src="/img/imposto/guia.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><div id="mudaIn"></div></div></section>
 
+<div class="dg ce" aria-hidden="true"></div>
 <section class="band blue"><div class="in"><img class="st-ic" src="/img/imposto/app.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><h2>O erro que faz faltar dinheiro: <em>calcular em cima do repasse</em></h2>
 <div class="cols" style="align-items:center"><div class="ped"><div class="on"><span>Cliente pagou</span><span class="num">R$ 100,00</span></div><div><span>O aplicativo ficou com</span><b class="num" id="p1"></b></div><div><span>Caiu na sua conta</span><b class="num" id="p2"></b></div></div>
 <div><p class="lead" style="margin:0">Para o imposto, vale a linha destacada. A comissão do aplicativo e a taxa de entrega não podem ser descontadas da receita no Simples.</p><div id="erro" style="margin-top:20px"></div></div></div></div></section>
+<div class="dg ec" aria-hidden="true"></div>
+
 
 <section class="band"><div class="in"><img class="st-ic" src="/img/imposto/cresce.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><h2>E se você <em>vender mais?</em></h2><p class="lead" id="upL"></p><div id="up" style="margin-top:22px"></div></div></section>
 
-<section class="band" id="agenda" style="background:var(--soft)"><div class="in"><img class="st-ic" src="/img/imposto/datas.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><h2>Anote <em>estas datas</em></h2><div id="datas" style="margin-top:26px"></div></div></section>
+<section class="band" id="agenda"><div class="in"><img class="st-ic" src="/img/imposto/datas.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><h2>Anote <em>estas datas</em></h2><div id="datas" style="margin-top:26px"></div></div></section>
 
-<section class="band loc" id="locus"><div class="in"><h2>Agora descubra o que dá para <em>mudar na sua loja</em></h2><p class="lead">O imposto você já viu. O próximo passo é saber se o preço de cada produto paga ingrediente, embalagem, taxa e ainda deixa lucro.</p>
+<div class="dg ce" aria-hidden="true"></div>
+<section class="band loc" id="locus"><div class="in">
+<h2>Agora descubra quanto <em>custa de verdade</em> cada produto</h2>
+<p class="lead">O imposto você já viu. O próximo passo é saber se o preço de cada produto paga ingrediente, embalagem, taxa e ainda deixa lucro.</p>
+<div class="cmv-d" id="cmv"><div class="tx"><span class="tag">Para açaiteria · 7 dias grátis</span>
+<h3>Calculadora de CMV: <em>por quanto vender no iFood</em></h3>
+<ul><li>Soma os ingredientes de cada copo</li><li>Conta os adicionais grátis, que também custam</li><li>Já inclui a taxa do app e os gastos fixos da loja</li></ul>
+<a class="btn" href="/calculadora-cmv" data-evento="imposto_cmv">Calcular quanto custa cada produto</a>
+<p class="small">Pede cartão no cadastro. Depois do teste, R$ 19,90 por mês com renovação automática. Cancele quando quiser.</p></div><div class="im" role="img" aria-label="Calculadora de CMV da Locus"></div></div>
+<div class="duvida" id="falar"><h3 class="t">Ficou com dúvida? Chame a gente no WhatsApp</h3>
 <div class="cols"><div><span class="q" id="l2" style="margin-top:0">O que você mais vende?</span><div class="chips" role="group" aria-labelledby="l2" id="chips"></div>
-<div class="acts"><a class="btn wa" target="_blank" rel="noopener">Conversar no WhatsApp da Locus</a><a class="btn alt" style="color:#fff" href="/" data-evento="imposto_gestao">Conhecer a gestão da Locus</a></div>
-<p class="small" id="st" role="status" style="margin-top:12px">Você lê e pode mudar a mensagem antes de enviar. WhatsApp: (82) 99147-7682</p>
-<div class="cmv" id="cmv"><h3>Tem açaiteria? Calcule agora o preço de cada copo</h3><p class="small" style="margin-top:6px">A calculadora de CMV da Locus mostra por quanto vender no iFood.</p><a class="btn alt" href="/calculadora-cmv" data-evento="imposto_cmv">Testar a calculadora por 7 dias grátis</a><p class="small">Pede cartão no cadastro. Depois do teste, R$ 19,90 por mês com renovação automática. Cancele quando quiser.</p></div></div>
-<div><div class="chat"><div class="hd">Sua mensagem para a Locus<small id="vai"></small></div><p class="msg" id="msg"></p></div><button class="st-lk" id="copiar">Copiar mensagem</button> <button class="st-lk" id="limpar" style="margin-left:18px">Apagar meus números</button></div></div></div></section>
+<p class="aviso" id="aviso" hidden>A calculadora já vem pronta para açaiteria. Para o seu produto, chame no WhatsApp e olhamos o preço com você.</p>
+<div class="acts"><a class="btn wa" target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a><a class="btn alt" style="color:#fff" href="/" data-evento="imposto_gestao">Conhecer a gestão da Locus</a></div>
+<p class="small" id="st" role="status" style="margin-top:12px">Você lê e pode mudar a mensagem antes de enviar. WhatsApp: <span class="num">(82) 99147-7682</span></p></div>
+<div><div class="chat"><div class="hd">Sua mensagem para a Locus<small id="vai"></small></div><p class="msg" id="msg"></p></div><button class="st-lk" id="copiar">Copiar mensagem</button> <button class="st-lk" id="limpar" style="margin-left:18px">Apagar meus números</button></div></div></div>
+</div></section>
+<div class="dg ec" aria-hidden="true"></div>
+
 
 <section class="band faq"><div class="in"><img class="st-ic" src="/img/imposto/lupa.webp" alt="" width="64" height="64" loading="lazy" decoding="async"><h2 style="margin-bottom:22px">Palavras difíceis, <em>em português claro</em></h2>
 <details><summary>O que é a guia DAS?</summary><p>É o boleto mensal que junta os impostos de quem é MEI ou do Simples Nacional. Paga um só e está tudo dentro.</p></details>
@@ -1079,9 +1130,9 @@ function cupom(d){
  if(!d)return`<h3>Acima de R$ 3,6 milhões por ano</h3><p>Nesse tamanho, parte do imposto pode sair da guia do Simples. A conta precisa ser feita com o contador.</p>`;
  const cem=d.das/S.v*100;
  return`<p class="cap">${S.r==='mei'?'Sua guia fixa de cada mês':S.rbt?'Separe para a guia de janeiro':'Separe para a guia de cada mês'}</p><p class="big num">${R(d.das)}</p>
- <div class="note" role="img" aria-label="De cada R$ 100, ${R(cem)} vão para a guia"><i class="t" style="width:${Math.min(cem,90)}%"></i><i class="r"><em>R$ 100</em></i></div>
+ <div class="note" role="img" aria-label="De cada R$ 100, ${R(cem)} vão para a guia"><i class="t" style="width:${Math.min(cem,90)}%"></i><i class="r"></i></div>
  <p class="say">De cada R$ 100 em vendas, <b class="num">${R(cem)}</b> vão para a guia.</p>
- <div class="rows">${row('Guarde por semana',R(d.ano/52))}${row('No ano de 2027',R(d.ano))}</div><a class="btn wa" target="_blank" rel="noopener" style="margin-top:18px">Quero ajuda para sobrar mais</a><p class="fine">Abre o WhatsApp da Locus. Este valor é uma estimativa para planejar; o oficial sai na sua guia.</p>`}
+ <div class="rows">${row('Guarde por semana',R(d.ano/52))}${row('No ano de 2027',R(d.ano))}</div><a class="btn" href="/calculadora-cmv" data-evento="imposto_cmv_cupom" style="margin-top:18px">Quanto custa cada produto?</a><a class="wa zap2" target="_blank" rel="noopener">Ficou com dúvida? Chame no WhatsApp</a><p class="fine">Este valor é uma estimativa para planejar; o oficial sai na sua guia.</p>`}
 
 function sobra(d){
  if(!d||S.c.length||!S.v)return`<p class="lead">Complete a simulação lá em cima para ver quanto sobra.</p>`;
@@ -1091,7 +1142,7 @@ function sobra(d){
  <div class="key" style="margin-top:12px">${it.map(x=>`<div><i style="background:${x[2]}"></i>${x[0]}<b class="num">${x[1]?'− '+R(x[1]):x[0]==='Seus gastos'?'preencha ao lado':R(0)}</b></div>`).join('')}</div>
  <div class="left"><span><b>${g?(s<0?'Falta por mês':'Sobra por mês'):'Sobra antes dos seus gastos'}</b></span><strong class="num ${s<0?'neg':''}">${R(Math.abs(s))}</strong></div>
  <p class="small" style="margin-top:8px">${!g?'Isto ainda não é lucro: faltam os ingredientes, a equipe e as contas da loja.':s<0?'Com estes números, a loja gasta mais do que recebe. Comece revendo preço, taxa e custo dos produtos mais vendidos.':`De cada R$ 100 vendidos, ficam ${R(s/S.v*100)}. Seu pagamento ainda sai daqui, se você não o incluiu nos gastos.`}</p>
- <div class="acts">${g?`<a class="btn wa" target="_blank" rel="noopener">${s<0?'Quero ajuda para sair do vermelho':'Quero melhorar essa sobra'}</a>`:'<a class="btn" href="#locus">Não sei quanto custa meu produto</a>'}</div>`}
+ <div class="acts">${g?`<a class="btn" href="/calculadora-cmv" data-evento="imposto_cmv_sobra">Ver quanto custa cada produto</a><a class="wa zap2" target="_blank" rel="noopener">${s<0?'Quero ajuda para sair do vermelho':'Tirar dúvida no WhatsApp'}</a>`:'<a class="btn" href="/calculadora-cmv" data-evento="imposto_cmv_sobra">Não sei quanto custa meu produto</a>'}</div>`}
 
 function muda(){
  if(S.r==='mei'){const a=S.v*12,p=a/TETO;return`<h2>No MEI, a guia sobe R$ 7,10 por mês e o teto aumenta</h2><div class="duo"><div><span>Guia em 2026</span><strong class="num">R$ 82,05</strong></div><div><span>Guia em 2027</span><strong class="num">R$ 89,15</strong></div></div>
@@ -1136,7 +1187,7 @@ function draw(from){
  ['taxa','parte'].forEach(k=>{if(from!==k)$(k).value=String(S[k]).replace('.',',')});CS.forEach(k=>$(k).checked=S.c.includes(k));$('ex').hidden=!S.ex;
  $('slip').innerHTML=cupom(d);$('pilha').innerHTML=sobra(d);$('mudaIn').innerHTML=muda();$('p1').textContent=R(fee);$('p2').textContent=R(100-fee);$('erro').innerHTML=erro(d);mais();datas();
  const t=texto(d);$('msg').textContent=t;document.querySelectorAll('.wa').forEach(a=>a.dataset.evento=a.dataset.evento||'imposto_whatsapp');document.querySelectorAll('.wa').forEach(a=>a.href='https://wa.me/5582991477682?text='+encodeURIComponent(t));
- document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===S.seg));$('vai').textContent=S.ex?'Coloque suas vendas na simulação para os números irem junto':'Já vai com a sua simulação';$('cmv').hidden=!!S.seg&&S.seg!=='acai';
+ document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===S.seg));$('vai').textContent=S.ex?'Coloque suas vendas na simulação para os números irem junto':'Já vai com a sua simulação';$('aviso').hidden=!S.seg||S.seg==='acai';
  if(from)try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
 $('chips').innerHTML=Object.entries(SEG).map(([k,x])=>`<button id="s-${k}" data-s="${k}">${x[0]}</button>`).join('');
 $('chips').addEventListener('click',e=>{const k=e.target.dataset.s;if(k){S.seg=S.seg===k?'':k;draw('seg')}});
